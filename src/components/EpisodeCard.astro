@@ -1,23 +1,20 @@
 ---
 import type { Episode } from "../lib/data";
-import { resolve, getCharacter, img } from "../lib/data";
+import { resolve, getCharacter } from "../lib/data";
 import { episodeTitle, episodeLabel, formatDate } from "../lib/format";
+import EpisodeImage from "./EpisodeImage.astro";
 
-interface Props { episode: Episode; index?: number }
+interface Props { episode: Episode }
 const { episode: e } = Astro.props;
-const thumb = img(e.thumbnail_path);
 const chars = resolve(e.character_ids, getCharacter);
 const upcoming = e.status !== "released";
 ---
 <a href={`/episodios/${e.slug}/`} class="card group h-full"
    data-card data-tipo={e.series} data-personaje={chars.map((c) => c.slug).join(" ")}
    data-search={`${episodeTitle(e)} ${e.synopsis ?? ""}`.toLowerCase()}>
-  <div class="relative aspect-video overflow-hidden bg-ink-800">
-    {thumb
-      ? <img src={thumb} alt={`Miniatura de ${episodeTitle(e)}`} width="640" height="360" loading="lazy" class="size-full object-cover transition duration-500 group-hover:scale-105" />
-      : <div class="checker grid size-full place-items-center opacity-60"><span class="rounded-full bg-ink-950 px-4 py-2 font-display text-lg font-bold">Por revelar</span></div>}
+  <EpisodeImage episode={e}>
     <span class:list={["badge absolute left-3 top-3", upcoming ? "bg-cyan text-ink-950" : "bg-ink-950/85 text-jester"]}>{episodeLabel(e)}</span>
-  </div>
+  </EpisodeImage>
   <div class="flex flex-1 flex-col gap-2 p-5">
     <h3 class="text-xl font-bold leading-snug group-hover:text-jester">{episodeTitle(e)}</h3>
     <p class="text-sm text-muted">{formatDate(e.air_date)}{e.runtime_minutes ? ` · ${e.runtime_minutes} min` : ""}</p>

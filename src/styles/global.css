@@ -66,6 +66,7 @@
     @apply min-h-11 w-full rounded-full border-2 border-ink-600 bg-ink-900 px-4 text-cream placeholder:text-muted
            transition focus:border-cyan focus:outline-none;
   }
+  .eyebrow { @apply text-xs font-bold uppercase tracking-widest text-cyan; }
   .badge { @apply inline-flex items-center rounded-full px-2.5 py-1 text-xs font-bold uppercase tracking-wide; }
 }
 

@@ -1,0 +1,9 @@
+---
+/** Par etiqueta/valor para <dl>. `tile` lo muestra como tarjeta. */
+interface Props { label: string; tile?: boolean }
+const { label, tile = false } = Astro.props;
+---
+<div class:list={[tile && "rounded-2xl border-2 border-ink-700 bg-ink-900/70 p-4"]}>
+  <dt class="eyebrow">{label}</dt>
+  <dd class="mt-1 font-display text-lg font-bold"><slot /></dd>
+</div>

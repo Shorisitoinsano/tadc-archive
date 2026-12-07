@@ -2,7 +2,7 @@
 interface Props { items: { label: string; href?: string }[] }
 const { items } = Astro.props;
 ---
-<nav aria-label="Ruta de navegación" class="mb-6 text-sm">
+<nav aria-label="Ruta de navegación" class="mb-6 pt-10 text-sm">
   <ol class="flex flex-wrap items-center gap-2 text-muted">
     <li><a href="/" class="hover:text-jester">Inicio</a></li>
     {items.map((it, i) => (

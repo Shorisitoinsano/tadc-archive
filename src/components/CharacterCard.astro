@@ -1,22 +1,18 @@
 ---
 import type { Character } from "../lib/data";
-import { resolve, getPerson, img } from "../lib/data";
-import { roleLabel, roleTone, statusText } from "../lib/format";
+import { resolve, getPerson } from "../lib/data";
+import { statusText } from "../lib/format";
+import Portrait from "./Portrait.astro";
+import RoleBadge from "./RoleBadge.astro";
 
 interface Props { character: Character; compact?: boolean }
 const { character: c, compact = false } = Astro.props;
-const portrait = img(c.portrait_path);
 const actors = resolve(c.voice_actor_ids, getPerson);
 ---
 <a href={`/personajes/${c.slug}/`} class="card group h-full"
    data-card data-rol={c.role} data-actor={actors.map((a) => a.slug).join(" ")} data-estado={c.status}
    data-search={`${c.name} ${c.aliases.join(" ")} ${c.species_or_type}`.toLowerCase()}>
-  <div class="relative aspect-square overflow-hidden bg-ink-800">
-    {portrait
-      ? <img src={portrait} alt={`Retrato de ${c.name}`} width="512" height="512" loading="lazy" class="size-full object-cover object-top transition duration-500 group-hover:scale-105" />
-      : <div class="grid size-full place-items-center bg-linear-to-br from-ink-700 to-ink-800"><span class="font-display text-7xl font-extrabold text-jester">{c.name.slice(0, 1)}</span></div>}
-    <span class:list={["badge absolute left-3 top-3", roleTone[c.role]]}>{roleLabel[c.role]}</span>
-  </div>
+  <Portrait character={c}><RoleBadge role={c.role} class="absolute left-3 top-3" /></Portrait>
   <div class="flex flex-1 flex-col gap-1 p-4">
     <h3 class="text-xl font-bold group-hover:text-jester">{c.name}</h3>
     <p class="text-sm text-muted">{c.species_or_type}</p>

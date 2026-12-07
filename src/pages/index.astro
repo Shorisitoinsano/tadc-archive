@@ -1,8 +1,9 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import SectionHeading from "../components/SectionHeading.astro";
-import EpisodeCard from "../components/EpisodeCard.astro";
-import CharacterCard from "../components/CharacterCard.astro";
+import EpisodeList from "../components/EpisodeList.astro";
+import CharacterList from "../components/CharacterList.astro";
+import Frame from "../components/Frame.astro";
 import Countdown from "../components/Countdown.astro";
 import { episodes, characters, cast, releasedEpisodes, firstSideshowDate, img, series } from "../lib/data";
 import { formatDate } from "../lib/format";
@@ -37,8 +38,9 @@ const ticker = characters.map((c) => c.name);
     </div>
     <div class="relative mx-auto w-full max-w-sm lg:max-w-md">
       <div class="checker absolute -inset-3 -rotate-3 rounded-3xl opacity-80" aria-hidden="true"></div>
-      <img src={img(series[0].poster_path) ?? ""} alt="Póster de The Amazing Digital Circus" width="1074" height="1280" fetchpriority="high"
-           class="animate-float relative aspect-4/5 w-full rounded-3xl border-4 border-ink-950 object-cover shadow-pop-pink" />
+      <Frame tone="pomni" class="animate-float relative border-4 border-ink-950">
+        <img src={img(series[0].poster_path) ?? ""} alt="Póster de The Amazing Digital Circus" width="1074" height="1280" fetchpriority="high" class="aspect-4/5 w-full object-cover" />
+      </Frame>
     </div>
   </section>
 
@@ -59,16 +61,12 @@ const ticker = characters.map((c) => c.name);
 
   <section class="pb-20">
     <SectionHeading kicker="El elenco" title="Los atrapados" href="/personajes/" linkLabel="Ver los 32 personajes" />
-    <ul class="grid grid-cols-2 gap-4 sm:gap-6 md:grid-cols-4 lg:grid-cols-4">
-      {mainChars.slice(0, 8).map((c) => <li><CharacterCard character={c} compact /></li>)}
-    </ul>
+    <CharacterList characters={mainChars.slice(0, 8)} compact />
   </section>
 
   <section class="pb-20">
     <SectionHeading kicker="Lo último" title="Estrenos recientes" href="/episodios/" />
-    <ul class="grid gap-6 md:grid-cols-3">
-      {latest.map((e) => <li><EpisodeCard episode={e} /></li>)}
-    </ul>
+    <EpisodeList episodes={latest} />
   </section>
 
   <section class="relative overflow-hidden rounded-[2rem] border-2 border-cyan bg-ink-900 p-8 shadow-pop-cyan sm:p-12">

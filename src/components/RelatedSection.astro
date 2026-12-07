@@ -1,0 +1,12 @@
+---
+import SectionHeading from "./SectionHeading.astro";
+import EmptyState from "./EmptyState.astro";
+
+/** Sección de detalle: encabezado + contenido (slot) o estado vacío cuando no hay elementos. */
+interface Props { kicker: string; title: string; href?: string; linkLabel?: string; empty?: boolean; emptyTitle?: string; emptyMessage?: string }
+const { kicker, title, href, linkLabel, empty = false, emptyTitle, emptyMessage } = Astro.props;
+---
+<section class="mt-16">
+  <SectionHeading {kicker} {title} {href} {linkLabel} />
+  {empty ? <EmptyState title={emptyTitle} message={emptyMessage} /> : <slot />}
+</section>

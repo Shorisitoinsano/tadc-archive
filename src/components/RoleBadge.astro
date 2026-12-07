@@ -1,0 +1,8 @@
+---
+import type { Character } from "../lib/data";
+import { roleLabel, roleTone } from "../lib/format";
+
+interface Props { role: Character["role"]; class?: string }
+const { role, class: extra } = Astro.props;
+---
+<span class:list={["badge", roleTone[role], extra]}>{roleLabel[role]}</span>

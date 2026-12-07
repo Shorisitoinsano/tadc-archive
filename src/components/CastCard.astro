@@ -2,18 +2,18 @@
 import type { Person } from "../lib/data";
 import { resolve, getCharacter } from "../lib/data";
 import { crewRole } from "../lib/format";
+import Avatar from "./Avatar.astro";
 
 interface Props { person: Person }
 const { person: p } = Astro.props;
 const chars = resolve(p.character_ids, getCharacter);
 const isActor = p.roles.includes("voice actor");
-const initials = p.name.split(" ").map((w) => w[0]).slice(0, 2).join("");
 ---
 <a href={`/reparto/${p.slug}/`} class="card group h-full p-5"
    data-card data-funcion={isActor ? "voz" : "equipo"} data-personaje={chars.map((c) => c.slug).join(" ")}
    data-search={`${p.name} ${p.roles.join(" ")} ${chars.map((c) => c.name).join(" ")}`.toLowerCase()}>
   <div class="flex items-center gap-4">
-    <span class="grid size-16 shrink-0 place-items-center rounded-full bg-violet font-display text-2xl font-extrabold text-white transition group-hover:rotate-6 group-hover:bg-pomni" aria-hidden="true">{initials}</span>
+    <Avatar name={p.name} />
     <div class="min-w-0">
       <h3 class="truncate text-lg font-bold group-hover:text-jester">{p.name}</h3>
       <p class="text-sm text-muted">{p.roles.slice(0, 3).map(crewRole).join(" · ")}</p>

@@ -1,0 +1,13 @@
+---
+import FilterBar from "./FilterBar.astro";
+import EmptyState from "./EmptyState.astro";
+
+/** Listado filtrable: barra de filtros + contenido (slot) + estado vacío + script de filtrado. */
+import type { Props as FilterProps } from "./FilterBar.astro";
+interface Props extends FilterProps { emptyTitle: string; emptyMessage: string }
+const { emptyTitle, emptyMessage, ...filter } = Astro.props;
+---
+<FilterBar {...filter} />
+<div class="mt-8"><slot /></div>
+<div class="mt-8"><EmptyState id="filter-empty" hidden title={emptyTitle} message={emptyMessage} /></div>
+<script>import "../scripts/filter";</script>

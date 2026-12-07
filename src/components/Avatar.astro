@@ -1,0 +1,8 @@
+---
+import { initials } from "../lib/format";
+
+interface Props { name: string; size?: "md" | "lg" }
+const { name, size = "md" } = Astro.props;
+const sizes = { md: "size-16 text-2xl", lg: "size-32 text-5xl shadow-pop" }[size];
+---
+<span class:list={["grid shrink-0 place-items-center rounded-full bg-violet font-display font-extrabold text-white transition group-hover:rotate-6 group-hover:bg-pomni", sizes]} aria-hidden="true">{initials(name)}</span>

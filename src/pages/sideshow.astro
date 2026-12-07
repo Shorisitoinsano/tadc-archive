@@ -1,7 +1,9 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import PageHero from "../components/PageHero.astro";
-import EpisodeCard from "../components/EpisodeCard.astro";
+import Frame from "../components/Frame.astro";
+import Fact from "../components/Fact.astro";
+import EpisodeList from "../components/EpisodeList.astro";
 import Countdown from "../components/Countdown.astro";
 import EmptyState from "../components/EmptyState.astro";
 import { episodes, sideshowSeries, firstSideshowDate, img } from "../lib/data";
@@ -16,13 +18,13 @@ const poster = img(s?.poster_path);
 <BaseLayout title="SIDESHOW" description={s?.description}>
   <PageHero kicker="Spin-off canónico" title="SIDESHOW" description={s?.description} />
   <section class="grid items-center gap-8 lg:grid-cols-[1fr_1.2fr]">
-    {poster && <img src={poster} alt="Póster de SIDESHOW" width="800" height="1000" loading="lazy" class="mx-auto w-full max-w-sm rounded-3xl border-4 border-ink-950 object-cover shadow-pop-cyan" />}
+    {poster && <Frame tone="cyan"><img src={poster} alt="Póster de SIDESHOW" width="1280" height="720" loading="lazy" class="aspect-video w-full object-cover" /></Frame>}
     <div class="space-y-6">
       <dl class="grid grid-cols-2 gap-4">
-        <div class="card p-4"><dt class="text-xs font-bold uppercase tracking-widest text-cyan">Estado</dt><dd class="mt-1 font-display text-xl font-bold">{statusText(s?.status ?? "upcoming")}</dd></div>
-        <div class="card p-4"><dt class="text-xs font-bold uppercase tracking-widest text-cyan">Estreno</dt><dd class="mt-1 font-display text-xl font-bold">{formatDate(date)}</dd></div>
-        <div class="card p-4"><dt class="text-xs font-bold uppercase tracking-widest text-cyan">Episodios</dt><dd class="mt-1 font-display text-xl font-bold">{eps.length}</dd></div>
-        <div class="card p-4"><dt class="text-xs font-bold uppercase tracking-widest text-cyan">Estudio</dt><dd class="mt-1 font-display text-xl font-bold">{s?.studio ?? "—"}</dd></div>
+        <Fact label="Estado" tile>{statusText(s?.status ?? "upcoming")}</Fact>
+        <Fact label="Estreno" tile>{formatDate(date)}</Fact>
+        <Fact label="Episodios" tile>{eps.length}</Fact>
+        <Fact label="Estudio" tile>{s?.studio ?? "—"}</Fact>
       </dl>
       {date && <Countdown target={date} />}
       {announcement && <a href={`/episodios/${announcement.slug}/`} class="btn btn-primary">Ver el anuncio oficial</a>}
@@ -30,8 +32,6 @@ const poster = img(s?.poster_path);
   </section>
   <section class="mt-16">
     <h2 class="text-3xl font-extrabold">Los siete episodios</h2>
-    {eps.length
-      ? <ul class="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{eps.map((e) => <li><EpisodeCard episode={e} /></li>)}</ul>
-      : <div class="mt-6"><EmptyState title="Aún no hay episodios anunciados" /></div>}
+    <div class="mt-6">{eps.length ? <EpisodeList episodes={eps} /> : <EmptyState title="Aún no hay episodios anunciados" />}</div>
   </section>
 </BaseLayout>

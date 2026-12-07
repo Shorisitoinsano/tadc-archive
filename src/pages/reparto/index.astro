@@ -1,20 +1,18 @@
 ---
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import PageHero from "../../components/PageHero.astro";
-import FilterBar from "../../components/FilterBar.astro";
-import CastCard from "../../components/CastCard.astro";
-import EmptyState from "../../components/EmptyState.astro";
+import Catalog from "../../components/Catalog.astro";
+import CastList from "../../components/CastList.astro";
 import { cast, characters } from "../../lib/data";
 
-const chars = characters.filter((c) => c.voice_actor_ids.length).map((c) => ({ value: c.slug, label: c.name }));
+const withVoice = characters.filter((c) => c.voice_actor_ids.length).map((c) => ({ value: c.slug, label: c.name }));
+const functions = [{ value: "voz", label: "Actores de voz" }, { value: "equipo", label: "Equipo creativo" }];
 ---
 <BaseLayout title="Reparto" description="Actores de voz y equipo creativo de The Amazing Digital Circus.">
   <PageHero kicker="Voces y equipo" title="Reparto" description="Las personas detrás de cada voz, guion y nota musical del circo." />
-  <FilterBar chipsName="funcion" chips={[{ value: "voz", label: "Actores de voz" }, { value: "equipo", label: "Equipo creativo" }]} chipsLabel="Filtrar por función"
-             noun="personas" searchPlaceholder="Buscar persona o personaje…" selects={[{ name: "personaje", label: "Personaje", options: chars }]} />
-  <ul class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-    {cast.map((p) => <li><CastCard person={p} /></li>)}
-  </ul>
-  <div class="mt-8"><EmptyState id="filter-empty" hidden title="Nadie coincide con esa búsqueda" message="Prueba con otro nombre o limpia los filtros." /></div>
-  <script>import "../../scripts/filter";</script>
+  <Catalog chipsName="funcion" chips={functions} chipsLabel="Filtrar por función" noun="personas" searchPlaceholder="Buscar persona o personaje…"
+           selects={[{ name: "personaje", label: "Personaje", options: withVoice }]}
+           emptyTitle="Nadie coincide con esa búsqueda" emptyMessage="Prueba con otro nombre o limpia los filtros.">
+    <CastList people={cast} />
+  </Catalog>
 </BaseLayout>

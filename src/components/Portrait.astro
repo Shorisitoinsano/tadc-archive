@@ -1,0 +1,23 @@
+---
+import type { Character } from "../lib/data";
+import { mediaInfo } from "../lib/media";
+import { roleBackdrop } from "../lib/format";
+
+/**
+ * Retrato de personaje. Recortes transparentes -> `contain` sobre fondo temático (sin recuadros blancos);
+ * capturas de escena opacas -> `cover`; sin imagen -> inicial. El slot recibe overlays (p. ej. la insignia de rol).
+ */
+interface Props { character: Character; eager?: boolean }
+const { character: c, eager = false } = Astro.props;
+const media = await mediaInfo(c.portrait_path);
+---
+<div class:list={["relative aspect-square overflow-hidden bg-linear-to-br", roleBackdrop[c.role]]}>
+  {media ? (
+    <img src={media.src} alt={`Retrato de ${c.name}`} width={media.width} height={media.height}
+         loading={eager ? "eager" : "lazy"} fetchpriority={eager ? "high" : undefined} decoding="async"
+         class:list={["size-full transition duration-500 group-hover:scale-105", media.transparent ? "object-contain object-bottom p-3 drop-shadow-xl" : "object-cover object-top"]} />
+  ) : (
+    <div class="grid size-full place-items-center"><span class="font-display text-7xl font-extrabold text-jester" aria-hidden="true">{c.name[0]}</span></div>
+  )}
+  <slot />
+</div>

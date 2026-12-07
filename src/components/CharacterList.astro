@@ -1,0 +1,11 @@
+---
+import CharacterCard from "./CharacterCard.astro";
+import type { Character } from "../lib/data";
+
+/** Cuadrícula de personajes (2 → 3 → 4 columnas). `compact` oculta estado y voz en cada tarjeta. */
+interface Props { characters: Character[]; compact?: boolean; class?: string }
+const { characters, compact = false, class: extra } = Astro.props;
+---
+<ul class:list={["grid grid-cols-2 gap-4 sm:gap-6 md:grid-cols-3 lg:grid-cols-4", extra]}>
+  {characters.map((c) => <li><CharacterCard character={c} {compact} /></li>)}
+</ul>

@@ -37,6 +37,17 @@ export const roleTone: Record<Character["role"], string> = {
   minor: "bg-ink-600 text-cream",
 };
 
+/** Fondo temático detrás de los retratos recortados, según el rol del personaje. */
+export const roleBackdrop: Record<Character["role"], string> = {
+  main: "from-jester/35 via-ink-800 to-ink-900",
+  supporting: "from-cyan/30 via-ink-800 to-ink-900",
+  antagonist: "from-pomni/35 via-ink-800 to-ink-900",
+  npc: "from-violet/35 via-ink-800 to-ink-900",
+  minor: "from-ink-600 via-ink-800 to-ink-900",
+};
+
+export const initials = (name: string) => name.split(" ").map((w) => w[0]).slice(0, 2).join("");
+
 export const formatDate = (iso: string | null | undefined) => {
   if (!iso) return "Fecha por anunciar";
   const [y, m, d] = iso.split("-").map(Number);

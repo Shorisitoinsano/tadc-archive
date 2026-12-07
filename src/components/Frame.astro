@@ -1,0 +1,9 @@
+---
+/** Marco estándar para imágenes grandes (portada, retrato, episodio, póster). */
+interface Props { tone?: "jester" | "pomni" | "cyan"; class?: string }
+const { tone = "jester", class: extra } = Astro.props;
+const shadow = { jester: "shadow-pop", pomni: "shadow-pop-pink", cyan: "shadow-pop-cyan" }[tone];
+---
+<div class:list={["overflow-hidden rounded-3xl border-2 border-ink-600 bg-ink-800", shadow, extra]}>
+  <slot />
+</div>
