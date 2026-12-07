@@ -1,0 +1,7 @@
+{
+  "url": "https://api.tvmaze.com/search/shows?q=amazing%20digital%20circus%20sideshow",
+  "status": 200,
+  "contentType": "application/json; charset=UTF-8",
+  "retrieved_at": "2026-12-07T21:49:05.798Z",
+  "body": "[]"
+}

@@ -1,0 +1,69 @@
+[
+  {
+    "id": 1,
+    "slug": "tadc",
+    "name": "The Amazing Digital Circus",
+    "status": "ended",
+    "first_aired": "2023-10-13",
+    "last_aired": "2026-06-19",
+    "creator": "Gooseworx",
+    "studio": "Glitch Productions",
+    "platforms": [
+      "YouTube",
+      "Netflix"
+    ],
+    "episode_count": 9,
+    "description": "A psychological dark comedy animated web series created, written, and directed by Gooseworx and produced by Glitch Productions. It follows a group of humans—Pomni, Jax, Ragatha, Gangle, Kinger, and Zooble—trapped inside a surreal virtual reality circus overseen by an erratic AI ringmaster named Caine.",
+    "poster_path": "/series/tadc.webp",
+    "sources": [
+      {
+        "url": "https://www.tvmaze.com/shows/72128/the-amazing-digital-circus",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://tadc.fandom.com/wiki/The_Amazing_Digital_Circus_(Series)",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "sideshow",
+    "name": "The Amazing Digital Circus: Sideshow",
+    "status": "upcoming",
+    "first_aired": "2026-12-11",
+    "last_aired": null,
+    "creator": "Sel (Writer & Director); Gooseworx (Creative Supervisor)",
+    "studio": "Glitch Productions",
+    "platforms": [
+      "YouTube"
+    ],
+    "episode_count": 7,
+    "description": "A canonical 7-episode spin-off miniseries announced on December 4, 2026, written and directed by Sel with creative supervision from Gooseworx. Each episode runs around 10+ minutes and follows the gang's adventures and pastimes before, between, and maybe even after the events of the main show.",
+    "poster_path": "/series/sideshow.webp",
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=9LxtGUJ-M2o",
+        "retrieved_at": "2026-12-07T21:38:01.000Z",
+        "license": "All Rights Reserved (GLITCH Productions / YouTube)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://tadc.fandom.com/wiki/The_Amazing_Digital_Circus%3A_Sideshow",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+]

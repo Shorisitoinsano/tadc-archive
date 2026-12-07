@@ -1,0 +1,1425 @@
+[
+  {
+    "id": 1,
+    "slug": "pomni",
+    "name": "Pomni",
+    "aliases": [
+      "XDDCC",
+      "Abigail Brooks"
+    ],
+    "species_or_type": "Human (Jester Digital Avatar)",
+    "role": "main",
+    "status": "active",
+    "description": "A nervous, paranoid woman who is the most recent human trapped inside the Amazing Digital Circus, taking the form of a red-and-blue cartoon jester. Initially desperate to find an exit, she gradually adapts and becomes a compassionate anchor for the group.",
+    "first_appearance_episode_id": 1,
+    "episode_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      16
+    ],
+    "voice_actor_ids": [
+      1
+    ],
+    "portrait_path": "/characters/1.webp",
+    "phrases": [
+      "Well, it's possible.",
+      "W-w-wait? Huh, where am I?",
+      "How do I take this headset off?!",
+      "Oh God, why can't I remember my name?!"
+    ],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Pomni",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://api.tvmaze.com/shows/72128/cast",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "ragatha",
+    "name": "Ragatha",
+    "aliases": [
+      "Brave knight",
+      "Suzie Joanne Ackerman"
+    ],
+    "species_or_type": "Human (Ragdoll Digital Avatar)",
+    "role": "main",
+    "status": "active",
+    "description": "A kindly, optimistic woman in the form of a one-eyed ragdoll who tries to keep everyone's spirits up and maintain her sanity by looking for the silver lining in Caine's chaotic adventures.",
+    "first_appearance_episode_id": 1,
+    "episode_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      14,
+      16
+    ],
+    "voice_actor_ids": [
+      2
+    ],
+    "portrait_path": "/characters/2.webp",
+    "phrases": [
+      "WHY ARE THERE SO MANY KNIVES BACK HERE!?",
+      "I wish someone would flirt with me...",
+      "I've been through worse."
+    ],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Ragatha",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://api.tvmaze.com/shows/72128/cast",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "slug": "jax",
+    "name": "Jax",
+    "aliases": [
+      "Rabbitoid",
+      "Leeroy Mateo"
+    ],
+    "species_or_type": "Human (Purple Rabbit Digital Avatar)",
+    "role": "main",
+    "status": "abstracted",
+    "description": "A tall purple cartoon rabbit wearing pink overalls who copes with captivity through sarcasm, pranks, and bullying. Deeply scarred by past abstractions of his friends Ribbit and Kaufmo, he ultimately abstracts in the series finale 'Remember'.",
+    "first_appearance_episode_id": 1,
+    "episode_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      14,
+      16
+    ],
+    "voice_actor_ids": [
+      3
+    ],
+    "portrait_path": "/characters/3.webp",
+    "phrases": [
+      "Heh, she still thinks this is a dream.",
+      "C'mon ladies, let's go harass the clown.",
+      "Ladies first. No, wait, why would I say that?"
+    ],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Jax",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://api.tvmaze.com/shows/72128/cast",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "slug": "gangle",
+    "name": "Gangle",
+    "aliases": [
+      "Crybaby",
+      "Zoey Raghavan"
+    ],
+    "species_or_type": "Human (Ribbon & Masks Digital Avatar)",
+    "role": "main",
+    "status": "active",
+    "description": "A timid, sensitive woman composed of red ribbons who wears interchangeable comedy and tragedy masks. Her fragile comedy mask is frequently broken, leaving her in a melancholic state unless supported by friends like Zooble.",
+    "first_appearance_episode_id": 1,
+    "episode_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      14,
+      16
+    ],
+    "voice_actor_ids": [
+      4
+    ],
+    "portrait_path": "/characters/4.webp",
+    "phrases": [
+      "They broke my comedy mask...",
+      "Oh, I always lose.",
+      "You didn't even do anything.",
+      "Did you remember to get my comedy mask?"
+    ],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Gangle",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://api.tvmaze.com/shows/72128/cast",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "slug": "zooble",
+    "name": "Zooble",
+    "aliases": [
+      "Zoobie",
+      "Riley Verselis"
+    ],
+    "species_or_type": "Human (Mix-and-Match Toy Digital Avatar)",
+    "role": "main",
+    "status": "active",
+    "description": "An irritable yet empathetic human trapped in a modular mix-and-match toy body they struggle to feel comfortable in. Zooble frequently skips Caine's adventures and develops a close, supportive bond with Gangle.",
+    "first_appearance_episode_id": 1,
+    "episode_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      14,
+      16
+    ],
+    "voice_actor_ids": [
+      5
+    ],
+    "portrait_path": "/characters/5.webp",
+    "phrases": [
+      "I'm not doing that again.",
+      "No! God! I don't want an in-house adventure.",
+      "Hey! KINGER YOU MOTHER F-"
+    ],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Zooble",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://api.tvmaze.com/shows/72128/cast",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "slug": "kinger",
+    "name": "Kinger",
+    "aliases": [
+      "Hoo-ha",
+      "Grant Best"
+    ],
+    "species_or_type": "Human (King Chess Piece Digital Avatar)",
+    "role": "main",
+    "status": "active",
+    "description": "The longest-standing human in the circus, appearing as a royal king chess piece. Eccentric and forgetful in bright light, Kinger becomes calm and lucid in darkness, revealing his past as one of the circus's original programmers and his love for his abstracted wife Queenie.",
+    "first_appearance_episode_id": 1,
+    "episode_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      14,
+      15,
+      16
+    ],
+    "voice_actor_ids": [
+      6
+    ],
+    "portrait_path": "/characters/6.webp",
+    "phrases": [
+      "Did someone say something about an insect collection?",
+      "My impenetrable fortress!",
+      "Oh, yeah, thank you for the recap.",
+      "Boy, we're not very good at this, are we?"
+    ],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Kinger",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://api.tvmaze.com/shows/72128/cast",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "slug": "caine",
+    "name": "Caine",
+    "aliases": [
+      "Boss",
+      "Creative Artificial Intelligence Networking Entity"
+    ],
+    "species_or_type": "Artificial Intelligence (Anthropomorphic Dentures)",
+    "role": "main",
+    "status": "active",
+    "description": "The flamboyant, erratic AI ringmaster of the Amazing Digital Circus with floating dentures and mismatched eyes for a head. Desperate for the humans' approval through daily adventures, he spirals into crisis in Episodes 6–8 before returning humbled in the finale.",
+    "first_appearance_episode_id": 1,
+    "episode_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      15,
+      16
+    ],
+    "voice_actor_ids": [
+      7
+    ],
+    "portrait_path": "/characters/7.webp",
+    "phrases": [
+      "Welcome to the Amazing Digital Circus!",
+      "What do you think of XDDCC?",
+      "YOU PARASITE!!",
+      "...Why are you like this?"
+    ],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Caine",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://api.tvmaze.com/shows/72128/cast",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "slug": "bubble",
+    "name": "Bubble",
+    "aliases": [
+      "Parasite"
+    ],
+    "species_or_type": "Artificial Intelligence (Soap Bubble)",
+    "role": "main",
+    "status": "active",
+    "description": "Caine's chaotic, sharp-toothed soap bubble AI assistant who helps run circus logistics and regularly startles Caine with bizarre non-sequiturs.",
+    "first_appearance_episode_id": 1,
+    "episode_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      16
+    ],
+    "voice_actor_ids": [
+      8
+    ],
+    "portrait_path": "/characters/8.webp",
+    "phrases": [
+      "Made with all the love I'm legally allowed to give.",
+      "Explain to Daddy Bubble how bad thing?"
+    ],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Bubble",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://api.tvmaze.com/shows/72128/cast",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "slug": "gummigoo",
+    "name": "Gummigoo",
+    "aliases": [
+      "Bandit Fella"
+    ],
+    "species_or_type": "NPC (Anthropomorphic Gummy Alligator)",
+    "role": "supporting",
+    "status": "active",
+    "description": "An Australian-accented gummy alligator bandit NPC from Candy Canyon Kingdom. After discovering he is a fabricated NPC in Episode 2, he bonds deeply with Pomni before Caine deletes him—later reappearing in Episode 4 without memories of her.",
+    "first_appearance_episode_id": 2,
+    "episode_ids": [
+      2,
+      4,
+      5,
+      8,
+      10
+    ],
+    "voice_actor_ids": [
+      9
+    ],
+    "portrait_path": "/characters/9.webp",
+    "phrases": [
+      "Hey! Quit muckin' about and get back up here!",
+      "I want you to tell me exactly what I am."
+    ],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Gummigoo",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://api.tvmaze.com/shows/72128/cast",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "slug": "kaufmo",
+    "name": "Kaufmo",
+    "aliases": [
+      "Kaufmo the Clown"
+    ],
+    "species_or_type": "Human (Pierrot Clown Digital Avatar, formerly)",
+    "role": "supporting",
+    "status": "abstracted",
+    "description": "A former human resident and close friend of Jax and Ribbit whose avatar was a clown. Obsessed with finding an exit, he abstracted just before Pomni's arrival and was locked in the Cellar by Caine.",
+    "first_appearance_episode_id": 1,
+    "episode_ids": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "voice_actor_ids": [
+      10
+    ],
+    "portrait_path": "/characters/10.webp",
+    "phrases": [
+      "Can't even tell it's not real.",
+      "What's up, guys?"
+    ],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Kaufmo",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://api.tvmaze.com/shows/72128/cast",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "slug": "queenie",
+    "name": "Queenie",
+    "aliases": [
+      "Honey",
+      "Destiny Best"
+    ],
+    "species_or_type": "Human (Queen Chess Piece Digital Avatar, formerly)",
+    "role": "supporting",
+    "status": "abstracted",
+    "description": "Kinger's entomologist wife and former circus resident whose avatar was a black queen chess piece. Her abstraction deeply shaped Kinger's memories and his compassion toward Pomni.",
+    "first_appearance_episode_id": 1,
+    "episode_ids": [
+      1,
+      3,
+      8,
+      15
+    ],
+    "voice_actor_ids": [
+      11
+    ],
+    "portrait_path": "/characters/11.webp",
+    "phrases": [
+      "Another chess piece, huh? How are you holding up?",
+      "It's quite strange, isn't it?"
+    ],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Queenie",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://api.tvmaze.com/shows/72128/cast",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "ribbit",
+    "name": "Ribbit",
+    "aliases": [
+      "Leah"
+    ],
+    "species_or_type": "Human (Anthropomorphic Frog Digital Avatar, formerly)",
+    "role": "supporting",
+    "status": "abstracted",
+    "description": "A former human resident in the form of a green cartoon frog who was Jax and Kaufmo's close friend before abstracting following a painful falling-out with Jax.",
+    "first_appearance_episode_id": 5,
+    "episode_ids": [
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "voice_actor_ids": [
+      12
+    ],
+    "portrait_path": "/characters/12.webp",
+    "phrases": [
+      "Heh. I remember that feeling. It goes away eventually.",
+      "He laughed! Yes, yes, yes, we did it!"
+    ],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Ribbit",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "scratch",
+    "name": "Scratch",
+    "aliases": [
+      "The first abstraction",
+      "Mike Dobby"
+    ],
+    "species_or_type": "Human (Anthropomorphic Dog Digital Avatar, formerly)",
+    "role": "supporting",
+    "status": "abstracted",
+    "description": "The very first human to abstract in the Amazing Digital Circus, originally appearing as an anthropomorphic dog avatar and seen in flashbacks in Episodes 8 and 9.",
+    "first_appearance_episode_id": 1,
+    "episode_ids": [
+      1,
+      4,
+      8,
+      9
+    ],
+    "voice_actor_ids": [],
+    "portrait_path": null,
+    "phrases": [
+      "You can't torture him! He didn't do anything yet!"
+    ],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Scratch",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "slug": "abel",
+    "name": "Abel",
+    "aliases": [
+      "The Mysterious Mannequin"
+    ],
+    "species_or_type": "NPC / Artificial Intelligence (Mannequin)",
+    "role": "antagonist",
+    "status": "deleted",
+    "description": "A mysterious mannequin spotted lurking in the background across earlier episodes before posing as a circus developer offering an escape route in 'Beach Episode'—ultimately revealed to be Caine's fabricated NPC.",
+    "first_appearance_episode_id": 2,
+    "episode_ids": [
+      2,
+      3,
+      4,
+      5,
+      7
+    ],
+    "voice_actor_ids": [
+      13
+    ],
+    "portrait_path": "/characters/14.webp",
+    "phrases": [
+      "I think I've found the way to leave.",
+      "My name... is Abel.",
+      "Make the right choice."
+    ],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Abel",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "slug": "gloink-queen",
+    "name": "Gloink Queen",
+    "aliases": [
+      "Big Gloopy Monster"
+    ],
+    "species_or_type": "NPC (Giant Dotted Worm)",
+    "role": "antagonist",
+    "status": "active",
+    "description": "The pompous, giant worm-like ruler of the Gloinks in the Pilot who seeks to turn everything in the circus into Gloinks, later returning as a customer at Spudsy's.",
+    "first_appearance_episode_id": 1,
+    "episode_ids": [
+      1,
+      4,
+      6,
+      8,
+      9
+    ],
+    "voice_actor_ids": [
+      14
+    ],
+    "portrait_path": "/characters/15.webp",
+    "phrases": [
+      "I am Gloinks, you will be Gloinks!"
+    ],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Gloink_Queen",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://api.tvmaze.com/shows/72128/cast",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "slug": "gloinks",
+    "name": "Gloinks",
+    "aliases": [
+      "Humanoid hash browns"
+    ],
+    "species_or_type": "NPC (Geometric Pest Creatures)",
+    "role": "npc",
+    "status": "active",
+    "description": "Swarming, mischievous geometric creatures from Caine's in-house Pilot adventure that steal anything they encounter, including Zooble's body parts.",
+    "first_appearance_episode_id": 1,
+    "episode_ids": [
+      1,
+      4,
+      6,
+      9
+    ],
+    "voice_actor_ids": [],
+    "portrait_path": null,
+    "phrases": [],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Gloinks",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "slug": "sun",
+    "name": "Sun",
+    "aliases": [],
+    "species_or_type": "Artificial Intelligence (Living Star)",
+    "role": "npc",
+    "status": "active",
+    "description": "The volatile, cheerful-yet-homicidal living sun hovering over the circus grounds who alternates between friendly greetings and wanting to kill Caine.",
+    "first_appearance_episode_id": 1,
+    "episode_ids": [
+      1,
+      5,
+      7
+    ],
+    "voice_actor_ids": [
+      15
+    ],
+    "portrait_path": "/characters/17.webp",
+    "phrases": [
+      "Hi, Caine! I'm gonna kill you!",
+      "Wow! What a good day! Wow!"
+    ],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Sun",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://api.tvmaze.com/shows/72128/cast",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "slug": "moon",
+    "name": "Moon",
+    "aliases": [],
+    "species_or_type": "Artificial Intelligence (Living Moon)",
+    "role": "npc",
+    "status": "active",
+    "description": "The affectionate living moon hovering over the circus grounds who openly professes her love for Caine, much to his embarrassment.",
+    "first_appearance_episode_id": 1,
+    "episode_ids": [
+      1,
+      5,
+      9
+    ],
+    "voice_actor_ids": [
+      8
+    ],
+    "portrait_path": "/characters/18.webp",
+    "phrases": [
+      "Hello, Caine. I love you.",
+      "It may take time, but all good things do."
+    ],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Moon",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://api.tvmaze.com/shows/72128/cast",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "slug": "chad",
+    "name": "Chad",
+    "aliases": [
+      "Lad"
+    ],
+    "species_or_type": "NPC (Anthropomorphic Gummy Alligator)",
+    "role": "npc",
+    "status": "active",
+    "description": "One of Gummigoo's loyal gummy alligator bandit partners from Candy Canyon Kingdom who assists in the maple syrup heist.",
+    "first_appearance_episode_id": 2,
+    "episode_ids": [
+      2,
+      4,
+      8
+    ],
+    "voice_actor_ids": [
+      9
+    ],
+    "portrait_path": "/characters/19.webp",
+    "phrases": [
+      "Me arms aren't short enough to shift the gear!"
+    ],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Chad",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://api.tvmaze.com/shows/72128/cast",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "slug": "max",
+    "name": "Max",
+    "aliases": [
+      "Lad"
+    ],
+    "species_or_type": "NPC (Anthropomorphic Gummy Alligator)",
+    "role": "npc",
+    "status": "active",
+    "description": "The larger, enthusiastic gummy alligator partner in Gummigoo's bandit crew from Candy Canyon Kingdom.",
+    "first_appearance_episode_id": 2,
+    "episode_ids": [
+      2,
+      4,
+      8
+    ],
+    "voice_actor_ids": [
+      16
+    ],
+    "portrait_path": "/characters/20.webp",
+    "phrases": [
+      "Me arms aren't long enough.",
+      "I saw the reaper wink at me..."
+    ],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Max",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://api.tvmaze.com/shows/72128/cast",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "slug": "princess-loolilalu",
+    "name": "Princess Loolilalu",
+    "aliases": [
+      "The Princess",
+      "Loo"
+    ],
+    "species_or_type": "NPC (Candy Humanoid)",
+    "role": "npc",
+    "status": "unknown",
+    "description": "The polite candy ruler of the Candy Canyon Kingdom who sends the circus cast to retrieve the kingdom's stolen maple syrup.",
+    "first_appearance_episode_id": 2,
+    "episode_ids": [
+      2,
+      8,
+      10
+    ],
+    "voice_actor_ids": [
+      17
+    ],
+    "portrait_path": "/characters/21.webp",
+    "phrases": [
+      "Oh, please. Call me Loo.",
+      "Farewell, good knights. I have every faith in you!"
+    ],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Princess_Loolilalu",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://api.tvmaze.com/shows/72128/cast",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "slug": "the-fudge",
+    "name": "The Fudge",
+    "aliases": [
+      "Fudge Monster"
+    ],
+    "species_or_type": "NPC (Fudge Monster)",
+    "role": "antagonist",
+    "status": "unknown",
+    "description": "A colossal, eloquent chocolate fudge monster banished from the Candy Canyon Kingdom for devouring its candy citizens.",
+    "first_appearance_episode_id": 2,
+    "episode_ids": [
+      2,
+      8,
+      10
+    ],
+    "voice_actor_ids": [
+      18
+    ],
+    "portrait_path": "/characters/22.webp",
+    "phrases": [
+      "Is it really murder if it's delicious? Answer me that."
+    ],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/The_Fudge",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://api.tvmaze.com/shows/72128/cast",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "slug": "baron-mildenhall",
+    "name": "Baron Mildenhall",
+    "aliases": [
+      "Baron Theodore Mildenhall"
+    ],
+    "species_or_type": "NPC (Spirit)",
+    "role": "antagonist",
+    "status": "undead",
+    "description": "The deceased aristocrat and hunter behind the haunted Mildenhall Manor whose recorded tape logs guide—and trap—Pomni and Kinger.",
+    "first_appearance_episode_id": 3,
+    "episode_ids": [
+      3,
+      10
+    ],
+    "voice_actor_ids": [
+      19
+    ],
+    "portrait_path": "/characters/23.webp",
+    "phrases": [
+      "Okay, I won't."
+    ],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Baron_Mildenhall",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://api.tvmaze.com/shows/72128/cast",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      }
+    ]
+  },
+  {
+    "id": 24,
+    "slug": "martha-mildenhall",
+    "name": "Martha Mildenhall",
+    "aliases": [],
+    "species_or_type": "NPC (Ghost Humanoid)",
+    "role": "npc",
+    "status": "undead",
+    "description": "The genteel, hospitable ghost wife of Baron Mildenhall who hosts Ragatha, Gangle, and Jax for tea on the pacifist route of Mildenhall Manor.",
+    "first_appearance_episode_id": 3,
+    "episode_ids": [
+      3,
+      10
+    ],
+    "voice_actor_ids": [
+      4
+    ],
+    "portrait_path": "/characters/24.webp",
+    "phrases": [],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Martha_Mildenhall",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://api.tvmaze.com/shows/72128/cast",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      }
+    ]
+  },
+  {
+    "id": 25,
+    "slug": "ghostly",
+    "name": "Ghostly",
+    "aliases": [],
+    "species_or_type": "NPC (Ghost)",
+    "role": "npc",
+    "status": "inactive",
+    "description": "The overly cheerful cartoon ghost guide of Mildenhall Manor who gets sucked into Jax's vacuum cleaner mid-introduction.",
+    "first_appearance_episode_id": 3,
+    "episode_ids": [
+      3,
+      10
+    ],
+    "voice_actor_ids": [
+      20
+    ],
+    "portrait_path": "/characters/25.webp",
+    "phrases": [
+      "Hi, I'm Ghostly! And I'll be your guide today!"
+    ],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Ghostly",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://api.tvmaze.com/shows/72128/cast",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      }
+    ]
+  },
+  {
+    "id": 26,
+    "slug": "angel",
+    "name": "Angel",
+    "aliases": [
+      "The Creature",
+      "Evil Angel"
+    ],
+    "species_or_type": "NPC (Undead Angelic Monster)",
+    "role": "antagonist",
+    "status": "inactive",
+    "description": "The terrifying, eyeless corpse of an angel hunted by Baron Mildenhall that stalks Pomni and Kinger through the mature horror wing of Mildenhall Manor.",
+    "first_appearance_episode_id": 3,
+    "episode_ids": [
+      3,
+      5,
+      8
+    ],
+    "voice_actor_ids": [
+      15
+    ],
+    "portrait_path": "/characters/26.webp",
+    "phrases": [],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Angel",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://api.tvmaze.com/shows/72128/cast",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      }
+    ]
+  },
+  {
+    "id": 27,
+    "slug": "orbsman",
+    "name": "Orbsman",
+    "aliases": [],
+    "species_or_type": "NPC (Humanoid Orb Creature)",
+    "role": "npc",
+    "status": "active",
+    "description": "A bizarre humanoid assembled out of colored spheres from a prior adventure who visits Spudsy's speaking in garbled gibberish to order a Number 57.",
+    "first_appearance_episode_id": 4,
+    "episode_ids": [
+      4,
+      10
+    ],
+    "voice_actor_ids": [
+      21
+    ],
+    "portrait_path": "/characters/27.webp",
+    "phrases": [
+      "Hello, I'm ready to order."
+    ],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Orbsman",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://api.tvmaze.com/shows/72128/cast",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      }
+    ]
+  },
+  {
+    "id": 28,
+    "slug": "disappearing-guy",
+    "name": "Disappearing Guy",
+    "aliases": [],
+    "species_or_type": "NPC (Mannequin)",
+    "role": "npc",
+    "status": "active",
+    "description": "A deadpan mannequin NPC who abruptly despawns mid-word whenever he begins speaking.",
+    "first_appearance_episode_id": 5,
+    "episode_ids": [
+      5,
+      6
+    ],
+    "voice_actor_ids": [
+      22
+    ],
+    "portrait_path": "/characters/28.webp",
+    "phrases": [
+      "Oh, sa-"
+    ],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Disappearing_Guy",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://api.tvmaze.com/shows/72128/cast",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      }
+    ]
+  },
+  {
+    "id": 29,
+    "slug": "ming",
+    "name": "Ming",
+    "aliases": [],
+    "species_or_type": "NPC (Mannequin)",
+    "role": "npc",
+    "status": "active",
+    "description": "A blue-capped mannequin NPC created by Caine as a pun on making assumptions, who unexpectedly wins Caine's 'Favorite Circus Character' award show.",
+    "first_appearance_episode_id": 6,
+    "episode_ids": [
+      6
+    ],
+    "voice_actor_ids": [
+      23
+    ],
+    "portrait_path": "/characters/29.webp",
+    "phrases": [],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Ming",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://api.tvmaze.com/shows/72128/cast",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      }
+    ]
+  },
+  {
+    "id": 30,
+    "slug": "evil-big-tops",
+    "name": "Evil Big Tops",
+    "aliases": [
+      "Evil Pomni",
+      "Evil Jax",
+      "Evil Ragatha",
+      "Bazooble",
+      "Coach Dictatorer",
+      "Evil Orbsman"
+    ],
+    "species_or_type": "NPC Group (Opposite-Personality Doppelgangers)",
+    "role": "antagonist",
+    "status": "active",
+    "description": "An opposing softball team of inverted-personality NPC duplicates of the main cast (Evil Pomni, Evil Jax, Evil Ragatha, Bazooble, Coach Dictatorer, and Evil Orbsman) introduced in 'Untitled' and teased to return in Sideshow.",
+    "first_appearance_episode_id": 5,
+    "episode_ids": [
+      5,
+      16
+    ],
+    "voice_actor_ids": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      21
+    ],
+    "portrait_path": "/characters/30.webp",
+    "phrases": [
+      "Uh, hi guys. I- I'm Evil Jax."
+    ],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Evil_Big_Tops",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://api.tvmaze.com/shows/72128/cast",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      }
+    ]
+  },
+  {
+    "id": 31,
+    "slug": "crappy-looking-fish",
+    "name": "Crappy Looking Fish",
+    "aliases": [
+      "Orange Talking Fish",
+      "Red Fish"
+    ],
+    "species_or_type": "NPC Duo (Low-Poly CGI Fish)",
+    "role": "npc",
+    "status": "unknown",
+    "description": "A pair of deliberately primitive 1990s-CGI talking fish swimming in the Digital Lake during 'Beach Episode'.",
+    "first_appearance_episode_id": 7,
+    "episode_ids": [
+      7
+    ],
+    "voice_actor_ids": [
+      24,
+      25
+    ],
+    "portrait_path": "/characters/31.webp",
+    "phrases": [
+      "I'm the one that tells lies!"
+    ],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Crappy_Looking_Fish",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://api.tvmaze.com/shows/72128/cast",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      }
+    ]
+  },
+  {
+    "id": 32,
+    "slug": "mannequins",
+    "name": "Mannequins",
+    "aliases": [
+      "NPC Mannequins"
+    ],
+    "species_or_type": "NPC (Wooden Artist Mannequins)",
+    "role": "minor",
+    "status": "active",
+    "description": "Blank wooden artist mannequins populating background locations, crowds, and restaurant booths throughout Caine's adventures.",
+    "first_appearance_episode_id": 1,
+    "episode_ids": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      8,
+      9
+    ],
+    "voice_actor_ids": [],
+    "portrait_path": null,
+    "phrases": [],
+    "sources": [
+      {
+        "url": "https://tadc.fandom.com/wiki/Mannequins",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+]

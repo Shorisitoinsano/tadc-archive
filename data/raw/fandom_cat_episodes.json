@@ -1,0 +1,7 @@
+{
+  "url": "https://tadc.fandom.com/api.php?action=query&list=categorymembers&cmtitle=Category:Episodes&cmlimit=100&format=json",
+  "status": 200,
+  "contentType": "application/json; charset=utf-8",
+  "retrieved_at": "2026-12-07T21:23:21.579Z",
+  "body": "{\"batchcomplete\":\"\",\"query\":{\"categorymembers\":[{\"pageid\":2386,\"ns\":0,\"title\":\"Episode Guide\"},{\"pageid\":16754,\"ns\":0,\"title\":\"Beach Episode\"},{\"pageid\":6211,\"ns\":0,\"title\":\"Candy Carrier Chaos!\"},{\"pageid\":10773,\"ns\":0,\"title\":\"Fast Food Masquerade\"},{\"pageid\":17714,\"ns\":0,\"title\":\"Hjsakldfhl\"},{\"pageid\":20505,\"ns\":0,\"title\":\"The Last Act\"},{\"pageid\":7997,\"ns\":0,\"title\":\"The Mystery Of Mildenhall Manor\"},{\"pageid\":1786,\"ns\":0,\"title\":\"The Amazing Digital Circus (Pilot)\"},{\"pageid\":21793,\"ns\":0,\"title\":\"Remember\"},{\"pageid\":26056,\"ns\":0,\"title\":\"Stimming\"},{\"pageid\":14443,\"ns\":0,\"title\":\"They All Get Guns\"},{\"pageid\":12791,\"ns\":0,\"title\":\"Untitled\"},{\"pageid\":16339,\"ns\":14,\"title\":\"Category:2023 Episodes\"},{\"pageid\":12889,\"ns\":14,\"title\":\"Category:2024 Episodes\"},{\"pageid\":14188,\"ns\":14,\"title\":\"Category:2025 Episodes\"},{\"pageid\":17721,\"ns\":14,\"title\":\"Category:2026 Episodes\"}]}}"
+}

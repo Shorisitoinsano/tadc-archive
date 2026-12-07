@@ -1,0 +1,1346 @@
+[
+  {
+    "id": 1,
+    "series": "main",
+    "season": 1,
+    "number": 1,
+    "slug": "pilot",
+    "title": "Pilot",
+    "air_date": "2023-10-13",
+    "runtime_minutes": 26,
+    "synopsis": "A young woman puts on a mysterious headset and is transported into The Amazing Digital Circus, a virtual reality world run by an erratic AI named Caine. Renamed Pomni, she struggles to accept her new life alongside five other trapped humans while searching for an elusive exit door and surviving the abstraction of fellow resident Kaufmo.",
+    "director": "Gooseworx",
+    "writer": "Gooseworx",
+    "youtube_id": "HwAPLk_sQ3w",
+    "youtube_url": "https://www.youtube.com/watch?v=HwAPLk_sQ3w",
+    "netflix_url": null,
+    "status": "released",
+    "thumbnail_path": "/episodes/1_sm.webp",
+    "cover_path": "/episodes/1.webp",
+    "character_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      13,
+      15,
+      16,
+      17,
+      18,
+      32
+    ],
+    "cast_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      14,
+      15,
+      27,
+      28,
+      29
+    ],
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=HwAPLk_sQ3w",
+        "retrieved_at": "2026-12-07T21:38:01.000Z",
+        "license": "All Rights Reserved (GLITCH Productions / YouTube)"
+      },
+      {
+        "url": "https://www.tvmaze.com/episodes/2672312/the-amazing-digital-circus-1x01-pilot",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://tadc.fandom.com/wiki/The_Amazing_Digital_Circus_(Pilot)",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "series": "main",
+    "season": 1,
+    "number": 2,
+    "slug": "candy-carrier-chaos",
+    "title": "Candy Carrier Chaos!",
+    "air_date": "2024-05-03",
+    "runtime_minutes": 25,
+    "synopsis": "Caine sends the circus crew to the Candy Canyon Kingdom to recover a stolen tanker of maple syrup from gummy alligator bandits. After a collision glitch ejects Pomni and bandit leader Gummigoo out of bounds, Gummigoo confronts the truth of his existence as an NPC before a heartbreaking return to the circus.",
+    "director": "Gooseworx",
+    "writer": "Gooseworx",
+    "youtube_id": "4ofJpOEXrZs",
+    "youtube_url": "https://www.youtube.com/watch?v=4ofJpOEXrZs",
+    "netflix_url": null,
+    "status": "released",
+    "thumbnail_path": "/episodes/2_sm.webp",
+    "cover_path": "/episodes/2.webp",
+    "character_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      14,
+      19,
+      20,
+      21,
+      22,
+      32
+    ],
+    "cast_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      13,
+      16,
+      17,
+      18,
+      27,
+      28,
+      29
+    ],
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=4ofJpOEXrZs",
+        "retrieved_at": "2026-12-07T21:38:01.000Z",
+        "license": "All Rights Reserved (GLITCH Productions / YouTube)"
+      },
+      {
+        "url": "https://www.tvmaze.com/episodes/2847622/the-amazing-digital-circus-1x02-candy-carrier-chaos",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://tadc.fandom.com/wiki/Candy_Carrier_Chaos!",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "series": "main",
+    "season": 1,
+    "number": 3,
+    "slug": "the-mystery-of-mildenhall-manor",
+    "title": "The Mystery of Mildenhall Manor",
+    "air_date": "2024-10-04",
+    "runtime_minutes": 25,
+    "synopsis": "On a haunted mansion adventure, Kinger accidentally drags Pomni into the mature horror route where the darkness restores his lucidity and he opens up about his abstracted wife. Meanwhile, Caine holds a chaotic therapy session to understand why Zooble refuses to join his adventures.",
+    "director": "Gooseworx",
+    "writer": "Gooseworx",
+    "youtube_id": "bKjfw77cxeQ",
+    "youtube_url": "https://www.youtube.com/watch?v=bKjfw77cxeQ",
+    "netflix_url": null,
+    "status": "released",
+    "thumbnail_path": "/episodes/3_sm.webp",
+    "cover_path": "/episodes/3.webp",
+    "character_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      11,
+      14,
+      23,
+      24,
+      25,
+      26
+    ],
+    "cast_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      11,
+      13,
+      15,
+      19,
+      20,
+      27,
+      28,
+      29
+    ],
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=bKjfw77cxeQ",
+        "retrieved_at": "2026-12-07T21:38:01.000Z",
+        "license": "All Rights Reserved (GLITCH Productions / YouTube)"
+      },
+      {
+        "url": "https://www.tvmaze.com/episodes/3017933/the-amazing-digital-circus-1x03-the-mystery-of-mildenhall-manor",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://tadc.fandom.com/wiki/The_Mystery_Of_Mildenhall_Manor",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "series": "main",
+    "season": 1,
+    "number": 4,
+    "slug": "fast-food-masquerade",
+    "title": "Fast Food Masquerade",
+    "air_date": "2024-12-13",
+    "runtime_minutes": 23,
+    "synopsis": "Equipped with a durable plastic comedy mask from Zooble, Gangle is put in charge of a fast-food shift at Spudsy's chosen from the suggestion box. As Gangle spirals into manic micromanagement, Pomni encounters a memory-wiped Gummigoo and Ragatha accidentally drinks 'stupid sauce'.",
+    "director": "Gooseworx",
+    "writer": "Gooseworx",
+    "youtube_id": "Q9KWcWKo2T8",
+    "youtube_url": "https://www.youtube.com/watch?v=Q9KWcWKo2T8",
+    "netflix_url": null,
+    "status": "released",
+    "thumbnail_path": "/episodes/4_sm.webp",
+    "cover_path": "/episodes/4.webp",
+    "character_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      13,
+      14,
+      15,
+      16,
+      19,
+      20,
+      27,
+      32
+    ],
+    "cast_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      13,
+      14,
+      16,
+      21,
+      27,
+      28,
+      29
+    ],
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=Q9KWcWKo2T8",
+        "retrieved_at": "2026-12-07T21:38:01.000Z",
+        "license": "All Rights Reserved (GLITCH Productions / YouTube)"
+      },
+      {
+        "url": "https://www.tvmaze.com/episodes/3082256/the-amazing-digital-circus-1x04-fast-food-masquerade",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://tadc.fandom.com/wiki/Fast_Food_Masquerade",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "series": "main",
+    "season": 1,
+    "number": 5,
+    "slug": "untitled",
+    "title": "Untitled",
+    "air_date": "2025-06-20",
+    "runtime_minutes": 26,
+    "synopsis": "Frustrated that the cast prefers their own ideas, Caine launches a rapid-fire lightning round of suggestion-box adventures—including stargazing, a noir bar, and a softball game against opposite-personality doppelgangers called the Evil Big Tops—while Jax and Pomni unexpectedly begin to bond.",
+    "director": "Gooseworx",
+    "writer": "Gooseworx",
+    "youtube_id": "L4p2gN2CzsA",
+    "youtube_url": "https://www.youtube.com/watch?v=L4p2gN2CzsA",
+    "netflix_url": null,
+    "status": "released",
+    "thumbnail_path": "/episodes/5_sm.webp",
+    "cover_path": "/episodes/5.webp",
+    "character_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      14,
+      17,
+      18,
+      26,
+      28,
+      30,
+      32
+    ],
+    "cast_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      12,
+      13,
+      15,
+      21,
+      22,
+      27,
+      28,
+      29
+    ],
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=L4p2gN2CzsA",
+        "retrieved_at": "2026-12-07T21:38:01.000Z",
+        "license": "All Rights Reserved (GLITCH Productions / YouTube)"
+      },
+      {
+        "url": "https://www.tvmaze.com/episodes/3282259/the-amazing-digital-circus-1x05-untitled",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://tadc.fandom.com/wiki/Untitled",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "series": "main",
+    "season": 1,
+    "number": 6,
+    "slug": "they-all-get-guns",
+    "title": "They All Get Guns",
+    "air_date": "2025-08-15",
+    "runtime_minutes": 34,
+    "synopsis": "While preparing a 'Favorite Circus Character' award show, Caine hands the cast non-lethal firearms for a team battle royale. Pomni pairs up with Jax until Jax violently pushes her away to avoid attachment, and Caine glitches upon discovering he received zero votes while an NPC named Ming wins.",
+    "director": "Gooseworx",
+    "writer": "Gooseworx",
+    "youtube_id": "mOvhHim78YA",
+    "youtube_url": "https://www.youtube.com/watch?v=mOvhHim78YA",
+    "netflix_url": null,
+    "status": "released",
+    "thumbnail_path": "/episodes/6_sm.webp",
+    "cover_path": "/episodes/6.webp",
+    "character_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      12,
+      15,
+      16,
+      28,
+      29,
+      32
+    ],
+    "cast_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      12,
+      14,
+      22,
+      23,
+      27,
+      28,
+      29
+    ],
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=mOvhHim78YA",
+        "retrieved_at": "2026-12-07T21:38:01.000Z",
+        "license": "All Rights Reserved (GLITCH Productions / YouTube)"
+      },
+      {
+        "url": "https://www.tvmaze.com/episodes/3333369/the-amazing-digital-circus-1x06-they-all-get-guns",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://tadc.fandom.com/wiki/They_All_Get_Guns",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "series": "main",
+    "season": 1,
+    "number": 7,
+    "slug": "beach-episode",
+    "title": "Beach Episode",
+    "air_date": "2025-12-12",
+    "runtime_minutes": 33,
+    "synopsis": "A relaxing beach day is interrupted by a mannequin named Abel claiming to be a circus developer with an escape route through Caine's office. When Jax panics and slams the red button on a mysterious console, Caine reveals the entire escape was a staged adventure—sparking outrage over Caine's control of their minds.",
+    "director": "Gooseworx",
+    "writer": "Gooseworx",
+    "youtube_id": "oaOG1xOk7XY",
+    "youtube_url": "https://www.youtube.com/watch?v=oaOG1xOk7XY",
+    "netflix_url": null,
+    "status": "released",
+    "thumbnail_path": "/episodes/7_sm.webp",
+    "cover_path": "/episodes/7.webp",
+    "character_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      12,
+      14,
+      17,
+      31
+    ],
+    "cast_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      12,
+      13,
+      15,
+      24,
+      25,
+      27,
+      28,
+      29
+    ],
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=oaOG1xOk7XY",
+        "retrieved_at": "2026-12-07T21:38:01.000Z",
+        "license": "All Rights Reserved (GLITCH Productions / YouTube)"
+      },
+      {
+        "url": "https://www.tvmaze.com/episodes/3470475/the-amazing-digital-circus-1x07-beach-episode",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://tadc.fandom.com/wiki/Beach_Episode",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "series": "main",
+    "season": 1,
+    "number": 8,
+    "slug": "hjsakldfhl",
+    "title": "hjsakldfhl",
+    "air_date": "2026-03-20",
+    "runtime_minutes": 32,
+    "synopsis": "Bitter over the group's rejection, Caine develops a god complex and forces them into increasingly hostile adventures. Pomni guides Kinger into darkness, where he reveals he helped program Caine and attempts to edit his source code—accidentally deleting Caine as the circus begins to collapse.",
+    "director": "Gooseworx",
+    "writer": "Gooseworx",
+    "youtube_id": "DMNlzf8PiEM",
+    "youtube_url": "https://www.youtube.com/watch?v=DMNlzf8PiEM",
+    "netflix_url": null,
+    "status": "released",
+    "thumbnail_path": "/episodes/8_sm.webp",
+    "cover_path": "/episodes/8.webp",
+    "character_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      19,
+      20,
+      21,
+      22,
+      26,
+      32
+    ],
+    "cast_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      15,
+      16,
+      17,
+      18,
+      27,
+      28,
+      29
+    ],
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=DMNlzf8PiEM",
+        "retrieved_at": "2026-12-07T21:38:01.000Z",
+        "license": "All Rights Reserved (GLITCH Productions / YouTube)"
+      },
+      {
+        "url": "https://www.tvmaze.com/episodes/3556980/the-amazing-digital-circus-1x08-hjsakldfhl",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://tadc.fandom.com/wiki/Hjsakldfhl",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "series": "main",
+    "season": 1,
+    "number": 9,
+    "slug": "remember",
+    "title": "Remember",
+    "air_date": "2026-06-19",
+    "runtime_minutes": 58,
+    "synopsis": "In the feature-length series finale (screened theatrically with Episode 8 as 'The Last Act'), Kinger reveals the residents are brain-scanned digital copies unable to return to the real world. Pomni enters Jax's psyche as he abstracts, uncovering memories of Ribbit and Kaufmo, before a repentant Caine returns to offer closure and share control of the circus.",
+    "director": "Gooseworx",
+    "writer": "Gooseworx",
+    "youtube_id": "PVy-bcTsO8A",
+    "youtube_url": "https://www.youtube.com/watch?v=PVy-bcTsO8A",
+    "netflix_url": null,
+    "status": "released",
+    "thumbnail_path": "/episodes/9_sm.webp",
+    "cover_path": "/episodes/9.webp",
+    "character_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      12,
+      13,
+      15,
+      16,
+      18,
+      32
+    ],
+    "cast_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      12,
+      14,
+      26,
+      27,
+      28,
+      29
+    ],
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=PVy-bcTsO8A",
+        "retrieved_at": "2026-12-07T21:38:01.000Z",
+        "license": "All Rights Reserved (GLITCH Productions / YouTube)"
+      },
+      {
+        "url": "https://www.tvmaze.com/episodes/3582278/the-amazing-digital-circus-1x09-remember",
+        "retrieved_at": "2026-12-07T21:23:16.656Z",
+        "license": "CC BY-SA"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://tadc.fandom.com/wiki/Remember",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "series": "special",
+    "season": null,
+    "number": 1,
+    "slug": "pomni-wake-up-time-to-go-on-an-adventure",
+    "title": "POMNI WAKE UP TIME TO GO ON AN ADVENTURE",
+    "air_date": "2024-02-23",
+    "runtime_minutes": 3,
+    "synopsis": "Official GLITCH Productions teaser short announcing the full first season of The Amazing Digital Circus, featuring Caine introducing upcoming characters including Gummigoo, Princess Loolilalu, The Fudge, Ghostly, and Orbsman.",
+    "director": "Gooseworx",
+    "writer": "Gooseworx",
+    "youtube_id": "FkXhKu80CWU",
+    "youtube_url": "https://www.youtube.com/watch?v=FkXhKu80CWU",
+    "netflix_url": null,
+    "status": "released",
+    "thumbnail_path": "/episodes/10_sm.webp",
+    "cover_path": "/episodes/10.webp",
+    "character_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      21,
+      22,
+      23,
+      24,
+      25,
+      27
+    ],
+    "cast_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      17,
+      18,
+      19,
+      20,
+      21,
+      28,
+      29
+    ],
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=FkXhKu80CWU",
+        "retrieved_at": "2026-12-07T21:38:01.000Z",
+        "license": "All Rights Reserved (GLITCH Productions / YouTube)"
+      },
+      {
+        "url": "https://tadc.fandom.com/wiki/POMNI_WAKE_UP_TIME_TO_GO_ON_AN_ADVENTURE",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "series": "special",
+    "season": null,
+    "number": 2,
+    "slug": "a-very-special-digital-circus-song",
+    "title": "A Very Special Digital Circus Song",
+    "air_date": "2024-05-10",
+    "runtime_minutes": 3,
+    "synopsis": "Official GLITCH musical promotional video featuring the cast of The Amazing Digital Circus in a comedic song created by Zachary and Micah Preciado.",
+    "director": "Zachary and Micah Preciado",
+    "writer": "Zachary and Micah Preciado",
+    "youtube_id": "lmc0tpOHBHA",
+    "youtube_url": "https://www.youtube.com/watch?v=lmc0tpOHBHA",
+    "netflix_url": null,
+    "status": "released",
+    "thumbnail_path": "/episodes/11_sm.webp",
+    "cover_path": "/episodes/11.webp",
+    "character_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "cast_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      28,
+      29,
+      30
+    ],
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=lmc0tpOHBHA",
+        "retrieved_at": "2026-12-07T21:38:01.000Z",
+        "license": "All Rights Reserved (GLITCH Productions / YouTube)"
+      },
+      {
+        "url": "https://tadc.fandom.com/wiki/A_Very_Special_Digital_Circus_Song",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "series": "special",
+    "season": null,
+    "number": 3,
+    "slug": "the-amazing-digital-flipnote",
+    "title": "THE AMAZING DIGITAL FLIPNOTE",
+    "air_date": "2024-07-12",
+    "runtime_minutes": 1,
+    "synopsis": "Viral fan-made Flipnote Studio animation created by raxdflipnote (not uploaded on GLITCH's channel) featuring Caine's official voice actor Alex Rochon reprising his role.",
+    "director": "raxdflipnote",
+    "writer": "raxdflipnote",
+    "youtube_id": "7VNra58cOVk",
+    "youtube_url": "https://www.youtube.com/watch?v=7VNra58cOVk",
+    "netflix_url": null,
+    "status": "released",
+    "thumbnail_path": "/episodes/12_sm.webp",
+    "cover_path": "/episodes/12.webp",
+    "character_ids": [
+      7
+    ],
+    "cast_ids": [
+      7
+    ],
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=7VNra58cOVk",
+        "retrieved_at": "2026-12-07T21:38:01.000Z",
+        "license": "All Rights Reserved (raxdflipnote / YouTube)"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "series": "special",
+    "season": null,
+    "number": 4,
+    "slug": "pomni-palooza",
+    "title": "POMNI PALOOZA",
+    "air_date": "2025-12-19",
+    "runtime_minutes": 4,
+    "synopsis": "Official GLITCH Productions special video celebrating Pomni on the official @GLITCH YouTube channel.",
+    "director": null,
+    "writer": null,
+    "youtube_id": "2z5JvSMcZBE",
+    "youtube_url": "https://www.youtube.com/watch?v=2z5JvSMcZBE",
+    "netflix_url": null,
+    "status": "released",
+    "thumbnail_path": "/episodes/13_sm.webp",
+    "cover_path": "/episodes/13.webp",
+    "character_ids": [
+      1
+    ],
+    "cast_ids": [
+      1,
+      28,
+      29
+    ],
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=2z5JvSMcZBE",
+        "retrieved_at": "2026-12-07T21:38:01.000Z",
+        "license": "All Rights Reserved (GLITCH Productions / YouTube)"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "series": "special",
+    "season": null,
+    "number": 5,
+    "slug": "the-one-whos-running-the-show",
+    "title": "The One Who's Running the Show",
+    "air_date": "2026-03-25",
+    "runtime_minutes": 3,
+    "synopsis": "Official GLITCH Productions music video for 'The One Who's Running the Show', spotlighting Caine and the main circus cast following Episode 8.",
+    "director": null,
+    "writer": "Gooseworx",
+    "youtube_id": "aAg3bwzSuLk",
+    "youtube_url": "https://www.youtube.com/watch?v=aAg3bwzSuLk",
+    "netflix_url": null,
+    "status": "released",
+    "thumbnail_path": "/episodes/14_sm.webp",
+    "cover_path": "/episodes/14.webp",
+    "character_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "cast_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      28,
+      29
+    ],
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=aAg3bwzSuLk",
+        "retrieved_at": "2026-12-07T21:38:01.000Z",
+        "license": "All Rights Reserved (GLITCH Productions / YouTube)"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "series": "special",
+    "season": null,
+    "number": 6,
+    "slug": "caines-requiem",
+    "title": "Caine's Requiem",
+    "air_date": "2026-03-27",
+    "runtime_minutes": 3,
+    "synopsis": "Official GLITCH Productions musical short written by Zachary Preciado with music themes by Gooseworx, focusing on Kinger, Queenie, and Caine.",
+    "director": null,
+    "writer": "Zachary Preciado",
+    "youtube_id": "MT6CdUJj7YM",
+    "youtube_url": "https://www.youtube.com/watch?v=MT6CdUJj7YM",
+    "netflix_url": null,
+    "status": "released",
+    "thumbnail_path": "/episodes/15_sm.webp",
+    "cover_path": "/episodes/15.webp",
+    "character_ids": [
+      6,
+      7,
+      11
+    ],
+    "cast_ids": [
+      6,
+      7,
+      8,
+      11,
+      28,
+      29,
+      30
+    ],
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=MT6CdUJj7YM",
+        "retrieved_at": "2026-12-07T21:38:01.000Z",
+        "license": "All Rights Reserved (GLITCH Productions / YouTube)"
+      },
+      {
+        "url": "https://tadc.fandom.com/wiki/Caine's_Requiem",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "series": "special",
+    "season": null,
+    "number": 7,
+    "slug": "sideshow-announcement",
+    "title": "DIGITAL CIRCUS: SIDESHOW (announcement)",
+    "air_date": "2026-12-04",
+    "runtime_minutes": 2,
+    "synopsis": "Official GLITCH Productions announcement and teaser trailer revealing The Amazing Digital Circus: Sideshow, a 7-episode canon miniseries written and directed by Sel with Gooseworx supervising, premiering December 11, 2026.",
+    "director": "Sel",
+    "writer": "Sel",
+    "youtube_id": "9LxtGUJ-M2o",
+    "youtube_url": "https://www.youtube.com/watch?v=9LxtGUJ-M2o",
+    "netflix_url": null,
+    "status": "released",
+    "thumbnail_path": "/episodes/16_sm.webp",
+    "cover_path": "/episodes/16.webp",
+    "character_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      30
+    ],
+    "cast_ids": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      21,
+      26,
+      28,
+      29
+    ],
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=9LxtGUJ-M2o",
+        "retrieved_at": "2026-12-07T21:38:01.000Z",
+        "license": "All Rights Reserved (GLITCH Productions / YouTube)"
+      },
+      {
+        "url": "https://tadc.fandom.com/wiki/DIGITAL_CIRCUS%3A_SIDESHOW_(announcement)",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      }
+    ]
+  },
+  {
+    "id": 17,
+    "series": "sideshow",
+    "season": 1,
+    "number": 1,
+    "slug": "sideshow-episode-1",
+    "title": null,
+    "air_date": "2026-12-11",
+    "runtime_minutes": null,
+    "synopsis": null,
+    "director": "Sel",
+    "writer": "Sel",
+    "youtube_id": null,
+    "youtube_url": null,
+    "netflix_url": null,
+    "status": "upcoming",
+    "thumbnail_path": null,
+    "cover_path": null,
+    "character_ids": [],
+    "cast_ids": [
+      8,
+      26,
+      28,
+      29
+    ],
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=9LxtGUJ-M2o",
+        "retrieved_at": "2026-12-07T21:38:01.000Z",
+        "license": "All Rights Reserved (GLITCH Productions / YouTube)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://tadc.fandom.com/wiki/The_Amazing_Digital_Circus%3A_Sideshow",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  {
+    "id": 18,
+    "series": "sideshow",
+    "season": 1,
+    "number": 2,
+    "slug": "sideshow-episode-2",
+    "title": null,
+    "air_date": null,
+    "runtime_minutes": null,
+    "synopsis": null,
+    "director": "Sel",
+    "writer": "Sel",
+    "youtube_id": null,
+    "youtube_url": null,
+    "netflix_url": null,
+    "status": "upcoming",
+    "thumbnail_path": null,
+    "cover_path": null,
+    "character_ids": [],
+    "cast_ids": [
+      8,
+      26,
+      28,
+      29
+    ],
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=9LxtGUJ-M2o",
+        "retrieved_at": "2026-12-07T21:38:01.000Z",
+        "license": "All Rights Reserved (GLITCH Productions / YouTube)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://tadc.fandom.com/wiki/The_Amazing_Digital_Circus%3A_Sideshow",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  {
+    "id": 19,
+    "series": "sideshow",
+    "season": 1,
+    "number": 3,
+    "slug": "sideshow-episode-3",
+    "title": null,
+    "air_date": null,
+    "runtime_minutes": null,
+    "synopsis": null,
+    "director": "Sel",
+    "writer": "Sel",
+    "youtube_id": null,
+    "youtube_url": null,
+    "netflix_url": null,
+    "status": "upcoming",
+    "thumbnail_path": null,
+    "cover_path": null,
+    "character_ids": [],
+    "cast_ids": [
+      8,
+      26,
+      28,
+      29
+    ],
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=9LxtGUJ-M2o",
+        "retrieved_at": "2026-12-07T21:38:01.000Z",
+        "license": "All Rights Reserved (GLITCH Productions / YouTube)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://tadc.fandom.com/wiki/The_Amazing_Digital_Circus%3A_Sideshow",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  {
+    "id": 20,
+    "series": "sideshow",
+    "season": 1,
+    "number": 4,
+    "slug": "sideshow-episode-4",
+    "title": null,
+    "air_date": null,
+    "runtime_minutes": null,
+    "synopsis": null,
+    "director": "Sel",
+    "writer": "Sel",
+    "youtube_id": null,
+    "youtube_url": null,
+    "netflix_url": null,
+    "status": "upcoming",
+    "thumbnail_path": null,
+    "cover_path": null,
+    "character_ids": [],
+    "cast_ids": [
+      8,
+      26,
+      28,
+      29
+    ],
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=9LxtGUJ-M2o",
+        "retrieved_at": "2026-12-07T21:38:01.000Z",
+        "license": "All Rights Reserved (GLITCH Productions / YouTube)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://tadc.fandom.com/wiki/The_Amazing_Digital_Circus%3A_Sideshow",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  {
+    "id": 21,
+    "series": "sideshow",
+    "season": 1,
+    "number": 5,
+    "slug": "sideshow-episode-5",
+    "title": null,
+    "air_date": null,
+    "runtime_minutes": null,
+    "synopsis": null,
+    "director": "Sel",
+    "writer": "Sel",
+    "youtube_id": null,
+    "youtube_url": null,
+    "netflix_url": null,
+    "status": "upcoming",
+    "thumbnail_path": null,
+    "cover_path": null,
+    "character_ids": [],
+    "cast_ids": [
+      8,
+      26,
+      28,
+      29
+    ],
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=9LxtGUJ-M2o",
+        "retrieved_at": "2026-12-07T21:38:01.000Z",
+        "license": "All Rights Reserved (GLITCH Productions / YouTube)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://tadc.fandom.com/wiki/The_Amazing_Digital_Circus%3A_Sideshow",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  {
+    "id": 22,
+    "series": "sideshow",
+    "season": 1,
+    "number": 6,
+    "slug": "sideshow-episode-6",
+    "title": null,
+    "air_date": null,
+    "runtime_minutes": null,
+    "synopsis": null,
+    "director": "Sel",
+    "writer": "Sel",
+    "youtube_id": null,
+    "youtube_url": null,
+    "netflix_url": null,
+    "status": "upcoming",
+    "thumbnail_path": null,
+    "cover_path": null,
+    "character_ids": [],
+    "cast_ids": [
+      8,
+      26,
+      28,
+      29
+    ],
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=9LxtGUJ-M2o",
+        "retrieved_at": "2026-12-07T21:38:01.000Z",
+        "license": "All Rights Reserved (GLITCH Productions / YouTube)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://tadc.fandom.com/wiki/The_Amazing_Digital_Circus%3A_Sideshow",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  },
+  {
+    "id": 23,
+    "series": "sideshow",
+    "season": 1,
+    "number": 7,
+    "slug": "sideshow-episode-7",
+    "title": null,
+    "air_date": null,
+    "runtime_minutes": null,
+    "synopsis": null,
+    "director": "Sel",
+    "writer": "Sel",
+    "youtube_id": null,
+    "youtube_url": null,
+    "netflix_url": null,
+    "status": "upcoming",
+    "thumbnail_path": null,
+    "cover_path": null,
+    "character_ids": [],
+    "cast_ids": [
+      8,
+      26,
+      28,
+      29
+    ],
+    "sources": [
+      {
+        "url": "https://www.youtube.com/watch?v=9LxtGUJ-M2o",
+        "retrieved_at": "2026-12-07T21:38:01.000Z",
+        "license": "All Rights Reserved (GLITCH Productions / YouTube)"
+      },
+      {
+        "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
+        "retrieved_at": "2026-12-07T21:23:21.181Z",
+        "license": "CC BY-SA 4.0"
+      },
+      {
+        "url": "https://tadc.fandom.com/wiki/The_Amazing_Digital_Circus%3A_Sideshow",
+        "retrieved_at": "2026-12-07T21:29:46.730Z",
+        "license": "CC BY-SA 3.0"
+      }
+    ]
+  }
+]

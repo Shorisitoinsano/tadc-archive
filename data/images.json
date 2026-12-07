@@ -1,0 +1,632 @@
+[
+  {
+    "id": "series-tadc",
+    "local_path": "/images/series/tadc.webp",
+    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/483/1207540.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 1074,
+    "height": 1280,
+    "retrieved_at": "2026-12-07T21:43:42.521Z"
+  },
+  {
+    "id": "series-sideshow",
+    "local_path": "/images/series/sideshow.webp",
+    "original_url": "https://img.youtube.com/vi/9LxtGUJ-M2o/maxresdefault.jpg",
+    "source_site": "YouTube (GLITCH)",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 1280,
+    "height": 720,
+    "retrieved_at": "2026-12-07T21:43:42.779Z"
+  },
+  {
+    "id": "episode-1",
+    "local_path": "/images/episodes/1.webp",
+    "original_url": "https://img.youtube.com/vi/HwAPLk_sQ3w/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 1280,
+    "height": 720,
+    "retrieved_at": "2026-12-07T21:43:43.701Z"
+  },
+  {
+    "id": "episode-1-sm",
+    "local_path": "/images/episodes/1_sm.webp",
+    "original_url": "https://img.youtube.com/vi/HwAPLk_sQ3w/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 640,
+    "height": 360,
+    "retrieved_at": "2026-12-07T21:43:43.701Z"
+  },
+  {
+    "id": "episode-2",
+    "local_path": "/images/episodes/2.webp",
+    "original_url": "https://img.youtube.com/vi/4ofJpOEXrZs/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 1280,
+    "height": 720,
+    "retrieved_at": "2026-12-07T21:43:44.763Z"
+  },
+  {
+    "id": "episode-2-sm",
+    "local_path": "/images/episodes/2_sm.webp",
+    "original_url": "https://img.youtube.com/vi/4ofJpOEXrZs/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 640,
+    "height": 360,
+    "retrieved_at": "2026-12-07T21:43:44.763Z"
+  },
+  {
+    "id": "episode-3",
+    "local_path": "/images/episodes/3.webp",
+    "original_url": "https://img.youtube.com/vi/bKjfw77cxeQ/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 1280,
+    "height": 720,
+    "retrieved_at": "2026-12-07T21:43:45.810Z"
+  },
+  {
+    "id": "episode-3-sm",
+    "local_path": "/images/episodes/3_sm.webp",
+    "original_url": "https://img.youtube.com/vi/bKjfw77cxeQ/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 640,
+    "height": 360,
+    "retrieved_at": "2026-12-07T21:43:45.810Z"
+  },
+  {
+    "id": "episode-4",
+    "local_path": "/images/episodes/4.webp",
+    "original_url": "https://img.youtube.com/vi/Q9KWcWKo2T8/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 1280,
+    "height": 720,
+    "retrieved_at": "2026-12-07T21:43:46.867Z"
+  },
+  {
+    "id": "episode-4-sm",
+    "local_path": "/images/episodes/4_sm.webp",
+    "original_url": "https://img.youtube.com/vi/Q9KWcWKo2T8/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 640,
+    "height": 360,
+    "retrieved_at": "2026-12-07T21:43:46.867Z"
+  },
+  {
+    "id": "episode-5",
+    "local_path": "/images/episodes/5.webp",
+    "original_url": "https://img.youtube.com/vi/L4p2gN2CzsA/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 1280,
+    "height": 720,
+    "retrieved_at": "2026-12-07T21:43:47.919Z"
+  },
+  {
+    "id": "episode-5-sm",
+    "local_path": "/images/episodes/5_sm.webp",
+    "original_url": "https://img.youtube.com/vi/L4p2gN2CzsA/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 640,
+    "height": 360,
+    "retrieved_at": "2026-12-07T21:43:47.919Z"
+  },
+  {
+    "id": "episode-6",
+    "local_path": "/images/episodes/6.webp",
+    "original_url": "https://img.youtube.com/vi/mOvhHim78YA/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 1280,
+    "height": 720,
+    "retrieved_at": "2026-12-07T21:43:48.971Z"
+  },
+  {
+    "id": "episode-6-sm",
+    "local_path": "/images/episodes/6_sm.webp",
+    "original_url": "https://img.youtube.com/vi/mOvhHim78YA/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 640,
+    "height": 360,
+    "retrieved_at": "2026-12-07T21:43:48.971Z"
+  },
+  {
+    "id": "episode-7",
+    "local_path": "/images/episodes/7.webp",
+    "original_url": "https://img.youtube.com/vi/oaOG1xOk7XY/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 1280,
+    "height": 720,
+    "retrieved_at": "2026-12-07T21:43:50.028Z"
+  },
+  {
+    "id": "episode-7-sm",
+    "local_path": "/images/episodes/7_sm.webp",
+    "original_url": "https://img.youtube.com/vi/oaOG1xOk7XY/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 640,
+    "height": 360,
+    "retrieved_at": "2026-12-07T21:43:50.028Z"
+  },
+  {
+    "id": "episode-8",
+    "local_path": "/images/episodes/8.webp",
+    "original_url": "https://img.youtube.com/vi/DMNlzf8PiEM/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 1280,
+    "height": 720,
+    "retrieved_at": "2026-12-07T21:43:51.087Z"
+  },
+  {
+    "id": "episode-8-sm",
+    "local_path": "/images/episodes/8_sm.webp",
+    "original_url": "https://img.youtube.com/vi/DMNlzf8PiEM/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 640,
+    "height": 360,
+    "retrieved_at": "2026-12-07T21:43:51.087Z"
+  },
+  {
+    "id": "episode-9",
+    "local_path": "/images/episodes/9.webp",
+    "original_url": "https://img.youtube.com/vi/PVy-bcTsO8A/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 1280,
+    "height": 720,
+    "retrieved_at": "2026-12-07T21:43:52.170Z"
+  },
+  {
+    "id": "episode-9-sm",
+    "local_path": "/images/episodes/9_sm.webp",
+    "original_url": "https://img.youtube.com/vi/PVy-bcTsO8A/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 640,
+    "height": 360,
+    "retrieved_at": "2026-12-07T21:43:52.170Z"
+  },
+  {
+    "id": "episode-10",
+    "local_path": "/images/episodes/10.webp",
+    "original_url": "https://img.youtube.com/vi/FkXhKu80CWU/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 1280,
+    "height": 720,
+    "retrieved_at": "2026-12-07T21:43:53.204Z"
+  },
+  {
+    "id": "episode-10-sm",
+    "local_path": "/images/episodes/10_sm.webp",
+    "original_url": "https://img.youtube.com/vi/FkXhKu80CWU/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 640,
+    "height": 360,
+    "retrieved_at": "2026-12-07T21:43:53.204Z"
+  },
+  {
+    "id": "episode-11",
+    "local_path": "/images/episodes/11.webp",
+    "original_url": "https://img.youtube.com/vi/lmc0tpOHBHA/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 1280,
+    "height": 720,
+    "retrieved_at": "2026-12-07T21:43:54.262Z"
+  },
+  {
+    "id": "episode-11-sm",
+    "local_path": "/images/episodes/11_sm.webp",
+    "original_url": "https://img.youtube.com/vi/lmc0tpOHBHA/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 640,
+    "height": 360,
+    "retrieved_at": "2026-12-07T21:43:54.262Z"
+  },
+  {
+    "id": "episode-12",
+    "local_path": "/images/episodes/12.webp",
+    "original_url": "https://img.youtube.com/vi/7VNra58cOVk/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© raxdflipnote (fan animation) / Original characters © Glitch Productions / Gooseworx",
+    "width": 1280,
+    "height": 720,
+    "retrieved_at": "2026-12-07T21:43:55.523Z"
+  },
+  {
+    "id": "episode-12-sm",
+    "local_path": "/images/episodes/12_sm.webp",
+    "original_url": "https://img.youtube.com/vi/7VNra58cOVk/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© raxdflipnote (fan animation) / Original characters © Glitch Productions / Gooseworx",
+    "width": 640,
+    "height": 360,
+    "retrieved_at": "2026-12-07T21:43:55.523Z"
+  },
+  {
+    "id": "episode-13",
+    "local_path": "/images/episodes/13.webp",
+    "original_url": "https://img.youtube.com/vi/2z5JvSMcZBE/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 1280,
+    "height": 720,
+    "retrieved_at": "2026-12-07T21:43:56.383Z"
+  },
+  {
+    "id": "episode-13-sm",
+    "local_path": "/images/episodes/13_sm.webp",
+    "original_url": "https://img.youtube.com/vi/2z5JvSMcZBE/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 640,
+    "height": 360,
+    "retrieved_at": "2026-12-07T21:43:56.383Z"
+  },
+  {
+    "id": "episode-14",
+    "local_path": "/images/episodes/14.webp",
+    "original_url": "https://img.youtube.com/vi/aAg3bwzSuLk/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 1280,
+    "height": 720,
+    "retrieved_at": "2026-12-07T21:43:57.433Z"
+  },
+  {
+    "id": "episode-14-sm",
+    "local_path": "/images/episodes/14_sm.webp",
+    "original_url": "https://img.youtube.com/vi/aAg3bwzSuLk/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 640,
+    "height": 360,
+    "retrieved_at": "2026-12-07T21:43:57.433Z"
+  },
+  {
+    "id": "episode-15",
+    "local_path": "/images/episodes/15.webp",
+    "original_url": "https://img.youtube.com/vi/MT6CdUJj7YM/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 1280,
+    "height": 720,
+    "retrieved_at": "2026-12-07T21:43:58.489Z"
+  },
+  {
+    "id": "episode-15-sm",
+    "local_path": "/images/episodes/15_sm.webp",
+    "original_url": "https://img.youtube.com/vi/MT6CdUJj7YM/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 640,
+    "height": 360,
+    "retrieved_at": "2026-12-07T21:43:58.489Z"
+  },
+  {
+    "id": "episode-16",
+    "local_path": "/images/episodes/16.webp",
+    "original_url": "https://img.youtube.com/vi/9LxtGUJ-M2o/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 1280,
+    "height": 720,
+    "retrieved_at": "2026-12-07T21:43:59.541Z"
+  },
+  {
+    "id": "episode-16-sm",
+    "local_path": "/images/episodes/16_sm.webp",
+    "original_url": "https://img.youtube.com/vi/9LxtGUJ-M2o/maxresdefault.jpg",
+    "source_site": "YouTube",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 640,
+    "height": 360,
+    "retrieved_at": "2026-12-07T21:43:59.541Z"
+  },
+  {
+    "id": "character-1",
+    "local_path": "/images/characters/1.webp",
+    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/566/1415906.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 395,
+    "height": 512,
+    "retrieved_at": "2026-12-07T21:44:00.107Z"
+  },
+  {
+    "id": "character-2",
+    "local_path": "/images/characters/2.webp",
+    "original_url": "http://static.tvmaze.com/uploads/images/original_untouched/566/1415910.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 408,
+    "height": 512,
+    "retrieved_at": "2026-12-07T21:44:01.607Z"
+  },
+  {
+    "id": "character-3",
+    "local_path": "/images/characters/3.webp",
+    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/566/1415908.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 381,
+    "height": 512,
+    "retrieved_at": "2026-12-07T21:44:02.157Z"
+  },
+  {
+    "id": "character-4",
+    "local_path": "/images/characters/4.webp",
+    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/566/1415911.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 375,
+    "height": 512,
+    "retrieved_at": "2026-12-07T21:44:03.229Z"
+  },
+  {
+    "id": "character-5",
+    "local_path": "/images/characters/5.webp",
+    "original_url": "http://static.tvmaze.com/uploads/images/original_untouched/566/1415912.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 335,
+    "height": 512,
+    "retrieved_at": "2026-12-07T21:44:04.568Z"
+  },
+  {
+    "id": "character-6",
+    "local_path": "/images/characters/6.webp",
+    "original_url": "http://static.tvmaze.com/uploads/images/original_untouched/566/1415909.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 360,
+    "height": 512,
+    "retrieved_at": "2026-12-07T21:44:05.672Z"
+  },
+  {
+    "id": "character-7",
+    "local_path": "/images/characters/7.webp",
+    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/566/1415907.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 369,
+    "height": 512,
+    "retrieved_at": "2026-12-07T21:44:06.376Z"
+  },
+  {
+    "id": "character-8",
+    "local_path": "/images/characters/8.webp",
+    "original_url": "http://static.tvmaze.com/uploads/images/original_untouched/566/1415921.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 432,
+    "height": 512,
+    "retrieved_at": "2026-12-07T21:44:07.718Z"
+  },
+  {
+    "id": "character-9",
+    "local_path": "/images/characters/9.webp",
+    "original_url": "http://static.tvmaze.com/uploads/images/original_untouched/566/1415924.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 191,
+    "height": 280,
+    "retrieved_at": "2026-12-07T21:44:08.760Z"
+  },
+  {
+    "id": "character-10",
+    "local_path": "/images/characters/10.webp",
+    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/629/1573733.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 390,
+    "height": 512,
+    "retrieved_at": "2026-12-07T21:44:09.524Z"
+  },
+  {
+    "id": "character-11",
+    "local_path": "/images/characters/11.webp",
+    "original_url": "http://static.tvmaze.com/uploads/images/original_untouched/618/1547011.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 366,
+    "height": 512,
+    "retrieved_at": "2026-12-07T21:44:10.917Z"
+  },
+  {
+    "id": "character-12",
+    "local_path": "/images/characters/12.webp",
+    "original_url": "http://static.tvmaze.com/uploads/images/original_untouched/629/1574144.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 341,
+    "height": 512,
+    "retrieved_at": "2026-12-07T21:44:12.043Z"
+  },
+  {
+    "id": "character-14",
+    "local_path": "/images/characters/14.webp",
+    "original_url": "http://static.tvmaze.com/uploads/images/original_untouched/603/1508461.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 251,
+    "height": 352,
+    "retrieved_at": "2026-12-07T21:44:13.944Z"
+  },
+  {
+    "id": "character-15",
+    "local_path": "/images/characters/15.webp",
+    "original_url": "http://static.tvmaze.com/uploads/images/original_untouched/566/1415922.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 343,
+    "height": 477,
+    "retrieved_at": "2026-12-07T21:44:15.031Z"
+  },
+  {
+    "id": "character-17",
+    "local_path": "/images/characters/17.webp",
+    "original_url": "http://static.tvmaze.com/uploads/images/original_untouched/603/1508460.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 410,
+    "height": 512,
+    "retrieved_at": "2026-12-07T21:44:17.488Z"
+  },
+  {
+    "id": "character-18",
+    "local_path": "/images/characters/18.webp",
+    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/575/1438344.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 392,
+    "height": 416,
+    "retrieved_at": "2026-12-07T21:44:17.899Z"
+  },
+  {
+    "id": "character-19",
+    "local_path": "/images/characters/19.webp",
+    "original_url": "http://static.tvmaze.com/uploads/images/original_untouched/563/1409051.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 386,
+    "height": 512,
+    "retrieved_at": "2026-12-07T21:44:19.301Z"
+  },
+  {
+    "id": "character-20",
+    "local_path": "/images/characters/20.webp",
+    "original_url": "http://static.tvmaze.com/uploads/images/original_untouched/563/1409049.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 345,
+    "height": 512,
+    "retrieved_at": "2026-12-07T21:44:20.358Z"
+  },
+  {
+    "id": "character-21",
+    "local_path": "/images/characters/21.webp",
+    "original_url": "http://static.tvmaze.com/uploads/images/original_untouched/566/1415928.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 352,
+    "height": 512,
+    "retrieved_at": "2026-12-07T21:44:21.462Z"
+  },
+  {
+    "id": "character-22",
+    "local_path": "/images/characters/22.webp",
+    "original_url": "http://static.tvmaze.com/uploads/images/original_untouched/566/1415927.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 297,
+    "height": 411,
+    "retrieved_at": "2026-12-07T21:44:56.706Z"
+  },
+  {
+    "id": "character-23",
+    "local_path": "/images/characters/23.webp",
+    "original_url": "http://static.tvmaze.com/uploads/images/original_untouched/563/1409045.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 273,
+    "height": 382,
+    "retrieved_at": "2026-12-07T21:44:23.500Z"
+  },
+  {
+    "id": "character-24",
+    "local_path": "/images/characters/24.webp",
+    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/563/1409047.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 401,
+    "height": 512,
+    "retrieved_at": "2026-12-07T21:44:24.224Z"
+  },
+  {
+    "id": "character-25",
+    "local_path": "/images/characters/25.webp",
+    "original_url": "http://static.tvmaze.com/uploads/images/original_untouched/563/1409046.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 329,
+    "height": 438,
+    "retrieved_at": "2026-12-07T21:44:25.559Z"
+  },
+  {
+    "id": "character-26",
+    "local_path": "/images/characters/26.webp",
+    "original_url": "http://static.tvmaze.com/uploads/images/original_untouched/594/1486555.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 338,
+    "height": 512,
+    "retrieved_at": "2026-12-07T21:44:57.861Z"
+  },
+  {
+    "id": "character-27",
+    "local_path": "/images/characters/27.webp",
+    "original_url": "http://static.tvmaze.com/uploads/images/original_untouched/563/1409040.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 366,
+    "height": 512,
+    "retrieved_at": "2026-12-07T21:44:27.689Z"
+  },
+  {
+    "id": "character-28",
+    "local_path": "/images/characters/28.webp",
+    "original_url": "http://static.tvmaze.com/uploads/images/original_untouched/575/1438995.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 366,
+    "height": 512,
+    "retrieved_at": "2026-12-07T21:44:28.823Z"
+  },
+  {
+    "id": "character-29",
+    "local_path": "/images/characters/29.webp",
+    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/583/1457544.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 448,
+    "height": 512,
+    "retrieved_at": "2026-12-07T21:44:29.538Z"
+  },
+  {
+    "id": "character-30",
+    "local_path": "/images/characters/30.webp",
+    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/575/1439423.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 434,
+    "height": 512,
+    "retrieved_at": "2026-12-07T21:44:58.448Z"
+  },
+  {
+    "id": "character-31",
+    "local_path": "/images/characters/31.webp",
+    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/603/1508783.jpg",
+    "source_site": "TVMaze",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 366,
+    "height": 512,
+    "retrieved_at": "2026-12-07T21:44:59.483Z"
+  }
+]
