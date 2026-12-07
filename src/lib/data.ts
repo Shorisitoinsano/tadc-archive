@@ -63,7 +63,6 @@ export const getSeriesBySlug = (slug: string) => series.find((s) => s.slug === s
 export const img = (path: string | null | undefined) => (path ? `/images${path}` : null);
 
 export const releasedEpisodes = () => episodes.filter((e) => e.status === "released");
-export const upcomingEpisodes = () => episodes.filter((e) => e.status !== "released");
 
 /** Orden de lectura: serie principal, especiales, SIDESHOW. */
 const order = { main: 0, special: 1, sideshow: 2 } as const;
