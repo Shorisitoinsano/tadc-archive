@@ -24,7 +24,7 @@ const first = c.first_appearance_episode_id ? getEpisode(c.first_appearance_epis
   <div class="pt-10"><Breadcrumb items={[{ label: "Personajes", href: "/personajes/" }, { label: c.name }]} /></div>
 
   <section class="grid gap-10 md:grid-cols-[minmax(0,20rem)_1fr]">
-    <div class="overflow-hidden rounded-3xl border-2 border-ink-600 bg-ink-800 shadow-pop-pink">
+    <div class="self-start overflow-hidden rounded-3xl border-2 border-ink-600 bg-ink-800 shadow-pop-pink">
       {portrait
         ? <img src={portrait} alt={`Retrato de ${c.name}`} width="512" height="512" fetchpriority="high" class="aspect-square w-full object-cover object-top" />
         : <div class="grid aspect-square place-items-center bg-linear-to-br from-ink-700 to-ink-800"><span class="font-display text-9xl font-extrabold text-jester">{c.name[0]}</span></div>}
