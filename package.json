@@ -12,17 +12,16 @@
     "validate": "node scripts/validate.mjs",
     "images": "node scripts/images.mjs",
     "sync": "node scripts/sync.mjs",
-    "test:api": "node scripts/test_api.mjs"
+    "test:api": "node scripts/test_api.mjs",
+    "cutout": "node scripts/cutout.mjs"
   },
   "dependencies": {
     "@fontsource-variable/bricolage-grotesque": "^5.2.0",
     "@fontsource-variable/space-grotesk": "^5.2.0",
     "@tailwindcss/vite": "^4.3.0",
     "astro": "^7.4.14",
+    "sharp": "^0.34.2",
     "tailwindcss": "^4.3.0",
     "zod": "^3.24.2"
-  },
-  "devDependencies": {
-    "sharp": "^0.34.2"
   }
 }

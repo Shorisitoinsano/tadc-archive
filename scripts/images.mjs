@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import sharp from "sharp";
+import { writePortraitWebp } from "./lib/cutout.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const DATA_DIR = path.join(ROOT, "data");
@@ -260,10 +261,12 @@ for (const ch of characters) {
     const dl = await fetchBuffer(c.url);
     if (!dl) continue;
     try {
-      const info = await sharp(dl.buf, { density: 150 })
+      // Recorta el fondo blanco (retratos de TVMaze en JPG); las capturas de escena se conservan tal cual.
+      const resized = await sharp(dl.buf, { density: 150 })
         .resize({ width: 512, height: 512, fit: "inside", withoutEnlargement: true })
-        .webp({ quality: 85 })
-        .toFile(outPath);
+        .png()
+        .toBuffer();
+      const { info } = await writePortraitWebp(resized, outPath);
       if (info.width >= 100 || info.height >= 100) {
         saved = { info, url: dl.url, site: c.site, retrieved_at: dl.retrieved_at };
         break;
