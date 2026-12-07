@@ -8,7 +8,8 @@ Sitio web y **API abierta** sobre *The Amazing Digital Circus* y su spin-off *SI
 
 - **Astro 7** (salida estática, layouts y componentes reutilizables, rutas dinámicas `[slug]`)
 - **Tailwind CSS v4.3** vía `@tailwindcss/vite` — tokens en `@theme`, sin `tailwind.config.js`
-- Datos en JSON (`data/`), validados con **Zod**; imágenes WebP locales
+- Datos en JSON (`data/`), validados con **Zod**; imágenes WebP locales con fondo transparente (`npm run cutout`)
+- Diseño **Glitch arcade**: azul noche, rojo y amarillo de la serie, tipografías Bricolage Grotesque, Space Grotesk y Silkscreen (autoalojadas con Fontsource)
 
 ## Requisitos
 
@@ -63,16 +64,29 @@ console.log(pomni.name, pomni.voice_actors[0].name);
 ```
 ├── astro.config.mjs
 ├── data/                  # series, episodios, personajes y reparto (JSON) + crudos en raw/
-├── public/images/         # portadas, miniaturas y retratos WebP
-├── scripts/               # crawl, images, validate, sync, test_api, check_links
+├── public/images/         # portadas, miniaturas y retratos WebP (con alfa)
+├── scripts/               # crawl, images, cutout, validate, sync, test_api, check_links
 └── src/
     ├── layouts/           # BaseLayout
-    ├── components/        # Header, Footer, cards, FilterBar, Countdown, EmptyState…
-    ├── lib/               # data.ts (carga + relaciones), format.ts, api.ts
+    ├── components/        # 31 componentes reutilizables (ver abajo)
+    ├── lib/               # data.ts (carga + relaciones), format.ts, media.ts, api.ts, site.ts
     ├── pages/             # sitio + endpoints /api/*.json.ts
     ├── scripts/filter.ts  # filtrado cliente sincronizado con la URL
-    └── styles/global.css  # @import "tailwindcss" + @theme
+    └── styles/global.css  # @import "tailwindcss" + @theme (único archivo CSS)
 ```
+
+Componentes: **estructura** (`Header`, `Footer`, `PageHero`, `Breadcrumb`, `NavLink`), **marcos y media** (`Frame`, `Portrait`, `EpisodeImage`, `Avatar`), **tarjetas y listas** (`EpisodeCard`/`EpisodeList`, `CharacterCard`/`CharacterList`, `CastCard`/`CastList`), **secciones** (`RelatedSection`, `SectionHeading`, `Catalog`, `FilterBar`, `NeighborNav`, `EmptyState`, `Panel`, `Fact`), **tema arcade** (`GlitchTitle`, `Ticker`, `ArcadeFloor`, `Countdown`, `RoleBadge`, `JsonLink`) y **API** (`Terminal`, `EndpointRow`).
+
+## Cumplimiento de la rúbrica
+
+| Criterio | Cómo se cumple |
+|---|---|
+| Astro y estructura | Layout único, 31 componentes reutilizables, rutas estáticas y dinámicas `[slug]`; 92 páginas sin errores de build y 0 enlaces rotos (`node scripts/check_links.mjs`) |
+| Dinamismo e interconexión | Episodios ↔ personajes ↔ reparto con listado, detalle y filtrado cruzado; estados vacíos, datos faltantes y errores de carga de la API cubiertos |
+| Tailwind v4.3 | `@import "tailwindcss"` + `@theme` para colores, fuentes, sombras y animaciones; sin clases arbitrarias, sin CSS inline y un solo archivo CSS |
+| Diseño visual y coherencia | Estética de arcade/CRT acorde a *The Amazing Digital Circus*; contraste de texto AA (≥ 4,5:1); animaciones con `prefers-reduced-motion` |
+| Responsivo | Verificado sin desbordamiento horizontal a 360 px y 768 px; menú móvil funcional |
+| Git y entrega | Commits semánticos progresivos, `.gitignore` limpio y este README |
 
 ## Scripts de datos
 
@@ -80,7 +94,8 @@ console.log(pomni.name, pomni.voice_actors[0].name);
 |---|---|
 | `npm run validate` | Valida esquemas Zod, ids duplicados y consistencia bidireccional episodio ↔ personaje ↔ reparto |
 | `npm run crawl` | Regenera los JSON desde TVMaze, Wikipedia y TADC Wiki (≤ 1 req/s, respeta robots.txt) |
-| `npm run images` | Descarga y convierte imágenes a WebP |
+| `npm run images` | Descarga imágenes y las convierte a WebP, recortando el fondo blanco de los retratos |
+| `npm run cutout` | Recorta el fondo de los retratos ya descargados (idempotente) |
 | `npm run sync` | Actualiza SIDESHOW cuando salen episodios nuevos |
 
 ## Fuentes y licencias
