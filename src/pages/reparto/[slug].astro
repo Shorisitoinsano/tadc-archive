@@ -22,7 +22,7 @@ const eps = resolve(p.episode_ids, getEpisode);
     <Avatar name={p.name} size="lg" />
     <div>
       <h1 class="text-5xl font-extrabold sm:text-6xl">{p.name}</h1>
-      <ul class="mt-4 flex flex-wrap gap-2">{p.roles.map((r) => <li class="badge bg-ink-700 text-cream">{crewRole(r)}</li>)}</ul>
+      <ul class="mt-4 flex flex-wrap gap-2">{p.roles.map((r) => <li class="badge bg-ink-700 text-paper">{crewRole(r)}</li>)}</ul>
       <div class="mt-5"><JsonLink href={`/api/cast/${p.slug}.json`} /></div>
     </div>
   </section>

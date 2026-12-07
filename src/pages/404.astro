@@ -1,10 +1,11 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+import GlitchTitle from "../components/GlitchTitle.astro";
 ---
 <BaseLayout title="Página no encontrada">
   <section class="py-24 text-center">
-    <p class="font-display text-9xl font-extrabold text-pomni">404</p>
-    <h1 class="mt-4 text-4xl font-extrabold">Esta puerta no lleva a ningún lado</h1>
+    <GlitchTitle text="404" as="p" class="text-8xl sm:text-9xl" />
+    <h1 class="mt-6 text-4xl font-extrabold">Esta puerta no lleva a ningún lado</h1>
     <p class="mx-auto mt-3 max-w-md text-muted">Caine dice que ese sector del circo está en construcción. Vuelve al inicio antes de que te abstraigas.</p>
     <a href="/" class="btn btn-primary mt-8">Volver al inicio</a>
   </section>

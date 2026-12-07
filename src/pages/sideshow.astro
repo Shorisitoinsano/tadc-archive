@@ -17,8 +17,8 @@ const poster = img(s?.poster_path);
 ---
 <BaseLayout title="SIDESHOW" description={s?.description}>
   <PageHero kicker="Spin-off canónico" title="SIDESHOW" description={s?.description} />
-  <section class="grid items-center gap-8 lg:grid-cols-[1fr_1.2fr]">
-    {poster && <Frame tone="cyan"><img src={poster} alt="Póster de SIDESHOW" width="1280" height="720" loading="lazy" class="aspect-video w-full object-cover" /></Frame>}
+  <section class="grid items-center gap-8 lg:grid-cols-2">
+    {poster && <Frame tone="blue" label="SIDESHOW.exe"><img src={poster} alt="Póster de SIDESHOW" width="1280" height="720" loading="lazy" class="aspect-video w-full object-cover" /></Frame>}
     <div class="space-y-6">
       <dl class="grid grid-cols-2 gap-4">
         <Fact label="Estado" tile>{statusText(s?.status ?? "upcoming")}</Fact>

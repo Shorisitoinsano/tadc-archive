@@ -5,6 +5,7 @@ import Frame from "../../components/Frame.astro";
 import EpisodeImage from "../../components/EpisodeImage.astro";
 import Fact from "../../components/Fact.astro";
 import JsonLink from "../../components/JsonLink.astro";
+import Panel from "../../components/Panel.astro";
 import RelatedSection from "../../components/RelatedSection.astro";
 import CharacterList from "../../components/CharacterList.astro";
 import CastList from "../../components/CastList.astro";
@@ -32,10 +33,10 @@ const neighbor = (n?: Episode) => (n ? { href: `/episodios/${n.slug}/`, title: e
 <BaseLayout title={episodeTitle(e)} description={e.synopsis ?? `Ficha de ${episodeTitle(e)}`} image={img(e.cover_path)}>
   <Breadcrumb items={[{ label: "Episodios", href: "/episodios/" }, { label: episodeTitle(e) }]} />
 
-  <section class="grid gap-8 lg:grid-cols-[1.4fr_1fr]">
-    <Frame><EpisodeImage episode={e} variant="cover" eager /></Frame>
-    <div class="flex flex-col justify-center">
-      <span class:list={["badge w-fit", upcoming ? "bg-cyan text-ink-950" : "bg-jester text-ink-950"]}>{episodeLabel(e)}</span>
+  <section class="grid gap-8 lg:grid-cols-5">
+    <Frame label={episodeLabel(e)} class="lg:col-span-3"><EpisodeImage episode={e} variant="cover" eager /></Frame>
+    <div class="flex flex-col justify-center lg:col-span-2">
+      <span class:list={["badge w-fit", upcoming ? "bg-sky text-ink-950" : "bg-yellow text-ink-950"]}>{episodeLabel(e)}</span>
       <h1 class="mt-4 text-4xl font-extrabold leading-tight sm:text-5xl">{episodeTitle(e)}</h1>
       <p class="mt-4 text-lg text-muted">{e.synopsis ?? "La sinopsis se publicará cuando se acerque el estreno."}</p>
       <div class="mt-6 flex flex-wrap gap-3">
@@ -46,9 +47,9 @@ const neighbor = (n?: Episode) => (n ? { href: `/episodios/${n.slug}/`, title: e
     </div>
   </section>
 
-  <dl class="mt-10 grid grid-cols-2 gap-4 rounded-3xl border-2 border-ink-700 bg-ink-900/70 p-6 sm:grid-cols-3 lg:grid-cols-5">
+  <Panel as="dl" class="mt-10 grid grid-cols-2 gap-4 p-6 sm:grid-cols-3 lg:grid-cols-5">
     {facts.map(([label, value]) => <Fact {label}>{value}</Fact>)}
-  </dl>
+  </Panel>
 
   <RelatedSection kicker="Relaciones" title="Personajes que aparecen" empty={!chars.length}
                   emptyTitle="Elenco aún secreto" emptyMessage="Los personajes de este episodio se revelarán tras su estreno.">
