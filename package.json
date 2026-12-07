@@ -1,0 +1,28 @@
+{
+  "name": "tadc-astro",
+  "type": "module",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Sitio web y API estática de The Amazing Digital Circus y SIDESHOW, construido con Astro y Tailwind CSS v4.3",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "crawl": "node scripts/crawl.mjs",
+    "validate": "node scripts/validate.mjs",
+    "images": "node scripts/images.mjs",
+    "sync": "node scripts/sync.mjs",
+    "test:api": "node scripts/test_api.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.2.0",
+    "@fontsource-variable/space-grotesk": "^5.2.0",
+    "@tailwindcss/vite": "^4.3.0",
+    "astro": "^7.4.14",
+    "tailwindcss": "^4.3.0",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "sharp": "^0.34.2"
+  }
+}
