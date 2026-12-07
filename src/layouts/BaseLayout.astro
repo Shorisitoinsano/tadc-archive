@@ -1,0 +1,32 @@
+---
+import "../styles/global.css";
+import Header from "../components/Header.astro";
+import Footer from "../components/Footer.astro";
+
+interface Props { title: string; description?: string; image?: string | null }
+const { title, description = "Guía fan de The Amazing Digital Circus y SIDESHOW: episodios, personajes, reparto y API abierta.", image } = Astro.props;
+const fullTitle = title === "Inicio" ? "TADC Archive · The Amazing Digital Circus" : `${title} · TADC Archive`;
+const ogImage = image ?? "/images/series/tadc.webp";
+---
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content={description} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content={ogImage} />
+    <meta name="theme-color" content="#0b0a1a" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>{fullTitle}</title>
+  </head>
+  <body class="min-h-dvh overflow-x-hidden">
+    <a href="#contenido" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded-full focus:bg-jester focus:px-4 focus:py-2 focus:font-bold focus:text-ink-950">Saltar al contenido</a>
+    <Header currentPath={Astro.url.pathname} />
+    <main id="contenido" class="mx-auto w-full overflow-x-clip max-w-7xl px-4 pb-24 sm:px-6 lg:px-8">
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>

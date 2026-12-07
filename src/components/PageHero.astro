@@ -1,0 +1,11 @@
+---
+interface Props { kicker: string; title: string; description?: string }
+const { kicker, title, description } = Astro.props;
+---
+<section class="pb-8 pt-12 sm:pt-16">
+  <slot name="breadcrumb" />
+  <p class="animate-rise text-sm font-bold uppercase tracking-[0.2em] text-cyan">{kicker}</p>
+  <h1 class="animate-rise mt-3 text-5xl font-extrabold leading-none sm:text-6xl lg:text-7xl">{title}</h1>
+  {description && <p class="animate-rise mt-5 max-w-2xl text-lg text-muted">{description}</p>}
+  <slot />
+</section>

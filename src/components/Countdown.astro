@@ -1,0 +1,30 @@
+---
+interface Props { target: string }
+const { target } = Astro.props;
+const units = ["días", "horas", "min", "seg"];
+---
+<div data-countdown={target} class="flex gap-3" role="timer" aria-live="off">
+  {units.map((u) => (
+    <div class="min-w-16 rounded-2xl border-2 border-ink-600 bg-ink-900 px-3 py-3 text-center sm:min-w-20">
+      <p data-unit={u} class="font-display text-3xl font-extrabold tabular-nums text-jester sm:text-4xl">--</p>
+      <p class="text-xs font-semibold uppercase tracking-wider text-muted">{u}</p>
+    </div>
+  ))}
+</div>
+<p data-countdown-done hidden class="font-display text-2xl font-bold text-jester">¡Ya está disponible!</p>
+
+<script>
+  document.querySelectorAll<HTMLElement>("[data-countdown]").forEach((root) => {
+    const target = new Date(`${root.dataset.countdown}T00:00:00-03:00`).getTime();
+    const done = root.nextElementSibling as HTMLElement | null;
+    const set = (u: string, v: number) => (root.querySelector(`[data-unit="${u}"]`)!.textContent = String(v).padStart(2, "0"));
+    const tick = () => {
+      const diff = target - Date.now();
+      if (diff <= 0) { root.hidden = true; if (done) done.hidden = false; return false; }
+      set("días", Math.floor(diff / 864e5)); set("horas", Math.floor(diff / 36e5) % 24);
+      set("min", Math.floor(diff / 6e4) % 60); set("seg", Math.floor(diff / 1e3) % 60);
+      return true;
+    };
+    if (tick()) { const id = setInterval(() => !tick() && clearInterval(id), 1000); }
+  });
+</script>

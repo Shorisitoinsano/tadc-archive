@@ -1,0 +1,11 @@
+---
+interface Props { title: string; href?: string; linkLabel?: string; kicker?: string }
+const { title, href, linkLabel = "Ver todos", kicker } = Astro.props;
+---
+<div class="mb-8 flex flex-wrap items-end justify-between gap-4">
+  <div>
+    {kicker && <p class="text-sm font-bold uppercase tracking-[0.2em] text-pomni">{kicker}</p>}
+    <h2 class="text-3xl font-extrabold sm:text-4xl">{title}</h2>
+  </div>
+  {href && <a href={href} class="font-bold text-jester underline-offset-4 hover:underline">{linkLabel} →</a>}
+</div>
