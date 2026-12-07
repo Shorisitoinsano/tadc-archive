@@ -7,7 +7,11 @@ import sharp from "sharp";
 const NEAR_WHITE = 236;   // min(r,g,b) >= esto => candidato a fondo
 const PURE_WHITE = 253;   // para bolsillos encerrados
 const POCKET_MIN_AREA = 0.004; // fracción mínima de la imagen para borrar un bolsillo
-const BAND = 2;           // px de suavizado alrededor del recorte
+const BAND = 3;           // capas de borde que se descontaminan
+const EDGE_ALPHA = [140, 215, 250]; // opacidad de las capas 1..BAND (borde suave sin halo)
+const HALO_MIN = 205;     // min(r,g,b) mínimo para considerar un píxel de borde como halo
+const HALO_CHROMA = 30;   // diferencia máxima max-min (halo = casi gris/blanco)
+const HALO_PASSES = 3;    // px de halo que se pueden erosionar
 
 const min3 = (d, o) => Math.min(d[o], d[o + 1], d[o + 2]);
 
@@ -60,28 +64,63 @@ export function cutoutWhite(rgba, width, height) {
     if (comp.length / n >= POCKET_MIN_AREA) { for (const p of comp) bg[p] = 1; }
   }
 
-  // Distancia (<= BAND) al fondo, para suavizar el borde
-  let dist = new Uint8Array(n).fill(255);
-  for (let i = 0; i < n; i++) if (bg[i]) dist[i] = 0;
-  for (let pass = 1; pass <= BAND; pass++) {
-    const next = dist.slice();
+  const nb4 = (p) => {
+    const x = p % width, y = (p / width) | 0, out = [];
+    if (x > 0) out.push(p - 1);
+    if (x < width - 1) out.push(p + 1);
+    if (y > 0) out.push(p - width);
+    if (y < height - 1) out.push(p + width);
+    return out;
+  };
+
+  // Erosiona el halo JPEG: píxeles claros y neutros (casi blancos/grises) pegados al fondo pasan a fondo.
+  // Un píxel con color (rosado, menta…) o muy oscuro se conserva, así no se comen rasgos pálidos del personaje.
+  const isHalo = (p) => {
+    const o = p * 4, mn = min3(data, o), mx = Math.max(data[o], data[o + 1], data[o + 2]);
+    return mn >= HALO_MIN && mx - mn <= HALO_CHROMA;
+  };
+  for (let pass = 0; pass < HALO_PASSES; pass++) {
+    const eat = [];
     for (let p = 0; p < n; p++) {
-      if (dist[p] !== 255) continue;
-      const x = p % width, y = (p / width) | 0;
-      if ((x > 0 && dist[p - 1] === pass - 1) || (x < width - 1 && dist[p + 1] === pass - 1) ||
-          (y > 0 && dist[p - width] === pass - 1) || (y < height - 1 && dist[p + width] === pass - 1)) next[p] = pass;
+      if (bg[p] || !isHalo(p)) continue;
+      if (nb4(p).some((q) => bg[q])) eat.push(p);
     }
-    dist = next;
+    for (const p of eat) bg[p] = 1;
+  }
+
+  // Capas de distancia al fondo: 1 = pegado al fondo, hasta BAND
+  const layer = new Uint8Array(n).fill(255);
+  let frontier = [];
+  for (let p = 0; p < n; p++) if (bg[p]) { layer[p] = 0; frontier.push(p); }
+  for (let L = 1; L <= BAND; L++) {
+    const next = [];
+    for (const p of frontier) for (const q of nb4(p)) if (layer[q] === 255) { layer[q] = L; next.push(q); }
+    frontier = next;
+  }
+
+  // Descontaminación: el color de las capas exteriores se toma de píxeles más internos (sin mezcla con blanco)
+  for (let L = BAND; L >= 1; L--) {
+    const updates = [];
+    for (let p = 0; p < n; p++) {
+      if (layer[p] !== L) continue;
+      const x = p % width, y = (p / width) | 0;
+      let r = 0, g = 0, b = 0, c = 0;
+      for (let dy = -2; dy <= 2; dy++) for (let dx = -2; dx <= 2; dx++) {
+        const xx = x + dx, yy = y + dy;
+        if (xx < 0 || yy < 0 || xx >= width || yy >= height) continue;
+        const q = yy * width + xx;
+        if (layer[q] > L && layer[q] !== 255 + 0 && !bg[q]) { const o = q * 4; r += data[o]; g += data[o + 1]; b += data[o + 2]; c++; }
+        else if (layer[q] === 255) { const o = q * 4; r += data[o]; g += data[o + 1]; b += data[o + 2]; c++; }
+      }
+      if (c) updates.push([p, r / c, g / c, b / c]);
+    }
+    for (const [p, r, g, b] of updates) { const o = p * 4; data[o] = r; data[o + 1] = g; data[o + 2] = b; }
   }
 
   for (let p = 0; p < n; p++) {
     const o = p * 4;
     if (bg[p]) { data[o] = data[o + 1] = data[o + 2] = data[o + 3] = 0; continue; }
-    if (dist[p] > BAND) { data[o + 3] = 255; continue; }
-    const w = Math.min(1, Math.max(0, (min3(data, o) - 185) / (255 - 185)));
-    const a = Math.max(0.05, 1 - w);
-    for (let c = 0; c < 3; c++) data[o + c] = Math.min(255, Math.max(0, Math.round((data[o + c] - 255 * (1 - a)) / a)));
-    data[o + 3] = Math.round(255 * a);
+    data[o + 3] = layer[p] <= BAND ? EDGE_ALPHA[layer[p] - 1] : 255;
   }
   return { data, width, height };
 }
