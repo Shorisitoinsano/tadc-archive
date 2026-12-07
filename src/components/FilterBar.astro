@@ -1,4 +1,5 @@
 ---
+import Panel from "./Panel.astro";
 /**
  * Barra de filtros declarativa. El script `filter.ts` lee data-* de las tarjetas
  * ([data-card]) y sincroniza los filtros con la URL (?clave=valor) para poder compartir vistas.
@@ -15,13 +16,13 @@ export interface Props {
 }
 const { chipsName, chips, chipsLabel, selects = [], searchPlaceholder = "Buscarâ€¦", noun } = Astro.props;
 ---
-<form data-filter-bar data-noun={noun} class="space-y-4 rounded-3xl border-2 border-ink-700 bg-ink-900/70 p-4 sm:p-5" onsubmit="return false" role="search">
+<Panel as="form" data-filter-bar data-noun={noun} role="search" class="space-y-4 p-4 sm:p-5">
   <div class="flex flex-wrap items-center gap-2" role="group" aria-label={chipsLabel}>
     <button type="button" class="chip" data-chip-name={chipsName} data-chip-value="" aria-pressed="true">Todos</button>
     {chips.map((c) => <button type="button" class="chip" data-chip-name={chipsName} data-chip-value={c.value} aria-pressed="false">{c.label}</button>)}
   </div>
-  <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr]">
-    <label class="block">
+  <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+    <label class="block lg:col-span-2">
       <span class="sr-only">Buscar</span>
       <input type="search" name="q" class="field" placeholder={searchPlaceholder} autocomplete="off" />
     </label>
@@ -37,6 +38,6 @@ const { chipsName, chips, chipsLabel, selects = [], searchPlaceholder = "Buscarâ
   </div>
   <div class="flex flex-wrap items-center justify-between gap-3">
     <p class="text-sm text-muted" data-filter-count aria-live="polite"></p>
-    <button type="button" class="text-sm font-bold text-cyan underline-offset-4 hover:underline" data-filter-reset hidden>Limpiar filtros</button>
+    <button type="button" class="font-pixel text-xs uppercase text-yellow underline-offset-4 hover:underline" data-filter-reset hidden>Limpiar filtros</button>
   </div>
-</form>
+</Panel>

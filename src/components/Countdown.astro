@@ -5,13 +5,13 @@ const units = ["días", "horas", "min", "seg"];
 ---
 <div data-countdown={target} class="flex gap-3" role="timer" aria-live="off">
   {units.map((u) => (
-    <div class="min-w-16 rounded-2xl border-2 border-ink-600 bg-ink-900 px-3 py-3 text-center sm:min-w-20">
-      <p data-unit={u} class="font-display text-3xl font-extrabold tabular-nums text-jester sm:text-4xl">--</p>
-      <p class="text-xs font-semibold uppercase tracking-wider text-muted">{u}</p>
+    <div class="min-w-16 border-2 border-blue bg-ink-900 px-3 py-3 text-center sm:min-w-20">
+      <p data-unit={u} class="font-pixel text-3xl tabular-nums text-yellow sm:text-4xl">--</p>
+      <p class="mt-1 font-pixel text-xs uppercase text-sky">{u}</p>
     </div>
   ))}
 </div>
-<p data-countdown-done hidden class="font-display text-2xl font-bold text-jester">¡Ya está disponible!</p>
+<p data-countdown-done hidden class="font-pixel text-xl uppercase text-yellow">¡Ya está disponible!</p>
 
 <script>
   document.querySelectorAll<HTMLElement>("[data-countdown]").forEach((root) => {

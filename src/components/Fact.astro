@@ -3,7 +3,7 @@
 interface Props { label: string; tile?: boolean }
 const { label, tile = false } = Astro.props;
 ---
-<div class:list={[tile && "rounded-2xl border-2 border-ink-700 bg-ink-900/70 p-4"]}>
+<div class:list={[tile && "border-2 border-blue bg-ink-900/80 p-4"]}>
   <dt class="eyebrow">{label}</dt>
-  <dd class="mt-1 font-display text-lg font-bold"><slot /></dd>
+  <dd class="mt-2 font-display text-lg font-bold"><slot /></dd>
 </div>

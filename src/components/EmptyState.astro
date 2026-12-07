@@ -1,10 +1,12 @@
 ---
+import Panel from "./Panel.astro";
+
 interface Props { title?: string; message?: string; id?: string; hidden?: boolean }
-const { title = "Nada por aquí… todavía", message = "No encontramos resultados. Prueba con otros filtros.", id, hidden = false } = Astro.props;
+const { title = "Sin datos", message = "No encontramos resultados. Prueba con otros filtros.", id, hidden = false } = Astro.props;
 ---
-<div id={id} hidden={hidden} role="status" class="rounded-2xl border-2 border-dashed border-ink-600 bg-ink-900/60 px-6 py-16 text-center">
-  <p class="text-5xl" aria-hidden="true">🫥</p>
+<Panel {id} {hidden} role="status" dashed class="px-6 py-16 text-center">
+  <p class="font-pixel text-4xl text-yellow" aria-hidden="true">[ ? ]</p>
   <h3 class="mt-4 text-2xl font-bold">{title}</h3>
   <p class="mx-auto mt-2 max-w-md text-muted">{message}</p>
   <slot />
-</div>
+</Panel>

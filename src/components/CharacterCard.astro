@@ -14,8 +14,8 @@ const actors = resolve(c.voice_actor_ids, getPerson);
    data-search={`${c.name} ${c.aliases.join(" ")} ${c.species_or_type}`.toLowerCase()}>
   <Portrait character={c}><RoleBadge role={c.role} class="absolute left-3 top-3" /></Portrait>
   <div class="flex flex-1 flex-col gap-1 p-4">
-    <h3 class="text-xl font-bold group-hover:text-jester">{c.name}</h3>
+    <h3 class="text-xl font-bold group-hover:text-yellow">{c.name}</h3>
     <p class="text-sm text-muted">{c.species_or_type}</p>
-    {!compact && <p class="mt-1 text-xs font-semibold text-cyan">{statusText(c.status)}{actors[0] ? ` · Voz: ${actors[0].name}` : ""}</p>}
+    {!compact && <p class="mt-1 text-xs font-semibold text-sky">{statusText(c.status)}{actors[0] ? ` · Voz: ${actors[0].name}` : ""}</p>}
   </div>
 </a>

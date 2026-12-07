@@ -1,6 +1,7 @@
 /** Filtrado cruzado en cliente: chips + búsqueda + selects, sincronizado con la URL. */
 const bar = document.querySelector<HTMLElement>("[data-filter-bar]");
 if (bar) {
+  bar.addEventListener("submit", (e) => e.preventDefault());
   const cards = [...document.querySelectorAll<HTMLElement>("[data-card]")];
   const empty = document.getElementById("filter-empty");
   const count = bar.querySelector<HTMLElement>("[data-filter-count]")!;

@@ -1,0 +1,9 @@
+---
+/** Piso de tablero en perspectiva que avanza, con mensaje parpadeante. */
+interface Props { label?: string }
+const { label = "Insert coin" } = Astro.props;
+---
+<div class="perspective-near relative h-36 overflow-hidden border-t-4 border-blue bg-linear-to-b from-ink-950 to-ink-800" aria-hidden="true">
+  <div class="floor-tiles animate-floor absolute -inset-x-1/3 -bottom-1/2 top-0 origin-top rotate-x-60 opacity-80"></div>
+  <p class="absolute inset-0 grid animate-blink place-items-center font-pixel text-2xl uppercase text-yellow">{label}</p>
+</div>

@@ -1,0 +1,15 @@
+---
+/** Ventana de terminal: barra con título (slot "title") y estado (slot "status"); el cuerpo es el slot por defecto. */
+interface Props { title?: string }
+const { title = "terminal" } = Astro.props;
+---
+<div class="border-2 border-blue bg-ink-950">
+  <div class="flex items-center justify-between gap-3 border-b-2 border-blue bg-ink-800 px-3 py-2 font-pixel text-xs uppercase text-sky">
+    <div class="flex min-w-0 items-center gap-3">
+      <span class="flex shrink-0 gap-1.5" aria-hidden="true"><i class="size-2.5 bg-red"></i><i class="size-2.5 bg-yellow"></i><i class="size-2.5 bg-blue"></i></span>
+      <span class="truncate normal-case"><slot name="title">{title}</slot></span>
+    </div>
+    <span><slot name="status" /></span>
+  </div>
+  <slot />
+</div>

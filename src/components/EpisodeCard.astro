@@ -13,11 +13,11 @@ const upcoming = e.status !== "released";
    data-card data-tipo={e.series} data-personaje={chars.map((c) => c.slug).join(" ")}
    data-search={`${episodeTitle(e)} ${e.synopsis ?? ""}`.toLowerCase()}>
   <EpisodeImage episode={e}>
-    <span class:list={["badge absolute left-3 top-3", upcoming ? "bg-cyan text-ink-950" : "bg-ink-950/85 text-jester"]}>{episodeLabel(e)}</span>
+    <span class:list={["badge absolute left-3 top-3", upcoming ? "bg-sky text-ink-950" : "bg-ink-950/85 text-yellow"]}>{episodeLabel(e)}</span>
   </EpisodeImage>
   <div class="flex flex-1 flex-col gap-2 p-5">
-    <h3 class="text-xl font-bold leading-snug group-hover:text-jester">{episodeTitle(e)}</h3>
+    <h3 class="text-xl font-bold leading-snug group-hover:text-yellow">{episodeTitle(e)}</h3>
     <p class="text-sm text-muted">{formatDate(e.air_date)}{e.runtime_minutes ? ` · ${e.runtime_minutes} min` : ""}</p>
-    {e.synopsis && <p class="line-clamp-3 text-sm text-cream/80">{e.synopsis}</p>}
+    {e.synopsis && <p class="line-clamp-3 text-sm text-paper/80">{e.synopsis}</p>}
   </div>
 </a>

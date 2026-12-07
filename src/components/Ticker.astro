@@ -1,0 +1,15 @@
+---
+/** Cinta de texto en bucle. El contenido se duplica para que el desplazamiento sea continuo. */
+interface Props { items: string[]; tone?: "yellow" | "blue" }
+const { items, tone = "yellow" } = Astro.props;
+const colors = { yellow: "bg-yellow text-ink-950 border-ink-950", blue: "bg-ink-900 text-sky border-blue" }[tone];
+---
+<div class:list={["overflow-hidden whitespace-nowrap border-b-2 py-2 font-pixel text-xs uppercase", colors]}>
+  <div class="flex w-max animate-marquee gap-10 pause-on-hover motion-reduce:animate-none">
+    {[0, 1].map((copy) => (
+      <div class="flex shrink-0 gap-10" aria-hidden={copy === 1 ? "true" : undefined}>
+        {items.map((t) => <span>★ {t}</span>)}
+      </div>
+    ))}
+  </div>
+</div>

@@ -13,6 +13,6 @@ const [width, height] = variant === "cover" ? [1280, 720] : [640, 360];
   {src
     ? <img src={src} alt={`Imagen de ${episodeTitle(e)}`} width={width} height={height} loading={eager ? "eager" : "lazy"}
            fetchpriority={eager ? "high" : undefined} decoding="async" class="size-full object-cover transition duration-500 group-hover:scale-105" />
-    : <div class="checker grid size-full place-items-center opacity-60"><span class="rounded-full bg-ink-950 px-4 py-2 font-display text-lg font-bold">Por revelar</span></div>}
+    : <div class="checker grid size-full place-items-center opacity-60"><span class="bg-ink-950 px-4 py-2 font-display text-lg font-bold">Por revelar</span></div>}
   <slot />
 </div>

@@ -15,11 +15,11 @@ const isActor = p.roles.includes("voice actor");
   <div class="flex items-center gap-4">
     <Avatar name={p.name} />
     <div class="min-w-0">
-      <h3 class="truncate text-lg font-bold group-hover:text-jester">{p.name}</h3>
+      <h3 class="truncate text-lg font-bold group-hover:text-yellow">{p.name}</h3>
       <p class="text-sm text-muted">{p.roles.slice(0, 3).map(crewRole).join(" · ")}</p>
     </div>
   </div>
-  <p class="mt-4 text-sm text-cream/80">
-    {chars.length ? <>Da voz a <strong class="text-jester">{chars.slice(0, 3).map((c) => c.name).join(", ")}</strong>{chars.length > 3 ? ` y ${chars.length - 3} más` : ""}</> : "Equipo creativo de la serie"}
+  <p class="mt-4 text-sm text-paper/80">
+    {chars.length ? <>Da voz a <strong class="text-yellow">{chars.slice(0, 3).map((c) => c.name).join(", ")}</strong>{chars.length > 3 ? ` y ${chars.length - 3} más` : ""}</> : "Equipo creativo de la serie"}
   </p>
 </a>

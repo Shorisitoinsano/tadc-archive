@@ -2,8 +2,8 @@
 interface Props { href: string; label: string; active: boolean; variant: "desktop" | "mobile" }
 const { href, label, active, variant } = Astro.props;
 const styles = {
-  desktop: ["rounded-full px-4 py-2 text-sm font-semibold transition hover:text-jester", active ? "bg-ink-800 text-jester" : "text-muted"],
-  mobile: ["flex min-h-12 items-center rounded-xl px-4 font-display text-lg font-bold", active ? "bg-ink-800 text-jester" : "text-cream"],
+  desktop: ["px-3 py-2 font-pixel text-xs uppercase transition", active ? "bg-red text-white shadow-pop-yellow" : "text-sky hover:text-yellow"],
+  mobile: ["flex min-h-12 items-center px-4 font-pixel text-sm uppercase", active ? "bg-red text-white" : "text-paper hover:text-yellow"],
 }[variant];
 ---
 <a {href} aria-current={active ? "page" : undefined} class:list={styles}>{label}</a>

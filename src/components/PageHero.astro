@@ -1,10 +1,12 @@
 ---
+import GlitchTitle from "./GlitchTitle.astro";
+
 interface Props { kicker: string; title: string; description?: string }
 const { kicker, title, description } = Astro.props;
 ---
 <section class="pb-8 pt-12 sm:pt-16">
-  <p class="animate-rise text-sm font-bold uppercase tracking-[0.2em] text-cyan">{kicker}</p>
-  <h1 class="animate-rise mt-3 text-5xl font-extrabold leading-none sm:text-6xl lg:text-7xl">{title}</h1>
+  <p class="eyebrow animate-rise">&gt; {kicker}</p>
+  <GlitchTitle text={title} class="mt-4 text-5xl sm:text-6xl lg:text-7xl" />
   {description && <p class="animate-rise mt-5 max-w-2xl text-lg text-muted">{description}</p>}
   <slot />
 </section>

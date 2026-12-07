@@ -1,0 +1,11 @@
+---
+interface Props { method: string; path: string; desc: string; example: string }
+const { method, path, desc, example } = Astro.props;
+---
+<li class="flex flex-col gap-3 border-2 border-blue bg-ink-900 p-4 sm:flex-row sm:items-center sm:justify-between">
+  <div class="min-w-0">
+    <p class="break-all font-mono text-sm"><span class="badge mr-2 bg-yellow text-ink-950">{method}</span>{path}</p>
+    <p class="mt-1 text-sm text-muted">{desc}</p>
+  </div>
+  <button type="button" data-try={example} class="btn btn-ghost min-h-11 shrink-0 px-5 text-xs">Probar</button>
+</li>

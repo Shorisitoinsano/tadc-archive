@@ -1,0 +1,6 @@
+---
+/** Título con efecto glitch RGB. El texto se repite en data-text para las capas decorativas (CSS). */
+interface Props { text: string; as?: "h1" | "h2" | "p"; class?: string }
+const { text, as: Tag = "h1", class: extra } = Astro.props;
+---
+<Tag class:list={["glitch font-display font-extrabold leading-none text-white", extra]} data-text={text}>{text}</Tag>
