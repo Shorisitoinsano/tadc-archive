@@ -1,0 +1,42 @@
+---
+/**
+ * Barra de filtros declarativa. El script `filter.ts` lee data-* de las tarjetas
+ * ([data-card]) y sincroniza los filtros con la URL (?clave=valor) para poder compartir vistas.
+ */
+interface Chip { value: string; label: string }
+interface Select { name: string; label: string; options: Chip[] }
+interface Props {
+  chipsName: string;
+  chips: Chip[];
+  chipsLabel: string;
+  selects?: Select[];
+  searchPlaceholder?: string;
+  noun: string;
+}
+const { chipsName, chips, chipsLabel, selects = [], searchPlaceholder = "Buscar…", noun } = Astro.props;
+---
+<form data-filter-bar data-noun={noun} class="space-y-4 rounded-3xl border-2 border-ink-700 bg-ink-900/70 p-4 sm:p-5" onsubmit="return false" role="search">
+  <div class="flex flex-wrap items-center gap-2" role="group" aria-label={chipsLabel}>
+    <button type="button" class="chip" data-chip-name={chipsName} data-chip-value="" aria-pressed="true">Todos</button>
+    {chips.map((c) => <button type="button" class="chip" data-chip-name={chipsName} data-chip-value={c.value} aria-pressed="false">{c.label}</button>)}
+  </div>
+  <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-[2fr_1fr_1fr]">
+    <label class="block">
+      <span class="sr-only">Buscar</span>
+      <input type="search" name="q" class="field" placeholder={searchPlaceholder} autocomplete="off" />
+    </label>
+    {selects.map((s) => (
+      <label class="block">
+        <span class="sr-only">{s.label}</span>
+        <select name={s.name} class="field cursor-pointer">
+          <option value="">{s.label}: todos</option>
+          {s.options.map((o) => <option value={o.value}>{o.label}</option>)}
+        </select>
+      </label>
+    ))}
+  </div>
+  <div class="flex flex-wrap items-center justify-between gap-3">
+    <p class="text-sm text-muted" data-filter-count aria-live="polite"></p>
+    <button type="button" class="text-sm font-bold text-cyan underline-offset-4 hover:underline" data-filter-reset hidden>Limpiar filtros</button>
+  </div>
+</form>

@@ -1,0 +1,80 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumb from "../../components/Breadcrumb.astro";
+import EpisodeCard from "../../components/EpisodeCard.astro";
+import CastCard from "../../components/CastCard.astro";
+import EmptyState from "../../components/EmptyState.astro";
+import SectionHeading from "../../components/SectionHeading.astro";
+import { characters, resolve, getEpisode, getPerson, img, type Character } from "../../lib/data";
+import { roleLabel, roleTone, statusText, episodeTitle } from "../../lib/format";
+
+export function getStaticPaths() {
+  return characters.map((character, i) => ({
+    params: { slug: character.slug },
+    props: { character, prev: characters[i - 1], next: characters[i + 1] },
+  }));
+}
+const { character: c, prev, next } = Astro.props as { character: Character; prev?: Character; next?: Character };
+const portrait = img(c.portrait_path);
+const eps = resolve(c.episode_ids, getEpisode);
+const actors = resolve(c.voice_actor_ids, getPerson);
+const first = c.first_appearance_episode_id ? getEpisode(c.first_appearance_episode_id) : undefined;
+---
+<BaseLayout title={c.name} description={c.description} image={portrait}>
+  <div class="pt-10"><Breadcrumb items={[{ label: "Personajes", href: "/personajes/" }, { label: c.name }]} /></div>
+
+  <section class="grid gap-10 md:grid-cols-[minmax(0,20rem)_1fr]">
+    <div class="overflow-hidden rounded-3xl border-2 border-ink-600 bg-ink-800 shadow-pop-pink">
+      {portrait
+        ? <img src={portrait} alt={`Retrato de ${c.name}`} width="512" height="512" fetchpriority="high" class="aspect-square w-full object-cover object-top" />
+        : <div class="grid aspect-square place-items-center bg-linear-to-br from-ink-700 to-ink-800"><span class="font-display text-9xl font-extrabold text-jester">{c.name[0]}</span></div>}
+    </div>
+    <div>
+      <div class="flex flex-wrap gap-2">
+        <span class:list={["badge", roleTone[c.role]]}>{roleLabel[c.role]}</span>
+        <span class="badge bg-ink-700 text-cream">{statusText(c.status)}</span>
+      </div>
+      <h1 class="mt-4 text-5xl font-extrabold sm:text-6xl">{c.name}</h1>
+      <p class="mt-2 text-lg font-semibold text-cyan">{c.species_or_type}</p>
+      {c.aliases.length > 0 && <p class="mt-1 text-sm text-muted">También: {c.aliases.join(" · ")}</p>}
+      <p class="mt-6 max-w-2xl text-lg text-cream/90">{c.description}</p>
+
+      <dl class="mt-8 grid gap-4 sm:grid-cols-2">
+        <div class="rounded-2xl border-2 border-ink-700 bg-ink-900/70 p-4">
+          <dt class="text-xs font-bold uppercase tracking-widest text-cyan">Primera aparición</dt>
+          <dd class="mt-1 font-semibold">{first ? <a class="text-jester hover:underline" href={`/episodios/${first.slug}/`}>{episodeTitle(first)}</a> : "Sin registro"}</dd>
+        </div>
+        <div class="rounded-2xl border-2 border-ink-700 bg-ink-900/70 p-4">
+          <dt class="text-xs font-bold uppercase tracking-widest text-cyan">Voz</dt>
+          <dd class="mt-1 font-semibold">{actors.length ? actors.map((a, i) => <><a class="text-jester hover:underline" href={`/reparto/${a.slug}/`}>{a.name}</a>{i < actors.length - 1 ? ", " : ""}</>) : "Sin acreditar"}</dd>
+        </div>
+      </dl>
+
+      {c.phrases.length > 0 && (
+        <figure class="mt-8 space-y-3">
+          {c.phrases.slice(0, 3).map((p) => <blockquote class="border-l-4 border-pomni pl-4 font-display text-xl font-semibold italic">“{p}”</blockquote>)}
+        </figure>
+      )}
+      <a href={`/api/characters/${c.slug}.json`} class="btn btn-ghost mt-8 font-mono text-sm">{"{ } JSON"}</a>
+    </div>
+  </section>
+
+  <section class="mt-20">
+    <SectionHeading kicker="Apariciones" title={`Episodios con ${c.name}`} href={`/episodios/?personaje=${c.slug}`} linkLabel="Filtrar en catálogo" />
+    {eps.length
+      ? <ul class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{eps.map((e) => <li><EpisodeCard episode={e} /></li>)}</ul>
+      : <EmptyState title="Sin apariciones registradas" message="Este personaje aún no figura en ningún episodio del catálogo." />}
+  </section>
+
+  {actors.length > 0 && (
+    <section class="mt-20">
+      <SectionHeading kicker="Detrás de la voz" title="Actor de voz" />
+      <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{actors.map((a) => <li><CastCard person={a} /></li>)}</ul>
+    </section>
+  )}
+
+  <nav aria-label="Personajes vecinos" class="mt-16 grid gap-4 sm:grid-cols-2">
+    {prev ? <a href={`/personajes/${prev.slug}/`} class="card p-5"><span class="text-xs font-bold uppercase tracking-widest text-cyan">← Anterior</span><span class="mt-1 font-display text-xl font-bold">{prev.name}</span></a> : <span></span>}
+    {next ? <a href={`/personajes/${next.slug}/`} class="card p-5 sm:text-right"><span class="text-xs font-bold uppercase tracking-widest text-cyan">Siguiente →</span><span class="mt-1 font-display text-xl font-bold">{next.name}</span></a> : <span></span>}
+  </nav>
+</BaseLayout>

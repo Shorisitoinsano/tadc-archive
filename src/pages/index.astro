@@ -1,0 +1,92 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import SectionHeading from "../components/SectionHeading.astro";
+import EpisodeCard from "../components/EpisodeCard.astro";
+import CharacterCard from "../components/CharacterCard.astro";
+import Countdown from "../components/Countdown.astro";
+import { episodes, characters, cast, releasedEpisodes, firstSideshowDate, img, series } from "../lib/data";
+import { formatDate } from "../lib/format";
+
+const mainChars = characters.filter((c) => c.role === "main");
+const latest = [...releasedEpisodes()].sort((a, b) => (b.air_date ?? "").localeCompare(a.air_date ?? "")).slice(0, 3);
+const sideshowDate = firstSideshowDate();
+const stats = [
+  { n: episodes.length, label: "Episodios y especiales", href: "/episodios/" },
+  { n: characters.length, label: "Personajes", href: "/personajes/" },
+  { n: cast.length, label: "Voces y equipo", href: "/reparto/" },
+  { n: series.length, label: "Series", href: "/sideshow/" },
+];
+const ticker = characters.map((c) => c.name);
+---
+<BaseLayout title="Inicio">
+  <section class="relative grid items-center gap-10 pb-16 pt-12 sm:pt-20 lg:grid-cols-[1.2fr_1fr]">
+    <div>
+      <p class="animate-rise inline-flex items-center gap-2 rounded-full border-2 border-pomni px-4 py-1.5 text-sm font-bold uppercase tracking-widest text-pomni">
+        <span class="size-2 rounded-full bg-pomni"></span> Archivo fan no oficial
+      </p>
+      <h1 class="animate-rise mt-6 text-6xl font-extrabold leading-[0.9] sm:text-7xl lg:text-8xl">
+        Bienvenido al <span class="text-jester">circo</span> <span class="text-stroke">digital</span>
+      </h1>
+      <p class="animate-rise mt-6 max-w-xl text-lg text-muted sm:text-xl">
+        Todos los episodios, personajes y voces de <strong class="text-cream">The Amazing Digital Circus</strong> y su spin-off <strong class="text-cream">SIDESHOW</strong>, en un solo lugar y disponibles como API abierta.
+      </p>
+      <div class="animate-rise mt-8 flex flex-wrap gap-3">
+        <a href="/episodios/" class="btn btn-primary">Explorar episodios</a>
+        <a href="/personajes/" class="btn btn-ghost">Conocer personajes</a>
+      </div>
+    </div>
+    <div class="relative mx-auto w-full max-w-sm lg:max-w-md">
+      <div class="checker absolute -inset-3 -rotate-3 rounded-3xl opacity-80" aria-hidden="true"></div>
+      <img src={img(series[0].poster_path) ?? ""} alt="Póster de The Amazing Digital Circus" width="1074" height="1280" fetchpriority="high"
+           class="animate-float relative aspect-4/5 w-full rounded-3xl border-4 border-ink-950 object-cover shadow-pop-pink" />
+    </div>
+  </section>
+
+  <div class="relative -mx-4 overflow-hidden border-y-2 border-ink-700 bg-ink-900 py-4 sm:-mx-6 lg:-mx-8" aria-hidden="true">
+    <div class="flex w-max animate-marquee gap-10 font-display text-2xl font-extrabold uppercase text-ink-600">
+      {[0, 1].map(() => ticker.map((n) => <span class="whitespace-nowrap">{n} <span class="text-pomni">✦</span></span>))}
+    </div>
+  </div>
+
+  <section class="grid grid-cols-2 gap-4 py-16 lg:grid-cols-4" aria-label="Cifras">
+    {stats.map((s) => (
+      <a href={s.href} class="card p-6 text-center">
+        <p class="font-display text-5xl font-extrabold text-jester">{s.n}</p>
+        <p class="mt-1 text-sm font-semibold text-muted">{s.label}</p>
+      </a>
+    ))}
+  </section>
+
+  <section class="pb-20">
+    <SectionHeading kicker="El elenco" title="Los atrapados" href="/personajes/" linkLabel="Ver los 32 personajes" />
+    <ul class="grid grid-cols-2 gap-4 sm:gap-6 md:grid-cols-4 lg:grid-cols-4">
+      {mainChars.slice(0, 8).map((c) => <li><CharacterCard character={c} compact /></li>)}
+    </ul>
+  </section>
+
+  <section class="pb-20">
+    <SectionHeading kicker="Lo último" title="Estrenos recientes" href="/episodios/" />
+    <ul class="grid gap-6 md:grid-cols-3">
+      {latest.map((e) => <li><EpisodeCard episode={e} /></li>)}
+    </ul>
+  </section>
+
+  <section class="relative overflow-hidden rounded-[2rem] border-2 border-cyan bg-ink-900 p-8 shadow-pop-cyan sm:p-12">
+    <div class="grid items-center gap-8 lg:grid-cols-2">
+      <div>
+        <p class="text-sm font-bold uppercase tracking-[0.2em] text-cyan">Próximo estreno</p>
+        <h2 class="mt-2 text-4xl font-extrabold sm:text-5xl">The Amazing Digital Circus: <span class="text-jester">SIDESHOW</span></h2>
+        <p class="mt-4 text-muted">Estreno: {formatDate(sideshowDate)}. Siete episodios nuevos.</p>
+        <a href="/sideshow/" class="btn btn-primary mt-6">Ver detalles</a>
+      </div>
+      {sideshowDate && <div class="lg:justify-self-end"><Countdown target={sideshowDate} /></div>}
+    </div>
+  </section>
+
+  <section class="mt-20 rounded-[2rem] border-2 border-dashed border-ink-600 p-8 text-center sm:p-12">
+    <p class="font-mono text-sm text-cyan">GET /api/characters.json</p>
+    <h2 class="mt-3 text-3xl font-extrabold sm:text-4xl">¿Desarrollas algo? Usa la API.</h2>
+    <p class="mx-auto mt-3 max-w-xl text-muted">Los mismos datos que ves aquí, en JSON, con relaciones cruzadas entre episodios, personajes y reparto.</p>
+    <a href="/api/" class="btn btn-ghost mt-6">Ver documentación</a>
+  </section>
+</BaseLayout>

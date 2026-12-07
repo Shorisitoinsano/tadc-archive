@@ -1,0 +1,23 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import PageHero from "../../components/PageHero.astro";
+import FilterBar from "../../components/FilterBar.astro";
+import CharacterCard from "../../components/CharacterCard.astro";
+import EmptyState from "../../components/EmptyState.astro";
+import { characters, cast } from "../../lib/data";
+import { roleLabel } from "../../lib/format";
+
+const roles = (Object.keys(roleLabel) as (keyof typeof roleLabel)[]).map((v) => ({ value: v, label: roleLabel[v] }));
+const actors = cast.filter((p) => p.character_ids.length).sort((a, b) => a.name.localeCompare(b.name)).map((p) => ({ value: p.slug, label: p.name }));
+const sorted = [...characters].sort((a, b) => Object.keys(roleLabel).indexOf(a.role) - Object.keys(roleLabel).indexOf(b.role) || a.id - b.id);
+---
+<BaseLayout title="Personajes" description="Todos los personajes de The Amazing Digital Circus con su rol, estado y actor de voz.">
+  <PageHero kicker="Elenco" title="Personajes" description="Desde los seis humanos atrapados hasta los NPC más extraños. Filtra por rol o por actor de voz." />
+  <FilterBar chipsName="rol" chips={roles} chipsLabel="Filtrar por rol" noun="personajes" searchPlaceholder="Buscar por nombre, alias o especie…"
+             selects={[{ name: "actor", label: "Voz", options: actors }]} />
+  <ul class="mt-8 grid grid-cols-2 gap-4 sm:gap-6 md:grid-cols-3 lg:grid-cols-4">
+    {sorted.map((c) => <li><CharacterCard character={c} /></li>)}
+  </ul>
+  <div class="mt-8"><EmptyState id="filter-empty" hidden title="Sin personajes con esos filtros" message="Prueba otro rol o limpia la búsqueda." /></div>
+  <script>import "../../scripts/filter";</script>
+</BaseLayout>

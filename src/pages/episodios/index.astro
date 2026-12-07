@@ -1,0 +1,23 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import PageHero from "../../components/PageHero.astro";
+import FilterBar from "../../components/FilterBar.astro";
+import EpisodeCard from "../../components/EpisodeCard.astro";
+import EmptyState from "../../components/EmptyState.astro";
+import { orderedEpisodes, characters, getCharacter, resolve } from "../../lib/data";
+import { seriesLabel } from "../../lib/format";
+
+const types = (["main", "special", "sideshow"] as const).map((v) => ({ value: v, label: seriesLabel[v] }));
+const inEpisodes = new Set(orderedEpisodes.flatMap((e) => e.character_ids));
+const charOptions = resolve([...inEpisodes], getCharacter).sort((a, b) => a.name.localeCompare(b.name)).map((c) => ({ value: c.slug, label: c.name }));
+---
+<BaseLayout title="Episodios" description="Catálogo completo de episodios, especiales y SIDESHOW de The Amazing Digital Circus.">
+  <PageHero kicker="Catálogo" title="Episodios" description="Serie principal, especiales y los siete capítulos de SIDESHOW. Filtra por tipo o por personaje y entra a cada ficha." />
+  <FilterBar chipsName="tipo" chips={types} chipsLabel="Filtrar por tipo" noun="episodios" searchPlaceholder="Buscar por título o sinopsis…"
+             selects={[{ name: "personaje", label: "Personaje", options: charOptions }]} />
+  <ul class="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+    {orderedEpisodes.map((e) => <li><EpisodeCard episode={e} /></li>)}
+  </ul>
+  <div class="mt-8"><EmptyState id="filter-empty" hidden title="Ningún episodio coincide" message="Ajusta la búsqueda o limpia los filtros para ver el catálogo completo." /></div>
+  <script>import "../../scripts/filter";</script>
+</BaseLayout>

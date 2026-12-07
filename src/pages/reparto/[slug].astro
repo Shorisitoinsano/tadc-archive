@@ -1,0 +1,43 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumb from "../../components/Breadcrumb.astro";
+import CharacterCard from "../../components/CharacterCard.astro";
+import EpisodeCard from "../../components/EpisodeCard.astro";
+import EmptyState from "../../components/EmptyState.astro";
+import SectionHeading from "../../components/SectionHeading.astro";
+import { cast, resolve, getCharacter, getEpisode, type Person } from "../../lib/data";
+import { crewRole } from "../../lib/format";
+
+export function getStaticPaths() {
+  return cast.map((person) => ({ params: { slug: person.slug }, props: { person } }));
+}
+const { person: p } = Astro.props as { person: Person };
+const chars = resolve(p.character_ids, getCharacter);
+const eps = resolve(p.episode_ids, getEpisode);
+const initials = p.name.split(" ").map((w) => w[0]).slice(0, 2).join("");
+---
+<BaseLayout title={p.name} description={`${p.name}: ${p.roles.map(crewRole).join(", ")} en The Amazing Digital Circus.`}>
+  <div class="pt-10"><Breadcrumb items={[{ label: "Reparto", href: "/reparto/" }, { label: p.name }]} /></div>
+  <section class="flex flex-col gap-6 sm:flex-row sm:items-center">
+    <span class="grid size-32 shrink-0 place-items-center rounded-full bg-violet font-display text-5xl font-extrabold text-white shadow-pop" aria-hidden="true">{initials}</span>
+    <div>
+      <h1 class="text-5xl font-extrabold sm:text-6xl">{p.name}</h1>
+      <ul class="mt-4 flex flex-wrap gap-2">{p.roles.map((r) => <li class="badge bg-ink-700 text-cream">{crewRole(r)}</li>)}</ul>
+      <a href={`/api/cast/${p.slug}.json`} class="btn btn-ghost mt-5 font-mono text-sm">{"{ } JSON"}</a>
+    </div>
+  </section>
+
+  <section class="mt-16">
+    <SectionHeading kicker="Papeles" title="Personajes interpretados" href={`/personajes/?actor=${p.slug}`} linkLabel="Filtrar en catálogo" />
+    {chars.length
+      ? <ul class="grid grid-cols-2 gap-4 sm:gap-6 md:grid-cols-4">{chars.map((c) => <li><CharacterCard character={c} compact /></li>)}</ul>
+      : <EmptyState title="Trabajo fuera de pantalla" message="Esta persona participa en el equipo creativo y no da voz a personajes." />}
+  </section>
+
+  <section class="mt-16">
+    <SectionHeading kicker="Filmografía" title="Episodios en los que participa" />
+    {eps.length
+      ? <ul class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{eps.map((e) => <li><EpisodeCard episode={e} /></li>)}</ul>
+      : <EmptyState title="Créditos por episodio sin registrar" message="Aún no hay episodios vinculados a esta persona en el dataset." />}
+  </section>
+</BaseLayout>

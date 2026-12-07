@@ -1,0 +1,73 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Breadcrumb from "../../components/Breadcrumb.astro";
+import CharacterCard from "../../components/CharacterCard.astro";
+import CastCard from "../../components/CastCard.astro";
+import EmptyState from "../../components/EmptyState.astro";
+import SectionHeading from "../../components/SectionHeading.astro";
+import { episodes, resolve, getCharacter, getPerson, episodeNeighbors, img, type Episode } from "../../lib/data";
+import { episodeTitle, episodeLabel, formatDate, seriesLabel } from "../../lib/format";
+
+export function getStaticPaths() {
+  return episodes.map((episode) => ({ params: { slug: episode.slug }, props: { episode } }));
+}
+const { episode: e } = Astro.props as { episode: Episode };
+const cover = img(e.cover_path);
+const chars = resolve(e.character_ids, getCharacter);
+const people = resolve(e.cast_ids, getPerson);
+const { prev, next } = episodeNeighbors(e);
+const upcoming = e.status !== "released";
+const facts = [
+  ["Tipo", seriesLabel[e.series]],
+  ["Estreno", formatDate(e.air_date)],
+  ["Duración", e.runtime_minutes ? `${e.runtime_minutes} min` : "Por confirmar"],
+  ["Dirección", e.director ?? "—"],
+  ["Guion", e.writer ?? "—"],
+];
+---
+<BaseLayout title={episodeTitle(e)} description={e.synopsis ?? `Ficha de ${episodeTitle(e)}`} image={cover}>
+  <div class="pt-10">
+    <Breadcrumb items={[{ label: "Episodios", href: "/episodios/" }, { label: episodeTitle(e) }]} />
+  </div>
+
+  <section class="grid gap-8 lg:grid-cols-[1.4fr_1fr]">
+    <div class="overflow-hidden rounded-3xl border-2 border-ink-600 bg-ink-900 shadow-pop">
+      {cover
+        ? <img src={cover} alt={`Imagen de ${episodeTitle(e)}`} width="1280" height="720" fetchpriority="high" class="aspect-video w-full object-cover" />
+        : <div class="checker grid aspect-video place-items-center"><span class="rounded-full bg-ink-950 px-6 py-3 font-display text-2xl font-bold">Próximamente</span></div>}
+    </div>
+    <div class="flex flex-col justify-center">
+      <span class:list={["badge w-fit", upcoming ? "bg-cyan text-ink-950" : "bg-jester text-ink-950"]}>{episodeLabel(e)}</span>
+      <h1 class="mt-4 text-4xl font-extrabold leading-tight sm:text-5xl">{episodeTitle(e)}</h1>
+      <p class="mt-4 text-lg text-muted">{e.synopsis ?? "La sinopsis se publicará cuando se acerque el estreno."}</p>
+      <div class="mt-6 flex flex-wrap gap-3">
+        {e.youtube_url && <a href={e.youtube_url} target="_blank" rel="noopener noreferrer" class="btn btn-primary">▶ Ver en YouTube</a>}
+        {e.netflix_url && <a href={e.netflix_url} target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Ver en Netflix</a>}
+        <a href={`/api/episodes/${e.slug}.json`} class="btn btn-ghost font-mono text-sm">{"{ } JSON"}</a>
+      </div>
+    </div>
+  </section>
+
+  <dl class="mt-10 grid grid-cols-2 gap-4 rounded-3xl border-2 border-ink-700 bg-ink-900/70 p-6 sm:grid-cols-3 lg:grid-cols-5">
+    {facts.map(([k, v]) => (<div><dt class="text-xs font-bold uppercase tracking-widest text-cyan">{k}</dt><dd class="mt-1 font-semibold">{v}</dd></div>))}
+  </dl>
+
+  <section class="mt-16">
+    <SectionHeading kicker="Relaciones" title="Personajes que aparecen" />
+    {chars.length
+      ? <ul class="grid grid-cols-2 gap-4 sm:gap-6 md:grid-cols-4 lg:grid-cols-5">{chars.map((c) => <li><CharacterCard character={c} compact /></li>)}</ul>
+      : <EmptyState title="Elenco aún secreto" message="Los personajes de este episodio se revelarán tras su estreno." />}
+  </section>
+
+  <section class="mt-16">
+    <SectionHeading kicker="Detrás de cámaras" title="Reparto y equipo" />
+    {people.length
+      ? <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{people.map((p) => <li><CastCard person={p} /></li>)}</ul>
+      : <EmptyState title="Sin reparto confirmado" message="Aún no hay créditos publicados para este episodio." />}
+  </section>
+
+  <nav aria-label="Episodios vecinos" class="mt-16 grid gap-4 sm:grid-cols-2">
+    {prev ? <a href={`/episodios/${prev.slug}/`} class="card p-5"><span class="text-xs font-bold uppercase tracking-widest text-cyan">← Anterior</span><span class="mt-1 font-display text-xl font-bold">{episodeTitle(prev)}</span></a> : <span></span>}
+    {next ? <a href={`/episodios/${next.slug}/`} class="card p-5 sm:text-right"><span class="text-xs font-bold uppercase tracking-widest text-cyan">Siguiente →</span><span class="mt-1 font-display text-xl font-bold">{episodeTitle(next)}</span></a> : <span></span>}
+  </nav>
+</BaseLayout>
