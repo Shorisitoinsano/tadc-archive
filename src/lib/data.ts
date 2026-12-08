@@ -2,6 +2,7 @@ import seriesJson from "../../data/series.json";
 import episodesJson from "../../data/episodes.json";
 import charactersJson from "../../data/characters.json";
 import castJson from "../../data/cast.json";
+import imagesJson from "../../data/images.json";
 
 export interface Source { url: string; retrieved_at: string; license: string }
 
@@ -61,6 +62,25 @@ export const getSeriesBySlug = (slug: string) => series.find((s) => s.slug === s
 
 /** Ruta pública de una imagen; devuelve null si el dato no la trae. */
 export const img = (path: string | null | undefined) => (path ? `/images${path}` : null);
+
+/** Registro de una imagen (data/images.json): dimensiones, fuente y crédito. */
+export interface ImageRecord { id: string; local_path: string; original_url: string; source_site: string; credit: string; width: number; height: number; retrieved_at: string }
+const imageMap = new Map((imagesJson as ImageRecord[]).map((r) => [r.local_path, r]));
+
+/** Ficha pública de la imagen de un recurso: el archivo se sirve tal cual, sin transformar. */
+export const imageInfo = (path: string | null | undefined) => {
+  const rec = path ? imageMap.get(`/images${path}`) : undefined;
+  if (!path || !rec) return null;
+  return {
+    url: `/images${path}`,
+    format: path.split(".").pop() ?? "",
+    width: rec.width,
+    height: rec.height,
+    source: rec.source_site,
+    source_url: rec.original_url,
+    credit: rec.credit,
+  };
+};
 
 export const releasedEpisodes = () => episodes.filter((e) => e.status === "released");
 

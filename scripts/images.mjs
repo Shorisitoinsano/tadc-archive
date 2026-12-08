@@ -1,7 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
 import sharp from "sharp";
-import { writePortraitWebp } from "./lib/cutout.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const DATA_DIR = path.join(ROOT, "data");
@@ -33,24 +32,8 @@ async function fetchBuffer(url) {
   return { buf, url: res.url, retrieved_at: new Date().toISOString() };
 }
 
-function loadFandomCharImageMap() {
-  const map = new Map();
-  for (const f of ["fandom_chars_1.json", "fandom_chars_2.json", "fandom_chars_3.json", "fandom_chars_4.json"]) {
-    const p = path.join(RAW_DIR, f);
-    if (!fs.existsSync(p)) continue;
-    const j = JSON.parse(JSON.parse(fs.readFileSync(p, "utf8")).body);
-    for (const page of j.query?.pages || []) {
-      if (page.original?.source) {
-        map.set(page.title.toLowerCase(), page.original.source);
-      }
-    }
-  }
-  return map;
-}
-
 function loadTvmazeMaps() {
   const epImg = new Map();
-  const charImg = new Map();
   const epPath = path.join(RAW_DIR, "tvmaze_episodes.json");
   if (fs.existsSync(epPath)) {
     const eps = JSON.parse(JSON.parse(fs.readFileSync(epPath, "utf8")).body);
@@ -58,16 +41,7 @@ function loadTvmazeMaps() {
       if (e.image?.original) epImg.set(e.number, e.image.original);
     }
   }
-  const castPath = path.join(RAW_DIR, "tvmaze_cast.json");
-  if (fs.existsSync(castPath)) {
-    const cast = JSON.parse(JSON.parse(fs.readFileSync(castPath, "utf8")).body);
-    for (const c of cast) {
-      const name = c.character?.name?.toLowerCase();
-      const img = c.character?.image?.original || c.character?.image?.medium;
-      if (name && img) charImg.set(name, img);
-    }
-  }
-  return { epImg, charImg };
+  return { epImg };
 }
 
 const series = JSON.parse(fs.readFileSync(path.join(DATA_DIR, "series.json"), "utf8"));
@@ -82,8 +56,7 @@ if (fs.existsSync(existingManifestPath) && !FORCE) {
   }
 }
 
-const fandomCharImgs = loadFandomCharImageMap();
-const { epImg: tvmEpImgs, charImg: tvmCharImgs } = loadTvmazeMaps();
+const { epImg: tvmEpImgs } = loadTvmazeMaps();
 const manifest = [];
 
 // 1. SERIES POSTERS
@@ -227,73 +200,22 @@ for (const ep of episodes) {
   console.log(`[ok] ${coverId} (${coverInfo.width}x${coverInfo.height} & ${thumbInfo.width}x${thumbInfo.height}) from ${picked.site}`);
 }
 
-// 3. CHARACTER PORTRAITS (max 512px longest side)
+// 3. CHARACTER PORTRAITS — se usan tal cual los renders de la carpeta P2 (data/images.json los registra).
+// Este paso NO descarga, recorta ni recodifica retratos: solo comprueba que cada uno exista y esté registrado.
+const registered = new Map(JSON.parse(fs.readFileSync(existingManifestPath, "utf8")).map((r) => [r.id, r]));
 for (const ch of characters) {
+  if (!ch.portrait_path) continue;
   const id = `character-${ch.id}`;
-  const outPath = path.join(IMG_ROOT, "characters", `${ch.id}.webp`);
-  if (!FORCE && fs.existsSync(outPath) && existingById.has(id)) {
-    manifest.push(existingById.get(id));
-    console.log(`[skip] ${id}`);
+  const file = path.join(IMG_ROOT, ch.portrait_path);
+  if (!fs.existsSync(file) || !registered.has(id)) {
+    console.warn(`[warn] Retrato sin archivo o sin registro: ${ch.id} (${ch.name})`);
     continue;
   }
-
-  const key = ch.name.toLowerCase();
-  const candidates = [];
-  if (fandomCharImgs.has(key)) {
-    candidates.push({ url: fandomCharImgs.get(key), site: "TADC Fandom Wiki" });
-  }
-  if (tvmCharImgs.has(key)) {
-    candidates.push({ url: tvmCharImgs.get(key), site: "TVMaze" });
-  }
-  const tvmAlias = {
-    gummigoo: "gumigoo",
-    "the fudge": "fudge monster",
-    angel: "the creature",
-    "evil big tops": "evil pomni",
-    "crappy looking fish": "crappy looking fish (orange)",
-  };
-  if (tvmAlias[key] && tvmCharImgs.has(tvmAlias[key])) {
-    candidates.push({ url: tvmCharImgs.get(tvmAlias[key]), site: "TVMaze" });
-  }
-
-  let saved = null;
-  for (const c of candidates) {
-    const dl = await fetchBuffer(c.url);
-    if (!dl) continue;
-    try {
-      // Recorta el fondo blanco (retratos de TVMaze en JPG); las capturas de escena se conservan tal cual.
-      const resized = await sharp(dl.buf, { density: 150 })
-        .resize({ width: 512, height: 512, fit: "inside", withoutEnlargement: true })
-        .png()
-        .toBuffer();
-      const { info } = await writePortraitWebp(resized, outPath);
-      if (info.width >= 100 || info.height >= 100) {
-        saved = { info, url: dl.url, site: c.site, retrieved_at: dl.retrieved_at };
-        break;
-      }
-    } catch (err) {
-      console.warn(`  [retry] sharp failed for ${ch.name} (${c.site}): ${err.message}`);
-    }
-  }
-
-  if (!saved) {
-    console.warn(`[warn] No valid portrait for character ${ch.id} (${ch.name})`);
-    ch.portrait_path = null;
-    continue;
-  }
-
-  manifest.push({
-    id,
-    local_path: `/images/characters/${ch.id}.webp`,
-    original_url: saved.url,
-    source_site: saved.site,
-    credit: "© Glitch Productions / Gooseworx",
-    width: saved.info.width,
-    height: saved.info.height,
-    retrieved_at: saved.retrieved_at,
-  });
-  console.log(`[ok] ${id} (${ch.name}: ${saved.info.width}x${saved.info.height}) from ${saved.site}`);
+  manifest.push(registered.get(id));
 }
+
+// Las fotos del reparto (cast-*) se registran aparte y se conservan tal cual.
+for (const rec of registered.values()) if (rec.id.startsWith("cast-")) manifest.push(rec);
 
 fs.writeFileSync(path.join(DATA_DIR, "series.json"), JSON.stringify(series, null, 2) + "\n", "utf8");
 fs.writeFileSync(path.join(DATA_DIR, "episodes.json"), JSON.stringify(episodes, null, 2) + "\n", "utf8");

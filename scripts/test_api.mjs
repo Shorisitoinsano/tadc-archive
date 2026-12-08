@@ -37,11 +37,23 @@ const chars = await getJson("/api/characters.json");
 const pomni = await getJson("/api/characters/pomni.json");
 assert.equal(pomni.role, "main");
 assert.ok(pomni.voice_actors.length > 0 && pomni.first_appearance);
-ok(`personajes (${chars.count})`);
+// cada personaje con retrato expone su imagen real, servida tal cual
+for (const c of chars.results.filter((x) => x.portrait_path)) {
+  assert.ok(c.image && c.image.url === c.portrait_url, `${c.slug}: falta image`);
+  assert.ok(c.image.width > 0 && c.image.height > 0 && c.image.source && c.image.credit, `${c.slug}: image incompleta`);
+}
+const pic = await get(pomni.image.url);
+assert.match(pic.headers.get("content-type") ?? "", /^image\//);
+assert.equal((await pic.arrayBuffer()).byteLength > 1000, true);
+ok(`personajes (${chars.count}) con imagen`);
 
 const cast = await getJson("/api/cast.json");
 assert.ok((await getJson("/api/cast/lizzie-freeman.json")).characters.length > 0);
-ok(`reparto (${cast.count})`);
+for (const p of cast.results.filter((x) => x.photo_path)) {
+  assert.ok(p.image && p.image.url === p.photo_url && p.photo_url.startsWith("/images/cast/"), `${p.slug}: falta la foto`);
+}
+await get((await getJson("/api/cast/lizzie-freeman.json")).image.url);
+ok(`reparto (${cast.count}) con fotos`);
 
 const ss = await getJson("/api/sideshow.json");
 assert.equal(ss.episode_count, 7); ok("/api/sideshow.json");

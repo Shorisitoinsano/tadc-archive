@@ -8,7 +8,7 @@ Sitio web y **API abierta** sobre *The Amazing Digital Circus* y su spin-off *SI
 
 - **Astro 7** (salida estática, layouts y componentes reutilizables, rutas dinámicas `[slug]`)
 - **Tailwind CSS v4.3** vía `@tailwindcss/vite` — tokens en `@theme`, sin `tailwind.config.js`
-- Datos en JSON (`data/`), validados con **Zod**; imágenes WebP locales con fondo transparente (`npm run cutout`)
+- Datos en JSON (`data/`), validados con **Zod**; imágenes locales con fondo transparente, usadas tal cual vienen de la wiki (sin recortes ni filtros)
 - Diseño **Glitch arcade**: azul noche, rojo y amarillo de la serie, tipografías Bricolage Grotesque, Space Grotesk y Silkscreen (autoalojadas con Fontsource)
 
 ## Requisitos
@@ -65,7 +65,7 @@ console.log(pomni.name, pomni.voice_actors[0].name);
 ├── astro.config.mjs
 ├── data/                  # series, episodios, personajes y reparto (JSON) + crudos en raw/
 ├── public/images/         # portadas, miniaturas y retratos WebP (con alfa)
-├── scripts/               # crawl, images, cutout, validate, sync, test_api, check_links
+├── scripts/               # crawl, images, validate, sync, test_api, check_links
 └── src/
     ├── layouts/           # BaseLayout
     ├── components/        # 31 componentes reutilizables (ver abajo)
@@ -95,7 +95,6 @@ Componentes: **estructura** (`Header`, `Footer`, `PageHero`, `Breadcrumb`, `NavL
 | `npm run validate` | Valida esquemas Zod, ids duplicados y consistencia bidireccional episodio ↔ personaje ↔ reparto |
 | `npm run crawl` | Regenera los JSON desde TVMaze, Wikipedia y TADC Wiki (≤ 1 req/s, respeta robots.txt) |
 | `npm run images` | Descarga imágenes y las convierte a WebP, recortando el fondo blanco de los retratos |
-| `npm run cutout` | Recorta el fondo de los retratos ya descargados (idempotente) |
 | `npm run sync` | Actualiza SIDESHOW cuando salen episodios nuevos |
 
 ## Fuentes y licencias

@@ -480,6 +480,16 @@
     "retrieved_at": "2026-12-08T00:54:05.487Z"
   },
   {
+    "id": "character-16",
+    "local_path": "/images/characters/16.webp",
+    "original_url": "https://tadc.fandom.com/wiki/File:Gloink.webp",
+    "source_site": "The Amazing Digital Circus Wiki (Fandom)",
+    "credit": "© Glitch Productions / Gooseworx",
+    "width": 468,
+    "height": 423,
+    "retrieved_at": "2026-12-08T00:54:05.491Z"
+  },
+  {
     "id": "character-17",
     "local_path": "/images/characters/17.svg",
     "original_url": "https://tadc.fandom.com/wiki/File:TADC_Sun.svg",
@@ -808,15 +818,5 @@
     "width": 325,
     "height": 512,
     "retrieved_at": "2026-12-07T23:53:41.273009Z"
-  },
-  {
-    "id": "character-16",
-    "local_path": "/images/characters/16.webp",
-    "original_url": "https://tadc.fandom.com/wiki/File:Gloink.webp",
-    "source_site": "The Amazing Digital Circus Wiki (Fandom)",
-    "credit": "© Glitch Productions / Gooseworx",
-    "width": 468,
-    "height": 423,
-    "retrieved_at": "2026-12-08T00:54:05.491Z"
   }
 ]

@@ -12,8 +12,7 @@
     "validate": "node scripts/validate.mjs",
     "images": "node scripts/images.mjs",
     "sync": "node scripts/sync.mjs",
-    "test:api": "node scripts/test_api.mjs",
-    "cutout": "node scripts/cutout.mjs"
+    "test:api": "node scripts/test_api.mjs"
   },
   "dependencies": {
     "@fontsource-variable/bricolage-grotesque": "^5.2.0",
