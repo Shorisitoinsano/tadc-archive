@@ -458,9 +458,8 @@
     "first_appearance_episode_id": 2,
     "episode_ids": [
       2,
+      3,
       4,
-      5,
-      8,
       10
     ],
     "voice_actor_ids": [
@@ -504,10 +503,7 @@
     "episode_ids": [
       1,
       2,
-      5,
-      6,
       7,
-      8,
       9
     ],
     "voice_actor_ids": [
@@ -548,9 +544,8 @@
     "role": "supporting",
     "status": "abstracted",
     "description": "Kinger's entomologist wife and former circus resident whose avatar was a black queen chess piece. Her abstraction deeply shaped Kinger's memories and his compassion toward Pomni.",
-    "first_appearance_episode_id": 1,
+    "first_appearance_episode_id": 3,
     "episode_ids": [
-      1,
       3,
       8,
       15
@@ -592,12 +587,9 @@
     "role": "supporting",
     "status": "abstracted",
     "description": "A former human resident in the form of a green cartoon frog who was Jax and Kaufmo's close friend before abstracting following a painful falling-out with Jax.",
-    "first_appearance_episode_id": 5,
+    "first_appearance_episode_id": 7,
     "episode_ids": [
-      5,
-      6,
       7,
-      8,
       9
     ],
     "voice_actor_ids": [
@@ -633,15 +625,14 @@
     "role": "supporting",
     "status": "abstracted",
     "description": "The very first human to abstract in the Amazing Digital Circus, originally appearing as an anthropomorphic dog avatar and seen in flashbacks in Episodes 8 and 9.",
-    "first_appearance_episode_id": 1,
+    "first_appearance_episode_id": 7,
     "episode_ids": [
-      1,
-      4,
+      7,
       8,
       9
     ],
     "voice_actor_ids": [],
-    "portrait_path": null,
+    "portrait_path": "/characters/13.webp",
     "phrases": [
       "You can't torture him! He didn't do anything yet!"
     ],
@@ -669,12 +660,8 @@
     "role": "antagonist",
     "status": "deleted",
     "description": "A mysterious mannequin spotted lurking in the background across earlier episodes before posing as a circus developer offering an escape route in 'Beach Episode'—ultimately revealed to be Caine's fabricated NPC.",
-    "first_appearance_episode_id": 2,
+    "first_appearance_episode_id": 7,
     "episode_ids": [
-      2,
-      3,
-      4,
-      5,
       7
     ],
     "voice_actor_ids": [
@@ -713,10 +700,8 @@
     "first_appearance_episode_id": 1,
     "episode_ids": [
       1,
-      4,
-      6,
-      8,
-      9
+      2,
+      4
     ],
     "voice_actor_ids": [
       14
@@ -757,9 +742,7 @@
     "first_appearance_episode_id": 1,
     "episode_ids": [
       1,
-      4,
-      6,
-      9
+      4
     ],
     "voice_actor_ids": [],
     "portrait_path": "/characters/16.webp",
@@ -789,7 +772,6 @@
     "first_appearance_episode_id": 1,
     "episode_ids": [
       1,
-      5,
       7
     ],
     "voice_actor_ids": [
@@ -830,7 +812,6 @@
     "first_appearance_episode_id": 1,
     "episode_ids": [
       1,
-      5,
       9
     ],
     "voice_actor_ids": [
@@ -873,8 +854,7 @@
     "first_appearance_episode_id": 2,
     "episode_ids": [
       2,
-      4,
-      8
+      4
     ],
     "voice_actor_ids": [
       9
@@ -915,8 +895,7 @@
     "first_appearance_episode_id": 2,
     "episode_ids": [
       2,
-      4,
-      8
+      4
     ],
     "voice_actor_ids": [
       16
@@ -959,7 +938,6 @@
     "first_appearance_episode_id": 2,
     "episode_ids": [
       2,
-      8,
       10
     ],
     "voice_actor_ids": [
@@ -1002,7 +980,6 @@
     "first_appearance_episode_id": 2,
     "episode_ids": [
       2,
-      8,
       10
     ],
     "voice_actor_ids": [
@@ -1161,9 +1138,7 @@
     "description": "The terrifying, eyeless corpse of an angel hunted by Baron Mildenhall that stalks Pomni and Kinger through the mature horror wing of Mildenhall Manor.",
     "first_appearance_episode_id": 3,
     "episode_ids": [
-      3,
-      5,
-      8
+      3
     ],
     "voice_actor_ids": [
       15
@@ -1236,9 +1211,8 @@
     "role": "npc",
     "status": "active",
     "description": "A deadpan mannequin NPC who abruptly despawns mid-word whenever he begins speaking.",
-    "first_appearance_episode_id": 5,
+    "first_appearance_episode_id": 6,
     "episode_ids": [
-      5,
       6
     ],
     "voice_actor_ids": [
@@ -1401,18 +1375,13 @@
     "role": "npc",
     "status": "active",
     "description": "Blank wooden artist mannequins populating background locations, crowds, and restaurant booths throughout Caine's adventures.",
-    "first_appearance_episode_id": 1,
+    "first_appearance_episode_id": 2,
     "episode_ids": [
-      1,
       2,
-      4,
-      5,
-      6,
-      8,
-      9
+      4
     ],
     "voice_actor_ids": [],
-    "portrait_path": null,
+    "portrait_path": "/characters/32.webp",
     "phrases": [],
     "sources": [
       {
