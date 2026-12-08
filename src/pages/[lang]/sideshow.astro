@@ -11,8 +11,9 @@ import { localePaths, useI18n } from "../../i18n";
 
 export const getStaticPaths = localePaths;
 
-const { t, href, formatDate, statusText } = useI18n(Astro.currentLocale);
-const s = sideshowSeries();
+const { t, href, series, formatDate, statusText } = useI18n(Astro.currentLocale);
+const base = sideshowSeries();
+const s = base && series(base);
 const eps = episodes.filter((e) => e.series === "sideshow");
 const date = firstSideshowDate();
 const announcement = episodes.find((e) => e.slug === "sideshow-announcement");
@@ -23,7 +24,7 @@ const poster = img(s?.poster_path);
   <section class="grid items-center gap-8 lg:grid-cols-2">
     {poster && <Frame tone="blue" label="SIDESHOW.exe"><img src={poster} alt={t.sideshow.posterAlt} width="1280" height="720" loading="lazy" class="aspect-video w-full object-cover" /></Frame>}
     <div class="space-y-6">
-      <dl class="grid grid-cols-2 gap-4">
+      <dl class="auto-grid-sm gap-4">
         <Fact label={t.sideshow.state} tile>{statusText(s?.status ?? "upcoming")}</Fact>
         <Fact label={t.sideshow.premiere} tile>{formatDate(date)}</Fact>
         <Fact label={t.sideshow.episodes} tile>{eps.length}</Fact>

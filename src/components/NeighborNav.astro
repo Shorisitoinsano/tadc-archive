@@ -6,7 +6,7 @@ interface Props { label: string; prev?: Item; next?: Item }
 const { label, prev, next } = Astro.props;
 const { t } = useI18n(Astro.currentLocale);
 ---
-<nav aria-label={label} class="mt-16 grid gap-4 sm:grid-cols-2">
+<nav aria-label={label} class="mt-16 auto-grid-md gap-4">
   {prev ? <a href={prev.href} class="card p-5"><span class="eyebrow">{t.common.prev}</span><span class="mt-1 font-display text-xl font-bold">{prev.title}</span></a> : <span></span>}
   {next ? <a href={next.href} class="card p-5 sm:text-right"><span class="eyebrow">{t.common.next}</span><span class="mt-1 font-display text-xl font-bold">{next.title}</span></a> : <span></span>}
 </nav>

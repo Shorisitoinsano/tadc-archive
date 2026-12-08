@@ -44,7 +44,7 @@ export const en: Dictionary = {
     imageAlt: (title: string) => `Image of ${title}`,
   },
   series: { main: "Main series", special: "Specials", sideshow: "SIDESHOW" },
-  roles: { main: "Main", supporting: "Supporting", antagonist: "Antagonist", npc: "NPC", minor: "Minor" },
+  roles: { main: "Main", supporting: "Supporting", antagonist: "Antagonist", npc: "NPC" },
   status: {
     active: "Active", abstracted: "Abstracted", deceased: "Deceased", unknown: "Unknown",
     released: "Released", upcoming: "Coming soon", ongoing: "Ongoing", ended: "Ended",

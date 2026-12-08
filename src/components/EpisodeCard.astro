@@ -5,8 +5,8 @@ import { useI18n } from "../i18n";
 import EpisodeImage from "./EpisodeImage.astro";
 
 interface Props { episode: Episode }
-const { episode: e } = Astro.props;
-const { t, href, episodeTitle, episodeLabel, formatDate } = useI18n(Astro.currentLocale);
+const { t, href, episode, episodeTitle, episodeLabel, formatDate } = useI18n(Astro.currentLocale);
+const e = episode(Astro.props.episode);
 const chars = resolve(e.character_ids, getCharacter);
 const upcoming = e.status !== "released";
 ---

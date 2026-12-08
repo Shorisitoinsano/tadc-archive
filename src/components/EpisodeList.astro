@@ -5,6 +5,6 @@ import type { Episode } from "../lib/data";
 interface Props { episodes: Episode[]; class?: string }
 const { episodes, class: extra } = Astro.props;
 ---
-<ul class:list={["grid gap-6 sm:grid-cols-2 lg:grid-cols-3", extra]}>
+<ul class:list={["auto-grid-lg gap-6", extra]}>
   {episodes.map((e) => <li><EpisodeCard episode={e} /></li>)}
 </ul>

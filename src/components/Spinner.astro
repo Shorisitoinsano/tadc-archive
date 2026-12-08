@@ -1,0 +1,9 @@
+---
+/** Indicador de carga pixelado con texto accesible (role="status"). */
+interface Props { label: string; class?: string }
+const { label, class: extra } = Astro.props;
+---
+<span role="status" class:list={["inline-flex items-center gap-2", extra]}>
+  <span class="spinner" aria-hidden="true"></span>
+  <span>{label}</span>
+</span>

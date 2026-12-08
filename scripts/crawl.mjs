@@ -831,7 +831,7 @@ function buildDataset() {
       name: "Mannequins",
       aliases: ["NPC Mannequins"],
       species_or_type: "NPC (Wooden Artist Mannequins)",
-      role: "minor",
+      role: "npc",
       status: "active",
       description:
         "Blank wooden artist mannequins populating background locations, crowds, and restaurant booths throughout Caine's adventures.",

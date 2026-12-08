@@ -452,7 +452,7 @@
       8,
       9
     ],
-    "photo_path": null,
+    "photo_path": "/cast/12.png",
     "sources": [
       {
         "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
@@ -483,7 +483,7 @@
       5,
       7
     ],
-    "photo_path": null,
+    "photo_path": "/cast/13.png",
     "sources": [
       {
         "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
@@ -546,7 +546,7 @@
       7,
       8
     ],
-    "photo_path": null,
+    "photo_path": "/cast/15.png",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/cast",
@@ -661,7 +661,7 @@
       3,
       10
     ],
-    "photo_path": null,
+    "photo_path": "/cast/19.png",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/cast",
@@ -720,7 +720,7 @@
       10,
       16
     ],
-    "photo_path": null,
+    "photo_path": "/cast/21.png",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/cast",
@@ -748,7 +748,7 @@
       5,
       6
     ],
-    "photo_path": null,
+    "photo_path": "/cast/22.png",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/cast",
@@ -802,7 +802,7 @@
     "episode_ids": [
       7
     ],
-    "photo_path": null,
+    "photo_path": "/cast/24.png",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/cast",
@@ -903,7 +903,7 @@
       8,
       9
     ],
-    "photo_path": null,
+    "photo_path": "/cast/27.png",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/crew",
@@ -986,7 +986,7 @@
       22,
       23
     ],
-    "photo_path": null,
+    "photo_path": "/cast/29.png",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/crew",
@@ -1009,7 +1009,7 @@
       11,
       15
     ],
-    "photo_path": null,
+    "photo_path": "/cast/30.png",
     "sources": [
       {
         "url": "https://tadc.fandom.com/wiki/Caine's_Requiem",

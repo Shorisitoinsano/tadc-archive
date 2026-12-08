@@ -46,7 +46,7 @@ const stats = [
     <Ticker items={characters.map((c) => c.name)} tone="blue" />
   </div>
 
-  <section class="grid grid-cols-2 gap-4 py-16 lg:grid-cols-4" aria-label={t.home.statsLabel}>
+  <section class="auto-grid-sm gap-4 py-16" aria-label={t.home.statsLabel}>
     {stats.map((s) => (
       <a href={s.href} class="card p-6 text-center">
         <p class="font-pixel text-5xl text-yellow">{s.n}</p>

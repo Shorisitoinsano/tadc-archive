@@ -71,7 +71,7 @@ const CharacterSchema = z.object({
   name: z.string().min(1),
   aliases: z.array(z.string().min(1)),
   species_or_type: z.string().min(1).nullable(),
-  role: z.enum(["main", "supporting", "antagonist", "npc", "minor"]),
+  role: z.enum(["main", "supporting", "antagonist", "npc"]),
   status: z.string().min(1),
   description: z.string().min(10),
   first_appearance_episode_id: z.number().int().positive().nullable(),
@@ -100,7 +100,7 @@ const PersonSchema = z.object({
 const ImageRecordSchema = z.object({
   id: z.string().min(1),
   local_path: z.string().startsWith("/"),
-  original_url: z.string().url(),
+  original_url: z.string().url().or(z.literal("")),
   source_site: z.string().min(1),
   credit: z.string().min(1),
   width: z.number().int().positive(),
@@ -203,6 +203,17 @@ for (const name of requiredChars) {
   if (!characters.some((c) => c.name === name)) {
     errors.push(`Missing required character: ${name}`);
   }
+}
+
+// Traducciones al español (data/i18n/es.json): cada texto del sitio debe tener su versión
+const es = loadJson("i18n/es.json");
+for (const sr of series) if (!es.series?.[sr.slug]?.description) errors.push(`Falta traducción de la serie ${sr.slug}`);
+for (const ep of episodes) if (ep.synopsis && !es.episodes?.[ep.slug]?.synopsis) errors.push(`Falta traducción de la sinopsis de ${ep.slug}`);
+for (const c of characters) {
+  const tr = es.characters?.[c.slug];
+  if (!tr?.description || !tr?.species_or_type) { errors.push(`Falta traducción del personaje ${c.slug}`); continue; }
+  if (tr.phrases.length !== c.phrases.length) errors.push(`Frases traducidas de ${c.slug}: ${tr.phrases.length} de ${c.phrases.length}`);
+  if (tr.aliases && tr.aliases.length !== c.aliases.length) errors.push(`Alias traducidos de ${c.slug} no coinciden`);
 }
 
 // Check image files & images.json if requested or if images.json exists

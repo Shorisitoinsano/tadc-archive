@@ -5,6 +5,6 @@ import type { Person } from "../lib/data";
 interface Props { people: Person[] }
 const { people } = Astro.props;
 ---
-<ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+<ul class="auto-grid-md gap-4">
   {people.map((p) => <li><CastCard person={p} /></li>)}
 </ul>

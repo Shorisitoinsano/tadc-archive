@@ -6,9 +6,9 @@ const { target } = Astro.props;
 const { t } = useI18n(Astro.currentLocale);
 const units = [{ key: "d", label: t.countdown.d }, { key: "h", label: t.countdown.h }, { key: "m", label: t.countdown.m }, { key: "s", label: t.countdown.s }];
 ---
-<div data-countdown={target} class="flex gap-3" role="timer" aria-live="off">
+<div data-countdown={target} class="grid max-w-md grid-cols-4 gap-2 sm:gap-3" role="timer" aria-live="off">
   {units.map((u) => (
-    <div class="min-w-16 border-2 border-blue bg-ink-900 px-3 py-3 text-center sm:min-w-20">
+    <div class="min-w-0 border-2 border-blue bg-ink-900 px-1 py-3 text-center sm:px-3">
       <p data-unit={u.key} class="font-pixel text-3xl tabular-nums text-yellow sm:text-4xl">--</p>
       <p class="mt-1 font-pixel text-xs uppercase text-sky">{u.label}</p>
     </div>

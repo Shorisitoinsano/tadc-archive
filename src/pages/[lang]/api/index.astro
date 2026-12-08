@@ -4,6 +4,8 @@ import PageHero from "../../../components/PageHero.astro";
 import Panel from "../../../components/Panel.astro";
 import Terminal from "../../../components/Terminal.astro";
 import EndpointRow from "../../../components/EndpointRow.astro";
+import Spinner from "../../../components/Spinner.astro";
+import SkeletonText from "../../../components/SkeletonText.astro";
 import { endpoints, counts } from "../../../lib/api";
 import { localePaths, useI18n } from "../../../i18n";
 
@@ -17,7 +19,7 @@ console.log(pomni.name, pomni.voice_actors[0].name);`;
 <BaseLayout title={t.api.title} description={t.api.description}>
   <PageHero kicker={t.api.kicker} title={t.api.heading} description={t.api.intro} />
 
-  <ul class="grid grid-cols-2 gap-4 sm:grid-cols-4" aria-label={t.api.resources}>
+  <ul class="auto-grid-sm gap-4" aria-label={t.api.resources}>
     {Object.entries(counts).map(([k, v]) => (
       <li><Panel class="p-5 text-center"><p class="font-pixel text-4xl text-yellow">{v}</p><p class="mt-1 font-pixel text-xs uppercase text-sky">{t.api.counts[k as keyof typeof t.api.counts]}</p></Panel></li>
     ))}
@@ -36,10 +38,13 @@ console.log(pomni.name, pomni.voice_actors[0].name);`;
       <Terminal>
         <span slot="title" id="try-url">{t.api.noQuery}</span>
         <span slot="status" id="try-status"></span>
+        <div id="try-skeleton" hidden><SkeletonText /></div>
         <pre id="try-out" class="max-h-96 overflow-auto p-4 text-sm leading-relaxed text-sky" tabindex="0" aria-live="polite">{"{ }"}</pre>
       </Terminal>
     </div>
   </section>
+
+  <template id="try-spinner"><Spinner label={t.api.loading} /></template>
 
   <section class="mt-14">
     <h2 class="text-3xl font-extrabold">{t.api.exampleTitle}</h2>
@@ -54,11 +59,15 @@ console.log(pomni.name, pomni.voice_actors[0].name);`;
     const out = document.getElementById("try-out")!;
     const url = document.getElementById("try-url")!;
     const status = document.getElementById("try-status")!;
+    const skeleton = document.getElementById("try-skeleton")!;
+    const spinner = document.getElementById("try-spinner") as HTMLTemplateElement;
     const msg = live.dataset;
     document.querySelectorAll<HTMLButtonElement>("[data-try]").forEach((b) =>
       b.addEventListener("click", async () => {
         const path = b.dataset.try!;
-        url.textContent = path; status.textContent = msg.loading ?? ""; out.textContent = "";
+        url.textContent = path; out.textContent = "";
+        status.replaceChildren(spinner.content.cloneNode(true));
+        skeleton.hidden = false; out.hidden = true; live.setAttribute("aria-busy", "true");
         try {
           const res = await fetch(path);
           status.textContent = `${res.status} ${res.statusText}`;
@@ -67,6 +76,8 @@ console.log(pomni.name, pomni.voice_actors[0].name);`;
         } catch (err) {
           status.textContent = msg.error ?? "";
           out.textContent = `${msg.loadFailed}\n${(err as Error).message}`;
+        } finally {
+          skeleton.hidden = true; out.hidden = false; live.removeAttribute("aria-busy");
         }
       }));
   </script>

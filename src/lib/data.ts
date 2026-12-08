@@ -27,7 +27,7 @@ export interface Episode {
 
 export interface Character {
   id: number; slug: string; name: string; aliases: string[];
-  species_or_type: string; role: "main" | "supporting" | "antagonist" | "npc" | "minor";
+  species_or_type: string; role: "main" | "supporting" | "antagonist" | "npc";
   status: string; description: string;
   first_appearance_episode_id: number | null; episode_ids: number[];
   voice_actor_ids: number[]; portrait_path: string | null;
@@ -77,7 +77,7 @@ export const imageInfo = (path: string | null | undefined) => {
     width: rec.width,
     height: rec.height,
     source: rec.source_site,
-    source_url: rec.original_url,
+    source_url: rec.original_url || null,
     credit: rec.credit,
   };
 };

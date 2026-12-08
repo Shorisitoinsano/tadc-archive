@@ -6,9 +6,10 @@ import Portrait from "./Portrait.astro";
 import RoleBadge from "./RoleBadge.astro";
 
 interface Props { character: Character; compact?: boolean }
-const { character: c, compact = false } = Astro.props;
+const { compact = false } = Astro.props;
+const { t, href, character, statusText } = useI18n(Astro.currentLocale);
+const c = character(Astro.props.character);
 const actors = resolve(c.voice_actor_ids, getPerson);
-const { t, href, statusText } = useI18n(Astro.currentLocale);
 ---
 <a href={href(`/personajes/${c.slug}/`)} class="card group h-full"
    data-card data-rol={c.role} data-actor={actors.map((a) => a.slug).join(" ")} data-estado={c.status}

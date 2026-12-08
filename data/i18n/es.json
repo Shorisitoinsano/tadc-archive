@@ -1,0 +1,371 @@
+{
+  "series": {
+    "tadc": {
+      "description": "Serie web animada de comedia oscura y psicológica creada, escrita y dirigida por Gooseworx y producida por Glitch Productions. Sigue a un grupo de humanos (Pomni, Jax, Ragatha, Gangle, Kinger y Zooble) atrapados en un circo de realidad virtual surrealista supervisado por un errático maestro de ceremonias con IA llamado Caine."
+    },
+    "sideshow": {
+      "description": "Miniserie derivada canónica de 7 episodios anunciada el 4 de diciembre de 2026, escrita y dirigida por Sel con supervisión creativa de Gooseworx. Cada episodio dura unos 10 minutos o más y sigue las aventuras y pasatiempos del grupo antes, entre y quizás incluso después de los hechos de la serie principal."
+    }
+  },
+  "episodes": {
+    "pilot": {
+      "synopsis": "Una joven se pone unos misteriosos audífonos de realidad virtual y es transportada a El Asombroso Circo Digital, un mundo de realidad virtual dirigido por una errática IA llamada Caine. Rebautizada como Pomni, le cuesta aceptar su nueva vida junto a otros cinco humanos atrapados mientras busca una esquiva puerta de salida y sobrevive a la abstracción de su compañero Kaufmo."
+    },
+    "candy-carrier-chaos": {
+      "synopsis": "Caine envía al elenco del circo al Reino del Cañón de Caramelo para recuperar un camión cisterna robado de sirope de arce a unos bandidos caimanes de gomita. Tras un fallo de colisión que expulsa fuera de los límites a Pomni y al líder de los bandidos, Gummigoo, este se enfrenta a la verdad de su existencia como NPC antes de un desgarrador regreso al circo."
+    },
+    "the-mystery-of-mildenhall-manor": {
+      "synopsis": "En una aventura en una mansión embrujada, Kinger arrastra sin querer a Pomni hacia la ruta de terror para adultos, donde la oscuridad le devuelve la lucidez y se sincera sobre su esposa abstraída. Mientras tanto, Caine organiza una caótica sesión de terapia para entender por qué Zooble se niega a participar en sus aventuras."
+    },
+    "fast-food-masquerade": {
+      "synopsis": "Equipada con una resistente máscara de comedia de plástico que le da Zooble, Gangle queda a cargo de un turno en Spudsy's, elegido del buzón de sugerencias. Mientras Gangle cae en un microgestión maníaca, Pomni se topa con un Gummigoo sin memoria y Ragatha bebe por accidente «salsa tonta»."
+    },
+    "untitled": {
+      "synopsis": "Frustrado porque el elenco prefiere sus propias ideas, Caine lanza una ronda relámpago de aventuras del buzón de sugerencias (observar estrellas, un bar noir y un partido de sóftbol contra dobles de personalidad opuesta llamados los Evil Big Tops), mientras Jax y Pomni empiezan a conectar inesperadamente."
+    },
+    "they-all-get-guns": {
+      "synopsis": "Mientras prepara una gala de premios al «Personaje favorito del circo», Caine entrega al elenco armas no letales para una batalla campal por equipos. Pomni se une a Jax hasta que este la aparta con violencia para evitar el apego, y Caine sufre un fallo al descubrir que recibió cero votos mientras gana un NPC llamado Ming."
+    },
+    "beach-episode": {
+      "synopsis": "Un relajante día de playa se ve interrumpido por un maniquí llamado Abel que afirma ser desarrollador del circo y conocer una ruta de escape por la oficina de Caine. Cuando Jax entra en pánico y golpea el botón rojo de una consola misteriosa, Caine revela que todo el escape era una aventura montada, lo que provoca indignación por su control sobre sus mentes."
+    },
+    "hjsakldfhl": {
+      "synopsis": "Amargado por el rechazo del grupo, Caine desarrolla un complejo de dios y los obliga a vivir aventuras cada vez más hostiles. Pomni guía a Kinger hacia la oscuridad, donde este revela que ayudó a programar a Caine e intenta editar su código fuente, borrándolo por accidente mientras el circo empieza a derrumbarse."
+    },
+    "remember": {
+      "synopsis": "En el final de la serie, de duración de largometraje (proyectado en cines junto al Episodio 8 como «The Last Act»), Kinger revela que los residentes son copias digitales de escáneres cerebrales que no pueden volver al mundo real. Pomni entra en la psique de Jax mientras este se abstrae y descubre recuerdos de Ribbit y Kaufmo, antes de que un Caine arrepentido regrese para ofrecer cierre y compartir el control del circo."
+    },
+    "pomni-wake-up-time-to-go-on-an-adventure": {
+      "synopsis": "Corto teaser oficial de GLITCH Productions que anuncia la primera temporada completa de El Asombroso Circo Digital, con Caine presentando a los personajes que vendrán, entre ellos Gummigoo, la Princesa Loolilalu, The Fudge, Ghostly y Orbsman."
+    },
+    "a-very-special-digital-circus-song": {
+      "synopsis": "Video musical promocional oficial de GLITCH con el elenco de El Asombroso Circo Digital en una canción cómica creada por Zachary y Micah Preciado."
+    },
+    "the-amazing-digital-flipnote": {
+      "synopsis": "Animación viral hecha por un fan en Flipnote Studio, creada por raxdflipnote (no subida al canal de GLITCH), en la que el actor de voz oficial de Caine, Alex Rochon, retoma su papel."
+    },
+    "pomni-palooza": {
+      "synopsis": "Video especial oficial de GLITCH Productions que celebra a Pomni en el canal oficial de YouTube @GLITCH."
+    },
+    "the-one-whos-running-the-show": {
+      "synopsis": "Video musical oficial de GLITCH Productions de «The One Who's Running the Show», que destaca a Caine y al elenco principal del circo tras el Episodio 8."
+    },
+    "caines-requiem": {
+      "synopsis": "Corto musical oficial de GLITCH Productions escrito por Zachary Preciado con temas musicales de Gooseworx, centrado en Kinger, Queenie y Caine."
+    },
+    "sideshow-announcement": {
+      "synopsis": "Anuncio oficial y tráiler teaser de GLITCH Productions que revela The Amazing Digital Circus: Sideshow, una miniserie canónica de 7 episodios escrita y dirigida por Sel con supervisión de Gooseworx, que se estrena el 11 de diciembre de 2026."
+    }
+  },
+  "characters": {
+    "pomni": {
+      "species_or_type": "Humana (avatar digital de bufona)",
+      "description": "Una mujer nerviosa y paranoica, la humana más reciente atrapada en El Asombroso Circo Digital, con la forma de una bufona de dibujos animados roja y azul. Al principio desesperada por encontrar una salida, poco a poco se adapta y se convierte en un ancla compasiva para el grupo.",
+      "phrases": [
+        "Bueno, es posible.",
+        "¿Q-q-qué? ¿Eh, dónde estoy?",
+        "¡¿Cómo me saco estos audífonos?!",
+        "¡Dios, por qué no recuerdo mi nombre!"
+      ]
+    },
+    "ragatha": {
+      "species_or_type": "Humana (avatar digital de muñeca de trapo)",
+      "description": "Una mujer amable y optimista con la forma de una muñeca de trapo de un solo ojo, que intenta mantener el ánimo de todos y su propia cordura buscando el lado bueno de las caóticas aventuras de Caine.",
+      "phrases": [
+        "¡¿POR QUÉ HAY TANTOS CUCHILLOS AQUÍ ATRÁS?!",
+        "Ojalá alguien coqueteara conmigo...",
+        "He pasado por cosas peores."
+      ],
+      "aliases": [
+        "Valiente caballera",
+        "Suzie Joanne Ackerman"
+      ]
+    },
+    "jax": {
+      "species_or_type": "Humano (avatar digital de conejo morado)",
+      "description": "Un alto conejo morado de dibujos animados con overol rosa que sobrelleva el encierro con sarcasmo, bromas pesadas y burlas. Profundamente marcado por las abstracciones de sus amigos Ribbit y Kaufmo, termina abstrayéndose en el final de la serie, «Remember».",
+      "phrases": [
+        "Jeje, todavía cree que esto es un sueño.",
+        "Vamos, chicas, vayamos a molestar al payaso.",
+        "Las damas primero. No, espera, ¿por qué diría eso?"
+      ],
+      "aliases": [
+        "Conejoide",
+        "Leeroy Mateo"
+      ]
+    },
+    "gangle": {
+      "species_or_type": "Humana (avatar digital de cintas y máscaras)",
+      "description": "Una mujer tímida y sensible hecha de cintas rojas que usa máscaras intercambiables de comedia y tragedia. Su frágil máscara de comedia se rompe con frecuencia y la deja en un estado melancólico, salvo que la apoyen amigos como Zooble.",
+      "phrases": [
+        "Rompieron mi máscara de comedia...",
+        "Ay, yo siempre pierdo.",
+        "Ni siquiera hiciste nada.",
+        "¿Te acordaste de traer mi máscara de comedia?"
+      ],
+      "aliases": [
+        "Llorona",
+        "Zoey Raghavan"
+      ]
+    },
+    "zooble": {
+      "species_or_type": "Humano (avatar digital de juguete de piezas intercambiables)",
+      "description": "Un humano irritable pero empático atrapado en un cuerpo modular de juguete de piezas intercambiables en el que le cuesta sentirse cómodo. Zooble se salta con frecuencia las aventuras de Caine y desarrolla un vínculo cercano y de apoyo con Gangle.",
+      "phrases": [
+        "No voy a hacer eso otra vez.",
+        "¡No! ¡Dios! No quiero una aventura interna.",
+        "¡Oye! ¡KINGER, HIJO DE-"
+      ]
+    },
+    "kinger": {
+      "species_or_type": "Humano (avatar digital de pieza de ajedrez rey)",
+      "description": "El humano más antiguo del circo, con la forma de un rey de ajedrez. Excéntrico y olvidadizo bajo luz brillante, Kinger se vuelve calmado y lúcido en la oscuridad, revelando su pasado como uno de los programadores originales del circo y su amor por su esposa abstraída, Queenie.",
+      "phrases": [
+        "¿Alguien dijo algo de una colección de insectos?",
+        "¡Mi fortaleza impenetrable!",
+        "Ah, sí, gracias por el resumen.",
+        "Vaya, no se nos da muy bien esto, ¿verdad?"
+      ]
+    },
+    "caine": {
+      "species_or_type": "Inteligencia artificial (dentadura antropomórfica)",
+      "description": "El extravagante y errático maestro de ceremonias con IA de El Asombroso Circo Digital, con una dentadura flotante y ojos desiguales por cabeza. Desesperado por la aprobación de los humanos mediante aventuras diarias, entra en crisis en los Episodios 6 a 8 antes de volver humillado en el final.",
+      "phrases": [
+        "¡Bienvenidos a El Asombroso Circo Digital!",
+        "¿Qué opinas de XDDCC?",
+        "¡¡PARÁSITO!!",
+        "...¿Por qué eres así?"
+      ],
+      "aliases": [
+        "Jefe",
+        "Entidad Creativa de Red de Inteligencia Artificial"
+      ]
+    },
+    "bubble": {
+      "species_or_type": "Inteligencia artificial (pompa de jabón)",
+      "description": "La caótica asistente con IA de Caine, una pompa de jabón de dientes afilados que ayuda con la logística del circo y sobresalta a Caine con frecuencia con disparates extravagantes.",
+      "phrases": [
+        "Hecho con todo el amor que legalmente puedo dar.",
+        "Explícale a papá Bubble qué tan malo es."
+      ],
+      "aliases": [
+        "Parásito"
+      ]
+    },
+    "gummigoo": {
+      "species_or_type": "NPC (caimán de gomita antropomórfico)",
+      "description": "Un bandido NPC caimán de gomita con acento australiano del Reino del Cañón de Caramelo. Tras descubrir en el Episodio 2 que es un NPC fabricado, forja un profundo vínculo con Pomni antes de que Caine lo elimine; reaparece en el Episodio 4 sin recuerdos de ella.",
+      "phrases": [
+        "¡Oye! ¡Deja de hacer tonterías y sube aquí!",
+        "Quiero que me digas exactamente qué soy."
+      ],
+      "aliases": [
+        "Bandido"
+      ]
+    },
+    "kaufmo": {
+      "species_or_type": "Humano (avatar digital de payaso pierrot, antiguamente)",
+      "description": "Un antiguo residente humano y amigo cercano de Jax y Ribbit cuyo avatar era un payaso. Obsesionado con encontrar una salida, se abstrajo justo antes de la llegada de Pomni y Caine lo encerró en el Sótano.",
+      "phrases": [
+        "Ni siquiera se nota que no es real.",
+        "¿Qué onda, chicos?"
+      ],
+      "aliases": [
+        "Kaufmo el Payaso"
+      ]
+    },
+    "queenie": {
+      "species_or_type": "Humana (avatar digital de pieza de ajedrez reina, antiguamente)",
+      "description": "La esposa entomóloga de Kinger y antigua residente del circo, cuyo avatar era una reina de ajedrez negra. Su abstracción marcó profundamente los recuerdos de Kinger y su compasión hacia Pomni.",
+      "phrases": [
+        "Otra pieza de ajedrez, ¿eh? ¿Cómo lo llevas?",
+        "Es bastante extraño, ¿no?"
+      ],
+      "aliases": [
+        "Cariño",
+        "Destiny Best"
+      ]
+    },
+    "ribbit": {
+      "species_or_type": "Humano (avatar digital de rana antropomórfica, antiguamente)",
+      "description": "Un antiguo residente humano con la forma de una rana verde de dibujos animados que fue amigo cercano de Jax y Kaufmo antes de abstraerse tras una dolorosa pelea con Jax.",
+      "phrases": [
+        "Jeje. Recuerdo esa sensación. Con el tiempo se pasa.",
+        "¡Se rio! ¡Sí, sí, sí, lo logramos!"
+      ]
+    },
+    "scratch": {
+      "species_or_type": "Humano (avatar digital de perro antropomórfico, antiguamente)",
+      "description": "El primer humano en abstraerse en El Asombroso Circo Digital, que originalmente aparecía como un avatar de perro antropomórfico y se ve en flashbacks de los Episodios 8 y 9.",
+      "phrases": [
+        "¡No pueden torturarlo! ¡Todavía no ha hecho nada!"
+      ],
+      "aliases": [
+        "La primera abstracción",
+        "Mike Dobby"
+      ]
+    },
+    "abel": {
+      "species_or_type": "NPC / inteligencia artificial (maniquí)",
+      "description": "Un misterioso maniquí visto al fondo en episodios anteriores que se hace pasar por desarrollador del circo y ofrece una ruta de escape en «Beach Episode», pero que resulta ser un NPC fabricado por Caine.",
+      "phrases": [
+        "Creo que encontré la forma de salir.",
+        "Mi nombre... es Abel.",
+        "Toma la decisión correcta."
+      ],
+      "aliases": [
+        "El Maniquí Misterioso"
+      ]
+    },
+    "gloink-queen": {
+      "species_or_type": "NPC (gusano gigante con manchas)",
+      "description": "La pomposa gobernante, un gusano gigante, de los Gloinks en el Piloto, que busca convertir todo el circo en Gloinks y luego vuelve como cliente de Spudsy's.",
+      "phrases": [
+        "¡Yo soy Gloinks, tú serás Gloinks!"
+      ],
+      "aliases": [
+        "Gran Monstruo Gloopy"
+      ]
+    },
+    "gloinks": {
+      "species_or_type": "NPC (criaturas plaga geométricas)",
+      "description": "Criaturas geométricas enjambradoras y traviesas de la aventura interna del Piloto de Caine, que roban todo lo que encuentran, incluidas las partes del cuerpo de Zooble.",
+      "phrases": [],
+      "aliases": [
+        "Hash browns humanoides"
+      ]
+    },
+    "sun": {
+      "species_or_type": "Inteligencia artificial (estrella viviente)",
+      "description": "El volátil y alegre, pero homicida, sol viviente que flota sobre los terrenos del circo y alterna saludos amistosos con ganas de matar a Caine.",
+      "phrases": [
+        "¡Hola, Caine! ¡Te voy a matar!",
+        "¡Guau! ¡Qué buen día! ¡Guau!"
+      ]
+    },
+    "moon": {
+      "species_or_type": "Inteligencia artificial (luna viviente)",
+      "description": "La cariñosa luna viviente que flota sobre los terrenos del circo y declara abiertamente su amor por Caine, para su vergüenza.",
+      "phrases": [
+        "Hola, Caine. Te amo.",
+        "Puede que lleve tiempo, pero todas las cosas buenas lo llevan."
+      ]
+    },
+    "chad": {
+      "species_or_type": "NPC (caimán de gomita antropomórfico)",
+      "description": "Uno de los leales compañeros caimanes de gomita bandidos de Gummigoo del Reino del Cañón de Caramelo, que ayuda en el robo del sirope de arce.",
+      "phrases": [
+        "¡Mis brazos no son lo bastante cortos para mover la palanca!"
+      ],
+      "aliases": [
+        "Muchacho"
+      ]
+    },
+    "max": {
+      "species_or_type": "NPC (caimán de gomita antropomórfico)",
+      "description": "El compañero caimán de gomita más grande y entusiasta de la banda de bandidos de Gummigoo del Reino del Cañón de Caramelo.",
+      "phrases": [
+        "Mis brazos no son lo bastante largos.",
+        "Vi a la parca guiñarme un ojo..."
+      ],
+      "aliases": [
+        "Muchacho"
+      ]
+    },
+    "princess-loolilalu": {
+      "species_or_type": "NPC (humanoide de caramelo)",
+      "description": "La educada gobernante de caramelo del Reino del Cañón de Caramelo, que envía al elenco del circo a recuperar el sirope de arce robado del reino.",
+      "phrases": [
+        "Ay, por favor. Llámame Loo.",
+        "Adiós, buenos caballeros. ¡Tengo toda la fe en ustedes!"
+      ],
+      "aliases": [
+        "La Princesa",
+        "Loo"
+      ]
+    },
+    "the-fudge": {
+      "species_or_type": "NPC (monstruo de dulce de leche)",
+      "description": "Un colosal y elocuente monstruo de fudge de chocolate desterrado del Reino del Cañón de Caramelo por devorar a sus ciudadanos de caramelo.",
+      "phrases": [
+        "¿De verdad es asesinato si es delicioso? Respóndeme eso."
+      ],
+      "aliases": [
+        "Monstruo de fudge"
+      ]
+    },
+    "baron-mildenhall": {
+      "species_or_type": "NPC (espíritu)",
+      "description": "El aristócrata y cazador fallecido detrás de la embrujada Mansión Mildenhall, cuyos registros en cinta guían, y atrapan, a Pomni y Kinger.",
+      "phrases": [
+        "Está bien, no lo haré."
+      ]
+    },
+    "martha-mildenhall": {
+      "species_or_type": "NPC (humanoide fantasma)",
+      "description": "La refinada y hospitalaria esposa fantasma del Barón Mildenhall, que recibe a Ragatha, Gangle y Jax a tomar el té en la ruta pacifista de la Mansión Mildenhall.",
+      "phrases": []
+    },
+    "ghostly": {
+      "species_or_type": "NPC (fantasma)",
+      "description": "El guía fantasma de dibujos animados, excesivamente alegre, de la Mansión Mildenhall, al que la aspiradora de Jax succiona en plena presentación.",
+      "phrases": [
+        "¡Hola, soy Ghostly! ¡Y seré su guía hoy!"
+      ]
+    },
+    "angel": {
+      "species_or_type": "NPC (monstruo angelical no muerto)",
+      "description": "El aterrador cadáver sin ojos de un ángel cazado por el Barón Mildenhall, que acecha a Pomni y Kinger por el ala de terror para adultos de la Mansión Mildenhall.",
+      "phrases": [],
+      "aliases": [
+        "La Criatura",
+        "Ángel malvado"
+      ]
+    },
+    "orbsman": {
+      "species_or_type": "NPC (criatura humanoide de esferas)",
+      "description": "Un extraño humanoide armado con esferas de colores, de una aventura anterior, que visita Spudsy's hablando en una jerigonza ininteligible para pedir un Número 57.",
+      "phrases": [
+        "Hola, estoy listo para ordenar."
+      ]
+    },
+    "disappearing-guy": {
+      "species_or_type": "NPC (maniquí)",
+      "description": "Un maniquí NPC inexpresivo que desaparece de golpe a media palabra cada vez que empieza a hablar.",
+      "phrases": [
+        "Ay, sa-"
+      ]
+    },
+    "ming": {
+      "species_or_type": "NPC (maniquí)",
+      "description": "Un maniquí NPC con gorra azul creado por Caine como un juego de palabras sobre hacer suposiciones, que gana inesperadamente la gala del «Personaje favorito del circo» de Caine.",
+      "phrases": []
+    },
+    "evil-big-tops": {
+      "species_or_type": "NPC grupal (dobles de personalidad opuesta)",
+      "description": "Un equipo rival de sóftbol formado por duplicados NPC de personalidad invertida del elenco principal (Evil Pomni, Evil Jax, Evil Ragatha, Bazooble, el entrenador Dictatorer y Evil Orbsman), presentado en «Untitled» y adelantado para volver en Sideshow.",
+      "phrases": [
+        "Eh, hola chicos. Y-yo soy Evil Jax."
+      ]
+    },
+    "crappy-looking-fish": {
+      "species_or_type": "NPC dúo (peces CGI de pocos polígonos)",
+      "description": "Un par de peces parlantes deliberadamente primitivos, de CGI de los años 90, que nadan en el Lago Digital durante «Beach Episode».",
+      "phrases": [
+        "¡Yo soy el que dice mentiras!"
+      ],
+      "aliases": [
+        "Pez parlante naranja",
+        "Pez rojo"
+      ]
+    },
+    "mannequins": {
+      "species_or_type": "NPC (maniquíes de artista de madera)",
+      "description": "Maniquíes de artista de madera en blanco que pueblan escenarios de fondo, multitudes y mesas de restaurante en las aventuras de Caine.",
+      "phrases": [],
+      "aliases": [
+        "Maniquíes NPC"
+      ]
+    }
+  }
+}

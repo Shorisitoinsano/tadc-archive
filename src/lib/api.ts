@@ -1,5 +1,6 @@
 import { characters, cast, episodes, series, getCharacter, getEpisode, getPerson, resolve, img, imageInfo } from "./data";
 import type { Character, Episode, Person, Series } from "./data";
+import { translations } from "../i18n/content";
 
 export const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body, null, 2), {
@@ -12,10 +13,16 @@ export const list = <T>(results: T[]) => ({ count: results.length, results });
 const ref = (kind: string, e: { id: number; slug: string }, name: string) =>
   ({ id: e.id, slug: e.slug, name, url: `/api/${kind}/${e.slug}.json` });
 
-export const serializeSeries = (s: Series) => ({ ...s, poster_url: img(s.poster_path), url: `/api/series/${s.slug}.json` });
+export const serializeSeries = (s: Series) => ({
+  ...s,
+  poster_url: img(s.poster_path),
+  url: `/api/series/${s.slug}.json`,
+  translations: { es: translations.es.series[s.slug] ?? null },
+});
 
 export const serializeEpisode = (e: Episode) => ({
   ...e,
+  translations: { es: translations.es.episodes[e.slug] ?? null },
   cover_url: img(e.cover_path),
   thumbnail_url: img(e.thumbnail_path),
   url: `/api/episodes/${e.slug}.json`,
@@ -28,6 +35,7 @@ export const serializeCharacter = (c: Character) => ({
   ...c,
   portrait_url: img(c.portrait_path),
   image: imageInfo(c.portrait_path),
+  translations: { es: translations.es.characters[c.slug] ?? null },
   url: `/api/characters/${c.slug}.json`,
   page: `/personajes/${c.slug}/`,
   first_appearance: (() => { const e = c.first_appearance_episode_id ? getEpisode(c.first_appearance_episode_id) : undefined; return e ? ref("episodes", e, e.title ?? e.slug) : null; })(),

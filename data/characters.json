@@ -1398,7 +1398,7 @@
       "NPC Mannequins"
     ],
     "species_or_type": "NPC (Wooden Artist Mannequins)",
-    "role": "minor",
+    "role": "npc",
     "status": "active",
     "description": "Blank wooden artist mannequins populating background locations, crowds, and restaurant booths throughout Caine's adventures.",
     "first_appearance_episode_id": 1,

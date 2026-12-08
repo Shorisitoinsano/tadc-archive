@@ -42,7 +42,7 @@ export const es = {
     imageAlt: (title: string) => `Imagen de ${title}`,
   },
   series: { main: "Serie principal", special: "Especiales", sideshow: "SIDESHOW" },
-  roles: { main: "Protagonista", supporting: "Secundario", antagonist: "Antagonista", npc: "NPC", minor: "Menor" },
+  roles: { main: "Protagonista", supporting: "Secundario", antagonist: "Antagonista", npc: "NPC" },
   status: {
     active: "Activo", abstracted: "Abstraído", deceased: "Fallecido", unknown: "Desconocido",
     released: "Estrenado", upcoming: "Próximamente", ongoing: "En emisión", ended: "Finalizada",

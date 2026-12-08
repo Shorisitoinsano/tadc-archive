@@ -10,7 +10,7 @@ const sizes = { md: "size-16 text-xl", lg: "size-32 text-4xl shadow-pop-red" }[s
 const media = await mediaInfo(photo);
 const { t } = useI18n(Astro.currentLocale);
 ---
-<span class:list={["grid shrink-0 place-items-center overflow-hidden border-2 border-yellow bg-blue font-pixel text-white transition group-hover:bg-red", sizes]} aria-hidden={media ? undefined : "true"}>
+<span data-skeleton class:list={["skeleton relative grid shrink-0 place-items-center overflow-hidden border-2 border-yellow bg-blue font-pixel text-white transition group-hover:bg-red", sizes]} aria-hidden={media ? undefined : "true"}>
   {media ? (
     <img src={media.src} alt={t.card.photoAlt(name)} width={media.width} height={media.height} loading="lazy" decoding="async" class="size-full object-cover object-top" />
   ) : initials(name)}

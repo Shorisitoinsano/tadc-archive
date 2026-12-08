@@ -13,7 +13,7 @@ const { character: c, eager = false, float = false } = Astro.props;
 const media = await mediaInfo(c.portrait_path);
 const { t } = useI18n(Astro.currentLocale);
 ---
-<div class:list={["relative aspect-square overflow-hidden bg-linear-to-br", roleBackdrop[c.role]]}>
+<div data-skeleton class:list={["skeleton relative aspect-square overflow-hidden bg-linear-to-br", roleBackdrop[c.role]]}>
   {media ? (
     <img src={media.src} alt={t.card.portraitAlt(c.name)} width={media.width} height={media.height}
          loading={eager ? "eager" : "lazy"} fetchpriority={eager ? "high" : undefined} decoding="async"

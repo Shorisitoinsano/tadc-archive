@@ -33,5 +33,6 @@ const localized = locales.some((l) => Astro.url.pathname.startsWith(`/${l}/`));
       <slot />
     </main>
     <Footer />
+    <script>import "../scripts/skeleton";</script>
   </body>
 </html>

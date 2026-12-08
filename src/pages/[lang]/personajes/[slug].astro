@@ -19,8 +19,10 @@ export function getStaticPaths() {
     props: { character, prev: characters[i - 1], next: characters[i + 1] },
   })));
 }
-const { character: c, prev, next } = Astro.props as { character: Character; prev?: Character; next?: Character };
-const { t, href, statusText, episodeTitle } = useI18n(Astro.currentLocale);
+const props = Astro.props as { character: Character; prev?: Character; next?: Character };
+const { t, href, character, statusText, episodeTitle } = useI18n(Astro.currentLocale);
+const c = character(props.character);
+const { prev, next } = props;
 const eps = resolve(c.episode_ids, getEpisode);
 const actors = resolve(c.voice_actor_ids, getPerson);
 const first = c.first_appearance_episode_id ? getEpisode(c.first_appearance_episode_id) : undefined;
@@ -41,7 +43,7 @@ const neighbor = (n?: Character) => (n ? { href: href(`/personajes/${n.slug}/`),
       {c.aliases.length > 0 && <p class="mt-1 text-sm text-muted">{t.characterPage.also} {c.aliases.join(" · ")}</p>}
       <p class="mt-6 max-w-2xl text-lg text-paper/90">{c.description}</p>
 
-      <dl class="mt-8 grid gap-4 sm:grid-cols-2">
+      <dl class="auto-grid-md mt-8 gap-4">
         <Fact label={t.characterPage.firstAppearance} tile>
           {first ? <a class="text-yellow hover:underline" href={href(`/episodios/${first.slug}/`)}>{episodeTitle(first)}</a> : t.characterPage.noRecord}
         </Fact>

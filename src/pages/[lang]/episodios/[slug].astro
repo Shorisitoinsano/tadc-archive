@@ -16,8 +16,8 @@ import { withLocales, useI18n } from "../../../i18n";
 export function getStaticPaths() {
   return withLocales(episodes.map((episode) => ({ params: { slug: episode.slug }, props: { episode } })));
 }
-const { episode: e } = Astro.props as { episode: Episode };
-const { t, href, episodeTitle, episodeLabel, formatDate } = useI18n(Astro.currentLocale);
+const { t, href, episode, episodeTitle, episodeLabel, formatDate } = useI18n(Astro.currentLocale);
+const e = episode((Astro.props as { episode: Episode }).episode);
 const chars = resolve(e.character_ids, getCharacter);
 const people = resolve(e.cast_ids, getPerson);
 const { prev, next } = episodeNeighbors(e);
@@ -48,7 +48,7 @@ const neighbor = (n?: Episode) => (n ? { href: href(`/episodios/${n.slug}/`), ti
     </div>
   </section>
 
-  <Panel as="dl" class="mt-10 grid grid-cols-2 gap-4 p-6 sm:grid-cols-3 lg:grid-cols-5">
+  <Panel as="dl" class="auto-grid-sm mt-10 gap-4 p-6">
     {facts.map(([label, value]) => <Fact {label}>{value}</Fact>)}
   </Panel>
 

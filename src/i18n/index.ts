@@ -1,6 +1,7 @@
-import type { Episode, Character } from "../lib/data";
+import type { Episode, Character, Series } from "../lib/data";
 import { es } from "./es";
 import { en } from "./en";
+import { localizeCharacter, localizeEpisode, localizeSeries } from "./content";
 
 export const locales = ["es", "en"] as const;
 export type Locale = (typeof locales)[number];
@@ -52,5 +53,10 @@ export function useI18n(value?: string) {
       .format(new Date(Date.UTC(y, m - 1, d)));
   };
 
-  return { lang, t, href, episodeTitle, episodeLabel, roleLabel, statusText, crewRole, formatDate };
+  /** Contenido de la serie en el idioma activo (sinopsis, descripciones, frases, alias). */
+  const episode = (e: Episode) => localizeEpisode(e, lang);
+  const character = (c: Character) => localizeCharacter(c, lang);
+  const series = (s: Series) => localizeSeries(s, lang);
+
+  return { lang, t, href, episode, character, series, episodeTitle, episodeLabel, roleLabel, statusText, crewRole, formatDate };
 }

@@ -25,11 +25,11 @@ const news = [
       <a href={href("/")} class="font-pixel text-xl uppercase text-yellow sm:text-2xl" aria-label={t.nav.homeAria}>TADC<span class="animate-blink text-red">_</span>Archive</a>
 
       <div class="flex items-center gap-3">
-        <nav aria-label={t.nav.primary} class="hidden items-center gap-1 md:flex">
+        <nav aria-label={t.nav.primary} class="hidden items-center gap-1 lg:flex">
           {links.map((l) => <NavLink {...l} variant="desktop" />)}
         </nav>
-        <LanguageSwitcher class="hidden md:flex" />
-        <button id="menu-toggle" type="button" class="grid size-11 place-items-center border-2 border-blue text-yellow md:hidden"
+        <LanguageSwitcher class="hidden lg:flex" />
+        <button id="menu-toggle" type="button" class="grid size-11 place-items-center border-2 border-blue text-yellow lg:hidden"
                 aria-expanded="false" aria-controls="menu-movil" aria-label={t.nav.menuOpen}
                 data-label-open={t.nav.menuOpen} data-label-close={t.nav.menuClose}>
           <svg viewBox="0 0 24 24" class="size-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" aria-hidden="true">
@@ -40,7 +40,7 @@ const news = [
     </div>
   </div>
 
-  <nav id="menu-movil" aria-label={t.nav.mobile} class="hidden border-b-2 border-blue bg-ink-900 md:hidden">
+  <nav id="menu-movil" aria-label={t.nav.mobile} class="hidden border-b-2 border-blue bg-ink-900 lg:hidden">
     <ul class="mx-auto grid max-w-7xl gap-1 p-3">
       {links.map((l) => <li><NavLink {...l} variant="mobile" /></li>)}
       <li class="pt-2"><LanguageSwitcher variant="mobile" /></li>
@@ -58,5 +58,5 @@ const news = [
   };
   btn.addEventListener("click", () => setOpen(btn.getAttribute("aria-expanded") !== "true"));
   document.addEventListener("keydown", (e) => e.key === "Escape" && setOpen(false));
-  matchMedia("(min-width: 768px)").addEventListener("change", (m) => m.matches && setOpen(false));
+  matchMedia("(min-width: 1024px)").addEventListener("change", (m) => m.matches && setOpen(false));
 </script>

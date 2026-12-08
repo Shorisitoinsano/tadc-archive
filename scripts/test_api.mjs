@@ -28,6 +28,7 @@ assert.equal((await getJson("/api/series/tadc.json")).slug, "tadc"); ok("series"
 const eps = await getJson("/api/episodes.json");
 assert.equal(eps.count, eps.results.length);
 const pilot = await getJson("/api/episodes/pilot.json");
+assert.ok(pilot.translations.es.synopsis.includes("Pomni"), "sinopsis en español");
 assert.equal(pilot.title, "Pilot");
 assert.ok(pilot.characters.length > 0 && pilot.cast.length > 0, "relaciones expandidas");
 for (const c of pilot.characters) await getJson(c.url); // referencias navegables
@@ -36,6 +37,9 @@ ok(`episodios (${eps.count}) con relaciones navegables`);
 const chars = await getJson("/api/characters.json");
 const pomni = await getJson("/api/characters/pomni.json");
 assert.equal(pomni.role, "main");
+assert.ok(pomni.translations.es.description.length > 20, "falta la traducción al español");
+assert.ok(!chars.results.some((c) => c.role === "minor"), "el rol minor ya no existe");
+assert.equal(chars.results.find((c) => c.slug === "mannequins").role, "npc");
 assert.ok(pomni.voice_actors.length > 0 && pomni.first_appearance);
 // cada personaje con retrato expone su imagen real, servida tal cual
 for (const c of chars.results.filter((x) => x.portrait_path)) {

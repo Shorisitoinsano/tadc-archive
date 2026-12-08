@@ -27,7 +27,7 @@ npm run test:api   # con preview corriendo: prueba endpoints y rutas
 
 ## Idiomas
 
-El sitio está en **español** (por defecto) e **inglés**, con selector ES / EN en la cabecera. Cada idioma lleva su prefijo (`/es/…`, `/en/…`) y `/` redirige al idioma del navegador (o a `/es/`). Se usa el soporte `i18n` de Astro con las páginas en `src/pages/[lang]/` (una sola copia por vista) y los textos en `src/i18n/es.ts` y `src/i18n/en.ts`; `useI18n()` entrega el diccionario, los enlaces localizados y los formateadores de fechas, estados y roles. Los segmentos de ruta (`/episodios/`, `/personajes/`…) son iguales en ambos idiomas. Los datos de la serie (sinopsis, descripciones, frases) se muestran en su idioma original, inglés.
+El sitio está en **español** (por defecto) e **inglés**, con selector ES / EN en la cabecera. Cada idioma lleva su prefijo (`/es/…`, `/en/…`) y `/` redirige al idioma del navegador (o a `/es/`). Se usa el soporte `i18n` de Astro con las páginas en `src/pages/[lang]/` (una sola copia por vista) y los textos en `src/i18n/es.ts` y `src/i18n/en.ts`; `useI18n()` entrega el diccionario, los enlaces localizados y los formateadores de fechas, estados y roles. Los segmentos de ruta (`/episodios/`, `/personajes/`…) son iguales en ambos idiomas. Los textos de la serie (sinopsis, descripciones, frases, alias) están en inglés en los datos base y su traducción al español vive en data/i18n/es.json (validada con npm run validate); la API los expone en translations.es. Mientras cargan, las imágenes muestran un skeleton y la consola de la API un spinner. Las grillas son fluidas (auto-grid-*), así que se adaptan a cualquier ancho o zoom.
 
 ## Páginas
 

@@ -10,7 +10,7 @@ const { t, episodeTitle } = useI18n(Astro.currentLocale);
 const src = img(variant === "cover" ? e.cover_path : e.thumbnail_path);
 const [width, height] = variant === "cover" ? [1280, 720] : [640, 360];
 ---
-<div class="relative aspect-video overflow-hidden bg-ink-800">
+<div data-skeleton class="skeleton relative aspect-video overflow-hidden bg-ink-800">
   {src
     ? <img src={src} alt={t.episode.imageAlt(episodeTitle(e))} width={width} height={height} loading={eager ? "eager" : "lazy"}
            fetchpriority={eager ? "high" : undefined} decoding="async" class="size-full object-cover transition duration-500 group-hover:scale-105" />
