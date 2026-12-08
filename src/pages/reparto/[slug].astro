@@ -19,7 +19,7 @@ const eps = resolve(p.episode_ids, getEpisode);
 <BaseLayout title={p.name} description={`${p.name}: ${p.roles.map(crewRole).join(", ")} en The Amazing Digital Circus.`}>
   <Breadcrumb items={[{ label: "Reparto", href: "/reparto/" }, { label: p.name }]} />
   <section class="flex flex-col gap-6 sm:flex-row sm:items-center">
-    <Avatar name={p.name} size="lg" />
+    <Avatar name={p.name} photo={p.photo_path} size="lg" />
     <div>
       <h1 class="text-5xl font-extrabold sm:text-6xl">{p.name}</h1>
       <ul class="mt-4 flex flex-wrap gap-2">{p.roles.map((r) => <li class="badge bg-ink-700 text-paper">{crewRole(r)}</li>)}</ul>

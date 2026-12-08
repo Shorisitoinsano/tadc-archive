@@ -13,7 +13,7 @@ const isActor = p.roles.includes("voice actor");
    data-card data-funcion={isActor ? "voz" : "equipo"} data-personaje={chars.map((c) => c.slug).join(" ")}
    data-search={`${p.name} ${p.roles.join(" ")} ${chars.map((c) => c.name).join(" ")}`.toLowerCase()}>
   <div class="flex items-center gap-4">
-    <Avatar name={p.name} />
+    <Avatar name={p.name} photo={p.photo_path} />
     <div class="min-w-0">
       <h3 class="truncate text-lg font-bold group-hover:text-yellow">{p.name}</h3>
       <p class="text-sm text-muted">{p.roles.slice(0, 3).map(crewRole).join(" · ")}</p>

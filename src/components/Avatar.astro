@@ -1,8 +1,15 @@
 ---
 import { initials } from "../lib/format";
+import { mediaInfo } from "../lib/media";
 
-interface Props { name: string; size?: "md" | "lg" }
-const { name, size = "md" } = Astro.props;
+/** Foto del integrante (recorte transparente sobre fondo azul); sin foto, sus iniciales. */
+interface Props { name: string; photo?: string | null; size?: "md" | "lg" }
+const { name, photo = null, size = "md" } = Astro.props;
 const sizes = { md: "size-16 text-xl", lg: "size-32 text-4xl shadow-pop-red" }[size];
+const media = await mediaInfo(photo);
 ---
-<span class:list={["grid shrink-0 place-items-center border-2 border-yellow bg-blue font-pixel text-white transition group-hover:bg-red", sizes]} aria-hidden="true">{initials(name)}</span>
+<span class:list={["grid shrink-0 place-items-center overflow-hidden border-2 border-yellow bg-blue font-pixel text-white transition group-hover:bg-red", sizes]} aria-hidden={media ? undefined : "true"}>
+  {media ? (
+    <img src={media.src} alt={`Foto de ${name}`} width={media.width} height={media.height} loading="lazy" decoding="async" class="size-full object-cover object-top" />
+  ) : initials(name)}
+</span>
