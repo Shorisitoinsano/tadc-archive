@@ -1,85 +1,21 @@
 ---
-import BaseLayout from "../layouts/BaseLayout.astro";
-import SectionHeading from "../components/SectionHeading.astro";
-import EpisodeList from "../components/EpisodeList.astro";
-import CharacterList from "../components/CharacterList.astro";
-import Frame from "../components/Frame.astro";
-import Portrait from "../components/Portrait.astro";
-import Panel from "../components/Panel.astro";
-import GlitchTitle from "../components/GlitchTitle.astro";
-import Ticker from "../components/Ticker.astro";
-import Countdown from "../components/Countdown.astro";
-import { episodes, characters, cast, series, releasedEpisodes, firstSideshowDate } from "../lib/data";
-import { formatDate } from "../lib/format";
-
-const caine = characters.find((c) => c.slug === "caine")!;
-const mainChars = characters.filter((c) => c.role === "main");
-const latest = [...releasedEpisodes()].sort((a, b) => (b.air_date ?? "").localeCompare(a.air_date ?? "")).slice(0, 3);
-const sideshowDate = firstSideshowDate();
-const stats = [
-  { n: episodes.length, label: "Episodios y especiales", href: "/episodios/" },
-  { n: characters.length, label: "Personajes", href: "/personajes/" },
-  { n: cast.length, label: "Voces y equipo", href: "/reparto/" },
-  { n: series.length, label: "Series", href: "/sideshow/" },
-];
+import { defaultLocale, locales } from "../i18n";
 ---
-<BaseLayout title="Inicio">
-  <section class="grid items-center gap-10 pb-16 pt-12 sm:pt-20 lg:grid-cols-5">
-    <div class="lg:col-span-3">
-      <p class="eyebrow animate-rise">&gt; Archivo fan no oficial</p>
-      <GlitchTitle text="Bienvenido al circo digital" class="mt-5 text-6xl sm:text-7xl lg:text-8xl" />
-      <p class="animate-rise mt-6 max-w-xl text-lg text-muted sm:text-xl">
-        Todos los episodios, personajes y voces de <strong class="text-paper">The Amazing Digital Circus</strong> y su spin-off <strong class="text-paper">SIDESHOW</strong>, en un solo lugar y disponibles como API abierta.
-      </p>
-      <div class="animate-rise mt-8 flex flex-wrap gap-4">
-        <a href="/episodios/" class="btn btn-primary">▶ Episodios</a>
-        <a href="/personajes/" class="btn btn-ghost">Personajes</a>
-      </div>
-    </div>
-    <Frame tone="red" label="REC · Caine.exe" class="mx-auto w-full max-w-sm lg:col-span-2 lg:max-w-md">
-      <Portrait character={caine} eager float />
-    </Frame>
-  </section>
-
-  <div class="-mx-4 sm:-mx-6 lg:-mx-8">
-    <Ticker items={characters.map((c) => c.name)} tone="blue" />
-  </div>
-
-  <section class="grid grid-cols-2 gap-4 py-16 lg:grid-cols-4" aria-label="Cifras">
-    {stats.map((s) => (
-      <a href={s.href} class="card p-6 text-center">
-        <p class="font-pixel text-5xl text-yellow">{s.n}</p>
-        <p class="mt-2 text-sm font-semibold text-muted">{s.label}</p>
-      </a>
-    ))}
-  </section>
-
-  <section class="pb-20">
-    <SectionHeading kicker="El elenco" title="Los atrapados" href="/personajes/" linkLabel="Ver los 32 personajes" />
-    <CharacterList characters={mainChars.slice(0, 8)} compact />
-  </section>
-
-  <section class="pb-20">
-    <SectionHeading kicker="Lo último" title="Estrenos recientes" href="/episodios/" />
-    <EpisodeList episodes={latest} />
-  </section>
-
-  <Panel as="section" tone="yellow" class="p-8 shadow-pop-yellow sm:p-12">
-    <div class="grid items-center gap-8 lg:grid-cols-2">
-      <div>
-        <p class="eyebrow text-yellow">&gt; Próximo estreno</p>
-        <h2 class="mt-3 text-4xl font-extrabold sm:text-5xl">The Amazing Digital Circus: <span class="text-yellow">SIDESHOW</span></h2>
-        <p class="mt-4 text-muted">Estreno: {formatDate(sideshowDate)}. Siete episodios nuevos.</p>
-        <a href="/sideshow/" class="btn btn-primary mt-6">Ver detalles</a>
-      </div>
-      {sideshowDate && <div class="lg:justify-self-end"><Countdown target={sideshowDate} /></div>}
-    </div>
-  </Panel>
-
-  <Panel as="section" dashed class="mt-20 p-8 text-center sm:p-12">
-    <p class="font-mono text-sm text-sky">GET /api/characters.json</p>
-    <h2 class="mt-3 text-3xl font-extrabold sm:text-4xl">¿Desarrollas algo? Usa la API.</h2>
-    <p class="mx-auto mt-3 max-w-xl text-muted">Los mismos datos que ves aquí, en JSON, con relaciones cruzadas entre episodios, personajes y reparto.</p>
-    <a href="/api/" class="btn btn-ghost mt-6">Ver documentación</a>
-  </Panel>
-</BaseLayout>
+<!doctype html>
+<html lang={defaultLocale}>
+  <head>
+    <meta charset="utf-8" />
+    <title>TADC Archive</title>
+    <meta name="robots" content="noindex" />
+    <meta http-equiv="refresh" content={`0; url=/${defaultLocale}/`} />
+    <link rel="canonical" href={`/${defaultLocale}/`} />
+    <script is:inline define:vars={{ locales, defaultLocale }}>
+      // Elige el idioma del navegador si el sitio lo tiene; si no, el idioma por defecto.
+      const preferred = (navigator.languages ?? [navigator.language]).map((l) => l.slice(0, 2)).find((l) => locales.includes(l));
+      location.replace(`/${preferred ?? defaultLocale}/`);
+    </script>
+  </head>
+  <body>
+    <p>{locales.map((l) => <a href={`/${l}/`}>{l.toUpperCase()} </a>)}</p>
+  </body>
+</html>

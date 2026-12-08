@@ -1,6 +1,9 @@
 ---
+import { useI18n } from "../i18n";
+
 interface Props { title: string; href?: string; linkLabel?: string; kicker?: string }
-const { title, href, linkLabel = "Ver todos", kicker } = Astro.props;
+const { t } = useI18n(Astro.currentLocale);
+const { title, href, linkLabel = t.common.viewAll, kicker } = Astro.props;
 ---
 <div class="mb-8 flex flex-wrap items-end justify-between gap-4">
   <div>

@@ -1,0 +1,23 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import PageHero from "../../../components/PageHero.astro";
+import Catalog from "../../../components/Catalog.astro";
+import EpisodeList from "../../../components/EpisodeList.astro";
+import { orderedEpisodes, getCharacter, resolve } from "../../../lib/data";
+import { localePaths, useI18n } from "../../../i18n";
+
+export const getStaticPaths = localePaths;
+
+const { t } = useI18n(Astro.currentLocale);
+const types = (["main", "special", "sideshow"] as const).map((value) => ({ value, label: t.series[value] }));
+const appearing = new Set(orderedEpisodes.flatMap((e) => e.character_ids));
+const charOptions = resolve([...appearing], getCharacter).sort((a, b) => a.name.localeCompare(b.name)).map((c) => ({ value: c.slug, label: c.name }));
+---
+<BaseLayout title={t.episodes.title} description={t.episodes.description}>
+  <PageHero kicker={t.episodes.kicker} title={t.episodes.title} description={t.episodes.intro} />
+  <Catalog chipsName="tipo" chips={types} chipsLabel={t.episodes.filterBy} noun={t.episodes.noun} searchPlaceholder={t.episodes.search}
+           selects={[{ name: "personaje", label: t.episodes.character, options: charOptions }]}
+           emptyTitle={t.episodes.emptyTitle} emptyMessage={t.episodes.emptyMessage}>
+    <EpisodeList episodes={orderedEpisodes} />
+  </Catalog>
+</BaseLayout>

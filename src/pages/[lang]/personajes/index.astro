@@ -1,0 +1,24 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import PageHero from "../../../components/PageHero.astro";
+import Catalog from "../../../components/Catalog.astro";
+import CharacterList from "../../../components/CharacterList.astro";
+import { characters, cast } from "../../../lib/data";
+import { localePaths, useI18n } from "../../../i18n";
+
+export const getStaticPaths = localePaths;
+
+const { t, roleLabel } = useI18n(Astro.currentLocale);
+const roleOrder = Object.keys(t.roles) as (keyof typeof t.roles)[];
+const roles = roleOrder.map((value) => ({ value, label: roleLabel(value) }));
+const actors = cast.filter((p) => p.character_ids.length).sort((a, b) => a.name.localeCompare(b.name)).map((p) => ({ value: p.slug, label: p.name }));
+const sorted = [...characters].sort((a, b) => roleOrder.indexOf(a.role) - roleOrder.indexOf(b.role) || a.id - b.id);
+---
+<BaseLayout title={t.characters.title} description={t.characters.description}>
+  <PageHero kicker={t.characters.kicker} title={t.characters.title} description={t.characters.intro} />
+  <Catalog chipsName="rol" chips={roles} chipsLabel={t.characters.filterBy} noun={t.characters.noun} searchPlaceholder={t.characters.search}
+           selects={[{ name: "actor", label: t.characters.voice, options: actors }]}
+           emptyTitle={t.characters.emptyTitle} emptyMessage={t.characters.emptyMessage}>
+    <CharacterList characters={sorted} />
+  </Catalog>
+</BaseLayout>

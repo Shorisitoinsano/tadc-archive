@@ -1,9 +1,8 @@
-export const navLinks = [
-  { href: "/episodios/", label: "Episodios" },
-  { href: "/personajes/", label: "Personajes" },
-  { href: "/reparto/", label: "Reparto" },
-  { href: "/sideshow/", label: "SIDESHOW" },
-  { href: "/api/", label: "API" },
-];
-
-export const footerLinks = [...navLinks, { href: "/api/index.json", label: "Índice JSON" }];
+/** Secciones principales. `path` se localiza con href() y `key` indica su etiqueta en el diccionario (nav). */
+export const navItems = [
+  { path: "/episodios/", key: "episodes" },
+  { path: "/personajes/", key: "characters" },
+  { path: "/reparto/", key: "cast" },
+  { path: "/sideshow/", key: "sideshow" },
+  { path: "/api/", key: "api" },
+] as const;

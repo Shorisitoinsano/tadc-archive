@@ -25,11 +25,17 @@ npm run preview    # sirve /dist
 npm run test:api   # con preview corriendo: prueba endpoints y rutas
 ```
 
+## Idiomas
+
+El sitio está en **español** (por defecto) e **inglés**, con selector ES / EN en la cabecera. Cada idioma lleva su prefijo (`/es/…`, `/en/…`) y `/` redirige al idioma del navegador (o a `/es/`). Se usa el soporte `i18n` de Astro con las páginas en `src/pages/[lang]/` (una sola copia por vista) y los textos en `src/i18n/es.ts` y `src/i18n/en.ts`; `useI18n()` entrega el diccionario, los enlaces localizados y los formateadores de fechas, estados y roles. Los segmentos de ruta (`/episodios/`, `/personajes/`…) son iguales en ambos idiomas. Los datos de la serie (sinopsis, descripciones, frases) se muestran en su idioma original, inglés.
+
 ## Páginas
+
+Todas las rutas llevan el prefijo `/es/` o `/en/`.
 
 | Ruta | Descripción |
 |---|---|
-| `/` | Portada: destacados, estrenos recientes, cuenta regresiva de SIDESHOW |
+| `/` | Redirige al idioma · `/es/` y `/en/`: portada: destacados, estrenos recientes, cuenta regresiva de SIDESHOW |
 | `/episodios/` | Catálogo con filtros por tipo, personaje y búsqueda |
 | `/episodios/[slug]/` | Ficha del episodio: personajes, reparto, anterior/siguiente |
 | `/personajes/` | Catálogo con filtros por rol, actor de voz y búsqueda |
@@ -68,20 +74,21 @@ console.log(pomni.name, pomni.voice_actors[0].name);
 ├── scripts/               # crawl, images, validate, sync, test_api, check_links
 └── src/
     ├── layouts/           # BaseLayout
-    ├── components/        # 31 componentes reutilizables (ver abajo)
+    ├── components/        # 32 componentes reutilizables (ver abajo)
+    ├── i18n/              # es.ts, en.ts (diccionarios) e index.ts (useI18n, rutas por idioma)
     ├── lib/               # data.ts (carga + relaciones), format.ts, media.ts, api.ts, site.ts
-    ├── pages/             # sitio + endpoints /api/*.json.ts
+    ├── pages/             # [lang]/ (sitio en es y en) + endpoints /api/*.json.ts
     ├── scripts/filter.ts  # filtrado cliente sincronizado con la URL
     └── styles/global.css  # @import "tailwindcss" + @theme (único archivo CSS)
 ```
 
-Componentes: **estructura** (`Header`, `Footer`, `PageHero`, `Breadcrumb`, `NavLink`), **marcos y media** (`Frame`, `Portrait`, `EpisodeImage`, `Avatar`), **tarjetas y listas** (`EpisodeCard`/`EpisodeList`, `CharacterCard`/`CharacterList`, `CastCard`/`CastList`), **secciones** (`RelatedSection`, `SectionHeading`, `Catalog`, `FilterBar`, `NeighborNav`, `EmptyState`, `Panel`, `Fact`), **tema arcade** (`GlitchTitle`, `Ticker`, `ArcadeFloor`, `Countdown`, `RoleBadge`, `JsonLink`) y **API** (`Terminal`, `EndpointRow`).
+Componentes: **estructura** (`Header`, `Footer`, `PageHero`, `Breadcrumb`, `NavLink`, `LanguageSwitcher`), **marcos y media** (`Frame`, `Portrait`, `EpisodeImage`, `Avatar`), **tarjetas y listas** (`EpisodeCard`/`EpisodeList`, `CharacterCard`/`CharacterList`, `CastCard`/`CastList`), **secciones** (`RelatedSection`, `SectionHeading`, `Catalog`, `FilterBar`, `NeighborNav`, `EmptyState`, `Panel`, `Fact`), **tema arcade** (`GlitchTitle`, `Ticker`, `ArcadeFloor`, `Countdown`, `RoleBadge`, `JsonLink`) y **API** (`Terminal`, `EndpointRow`).
 
 ## Cumplimiento de la rúbrica
 
 | Criterio | Cómo se cumple |
 |---|---|
-| Astro y estructura | Layout único, 31 componentes reutilizables, rutas estáticas y dinámicas `[slug]`; 92 páginas sin errores de build y 0 enlaces rotos (`node scripts/check_links.mjs`) |
+| Astro y estructura | Layout único, 32 componentes reutilizables, rutas estáticas y dinámicas `[slug]`; 184 páginas (92 por idioma) sin errores de build y 0 enlaces rotos (`node scripts/check_links.mjs`) |
 | Dinamismo e interconexión | Episodios ↔ personajes ↔ reparto con listado, detalle y filtrado cruzado; estados vacíos, datos faltantes y errores de carga de la API cubiertos |
 | Tailwind v4.3 | `@import "tailwindcss"` + `@theme` para colores, fuentes, sombras y animaciones; sin clases arbitrarias, sin CSS inline y un solo archivo CSS |
 | Diseño visual y coherencia | Estética de arcade/CRT acorde a *The Amazing Digital Circus*; contraste de texto AA (≥ 4,5:1); animaciones con `prefers-reduced-motion` |

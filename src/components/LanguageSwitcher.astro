@@ -1,0 +1,17 @@
+---
+import { locales, switchLocale, useI18n } from "../i18n";
+
+/** Selector de idioma: enlaza a la misma página en cada idioma (cambia solo el prefijo de la ruta). */
+interface Props { variant?: "desktop" | "mobile"; class?: string }
+const { variant = "desktop", class: extra } = Astro.props;
+const { lang, t } = useI18n(Astro.currentLocale);
+const size = { desktop: "min-h-9 px-2 text-xs", mobile: "min-h-12 px-4 text-sm" }[variant];
+---
+<ul class:list={["flex items-center gap-1 font-pixel uppercase", extra]} aria-label={t.nav.language}>
+  {locales.map((l) => (
+    <li>
+      <a href={switchLocale(Astro.url.pathname, l)} hreflang={l} lang={l} aria-current={l === lang ? "true" : undefined} title={t.nav.languageName[l]}
+         class:list={["flex items-center border-2 transition", size, l === lang ? "border-yellow bg-yellow text-ink-950" : "border-blue text-sky hover:border-yellow hover:text-yellow"]}>{l}</a>
+    </li>
+  ))}
+</ul>

@@ -1,21 +1,22 @@
 ---
 import type { Character } from "../lib/data";
 import { resolve, getPerson } from "../lib/data";
-import { statusText } from "../lib/format";
+import { useI18n } from "../i18n";
 import Portrait from "./Portrait.astro";
 import RoleBadge from "./RoleBadge.astro";
 
 interface Props { character: Character; compact?: boolean }
 const { character: c, compact = false } = Astro.props;
 const actors = resolve(c.voice_actor_ids, getPerson);
+const { t, href, statusText } = useI18n(Astro.currentLocale);
 ---
-<a href={`/personajes/${c.slug}/`} class="card group h-full"
+<a href={href(`/personajes/${c.slug}/`)} class="card group h-full"
    data-card data-rol={c.role} data-actor={actors.map((a) => a.slug).join(" ")} data-estado={c.status}
    data-search={`${c.name} ${c.aliases.join(" ")} ${c.species_or_type}`.toLowerCase()}>
   <Portrait character={c}><RoleBadge role={c.role} class="absolute left-3 top-3" /></Portrait>
   <div class="flex flex-1 flex-col gap-1 p-4">
     <h3 class="text-xl font-bold group-hover:text-yellow">{c.name}</h3>
     <p class="text-sm text-muted">{c.species_or_type}</p>
-    {!compact && <p class="mt-1 text-xs font-semibold text-sky">{statusText(c.status)}{actors[0] ? ` · Voz: ${actors[0].name}` : ""}</p>}
+    {!compact && <p class="mt-1 text-xs font-semibold text-sky">{statusText(c.status)}{actors[0] ? ` · ${t.card.voice(actors[0].name)}` : ""}</p>}
   </div>
 </a>

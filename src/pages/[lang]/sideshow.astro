@@ -1,0 +1,40 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import PageHero from "../../components/PageHero.astro";
+import Frame from "../../components/Frame.astro";
+import Fact from "../../components/Fact.astro";
+import EpisodeList from "../../components/EpisodeList.astro";
+import Countdown from "../../components/Countdown.astro";
+import EmptyState from "../../components/EmptyState.astro";
+import { episodes, sideshowSeries, firstSideshowDate, img } from "../../lib/data";
+import { localePaths, useI18n } from "../../i18n";
+
+export const getStaticPaths = localePaths;
+
+const { t, href, formatDate, statusText } = useI18n(Astro.currentLocale);
+const s = sideshowSeries();
+const eps = episodes.filter((e) => e.series === "sideshow");
+const date = firstSideshowDate();
+const announcement = episodes.find((e) => e.slug === "sideshow-announcement");
+const poster = img(s?.poster_path);
+---
+<BaseLayout title="SIDESHOW" description={s?.description}>
+  <PageHero kicker={t.sideshow.kicker} title="SIDESHOW" description={s?.description} />
+  <section class="grid items-center gap-8 lg:grid-cols-2">
+    {poster && <Frame tone="blue" label="SIDESHOW.exe"><img src={poster} alt={t.sideshow.posterAlt} width="1280" height="720" loading="lazy" class="aspect-video w-full object-cover" /></Frame>}
+    <div class="space-y-6">
+      <dl class="grid grid-cols-2 gap-4">
+        <Fact label={t.sideshow.state} tile>{statusText(s?.status ?? "upcoming")}</Fact>
+        <Fact label={t.sideshow.premiere} tile>{formatDate(date)}</Fact>
+        <Fact label={t.sideshow.episodes} tile>{eps.length}</Fact>
+        <Fact label={t.sideshow.studio} tile>{s?.studio ?? "—"}</Fact>
+      </dl>
+      {date && <Countdown target={date} />}
+      {announcement && <a href={href(`/episodios/${announcement.slug}/`)} class="btn btn-primary">{t.sideshow.announcement}</a>}
+    </div>
+  </section>
+  <section class="mt-16">
+    <h2 class="text-3xl font-extrabold">{t.sideshow.sevenTitle}</h2>
+    <div class="mt-6">{eps.length ? <EpisodeList episodes={eps} /> : <EmptyState title={t.sideshow.noEpisodes} />}</div>
+  </section>
+</BaseLayout>

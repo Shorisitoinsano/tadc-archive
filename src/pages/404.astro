@@ -1,12 +1,20 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import GlitchTitle from "../components/GlitchTitle.astro";
+import { locales, useI18n } from "../i18n";
+
+// El 404 no tiene prefijo de idioma, así que muestra ambos.
+const versions = locales.map((l) => useI18n(l));
 ---
-<BaseLayout title="Página no encontrada">
+<BaseLayout title={`${versions[0].t.notFound.title} / ${versions[1].t.notFound.title}`}>
   <section class="py-24 text-center">
     <GlitchTitle text="404" as="p" class="text-8xl sm:text-9xl" />
-    <h1 class="mt-6 text-4xl font-extrabold">Esta puerta no lleva a ningún lado</h1>
-    <p class="mx-auto mt-3 max-w-md text-muted">Caine dice que ese sector del circo está en construcción. Vuelve al inicio antes de que te abstraigas.</p>
-    <a href="/" class="btn btn-primary mt-8">Volver al inicio</a>
+    {versions.map(({ lang, t, href }) => (
+      <div lang={lang} class="mt-8">
+        <h1 class="text-4xl font-extrabold">{t.notFound.heading}</h1>
+        <p class="mx-auto mt-3 max-w-md text-muted">{t.notFound.text}</p>
+        <a href={href("/")} class="btn btn-primary mt-6">{t.notFound.back}</a>
+      </div>
+    ))}
   </section>
 </BaseLayout>

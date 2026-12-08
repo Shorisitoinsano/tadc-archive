@@ -10,7 +10,8 @@ if (bar) {
   const selects = [...bar.querySelectorAll<HTMLSelectElement>("select")];
   const chips = [...bar.querySelectorAll<HTMLButtonElement>("[data-chip-name]")];
   const chipName = chips[0]?.dataset.chipName ?? "";
-  const noun = bar.dataset.noun ?? "resultados";
+  const noun = bar.dataset.noun ?? "";
+  const of = bar.dataset.of ?? "/";
   const state: Record<string, string> = { q: "" };
 
   const params = new URLSearchParams(location.search);
@@ -31,7 +32,7 @@ if (bar) {
       if (ok) visible++;
     });
     chips.forEach((c) => c.setAttribute("aria-pressed", String((c.dataset.chipValue ?? "") === state[chipName])));
-    count.textContent = `${visible} de ${cards.length} ${noun}`;
+    count.textContent = `${visible} ${of} ${cards.length} ${noun}`;
     if (empty) empty.hidden = visible > 0;
     const active = Object.values(state).some(Boolean);
     reset.hidden = !active;

@@ -1,8 +1,10 @@
 ---
 import type { Character } from "../lib/data";
-import { roleLabel, roleTone } from "../lib/format";
+import { roleTone } from "../lib/format";
+import { useI18n } from "../i18n";
 
 interface Props { role: Character["role"]; class?: string }
 const { role, class: extra } = Astro.props;
+const { roleLabel } = useI18n(Astro.currentLocale);
 ---
-<span class:list={["badge", roleTone[role], extra]}>{roleLabel[role]}</span>
+<span class:list={["badge", roleTone[role], extra]}>{roleLabel(role)}</span>

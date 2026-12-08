@@ -1,15 +1,17 @@
 ---
 import { initials } from "../lib/format";
 import { mediaInfo } from "../lib/media";
+import { useI18n } from "../i18n";
 
 /** Foto del integrante (recorte transparente sobre fondo azul); sin foto, sus iniciales. */
 interface Props { name: string; photo?: string | null; size?: "md" | "lg" }
 const { name, photo = null, size = "md" } = Astro.props;
 const sizes = { md: "size-16 text-xl", lg: "size-32 text-4xl shadow-pop-red" }[size];
 const media = await mediaInfo(photo);
+const { t } = useI18n(Astro.currentLocale);
 ---
 <span class:list={["grid shrink-0 place-items-center overflow-hidden border-2 border-yellow bg-blue font-pixel text-white transition group-hover:bg-red", sizes]} aria-hidden={media ? undefined : "true"}>
   {media ? (
-    <img src={media.src} alt={`Foto de ${name}`} width={media.width} height={media.height} loading="lazy" decoding="async" class="size-full object-cover object-top" />
+    <img src={media.src} alt={t.card.photoAlt(name)} width={media.width} height={media.height} loading="lazy" decoding="async" class="size-full object-cover object-top" />
   ) : initials(name)}
 </span>

@@ -46,16 +46,16 @@ export const serializePerson = (p: Person) => ({
 });
 
 export const endpoints = [
-  { method: "GET", path: "/api/index.json", desc: "Índice con todos los recursos y sus conteos.", example: "/api/index.json" },
-  { method: "GET", path: "/api/series.json", desc: "Las 2 series: TADC y SIDESHOW.", example: "/api/series.json" },
-  { method: "GET", path: "/api/series/{slug}.json", desc: "Una serie por slug (tadc, sideshow).", example: "/api/series/tadc.json" },
-  { method: "GET", path: "/api/episodes.json", desc: "Todos los episodios y especiales.", example: "/api/episodes.json" },
-  { method: "GET", path: "/api/episodes/{slug}.json", desc: "Episodio con personajes y reparto expandidos.", example: "/api/episodes/pilot.json" },
-  { method: "GET", path: "/api/characters.json", desc: "Todos los personajes, con su imagen (url, formato, tamaño, fuente y crédito).", example: "/api/characters.json" },
-  { method: "GET", path: "/api/characters/{slug}.json", desc: "Personaje con imagen, episodios y actores de voz.", example: "/api/characters/pomni.json" },
-  { method: "GET", path: "/api/cast.json", desc: "Actores de voz y equipo creativo.", example: "/api/cast.json" },
-  { method: "GET", path: "/api/cast/{slug}.json", desc: "Persona con foto, personajes y episodios.", example: "/api/cast/lizzie-freeman.json" },
-  { method: "GET", path: "/api/sideshow.json", desc: "Estado de SIDESHOW, fecha de estreno y sus 7 episodios.", example: "/api/sideshow.json" },
+  { method: "GET", path: "/api/index.json", desc: { es: "Índice con todos los recursos y sus conteos.", en: "Index of every resource with its counts." }, example: "/api/index.json" },
+  { method: "GET", path: "/api/series.json", desc: { es: "Las 2 series: TADC y SIDESHOW.", en: "The 2 series: TADC and SIDESHOW." }, example: "/api/series.json" },
+  { method: "GET", path: "/api/series/{slug}.json", desc: { es: "Una serie por slug (tadc, sideshow).", en: "One series by slug (tadc, sideshow)." }, example: "/api/series/tadc.json" },
+  { method: "GET", path: "/api/episodes.json", desc: { es: "Todos los episodios y especiales.", en: "Every episode and special." }, example: "/api/episodes.json" },
+  { method: "GET", path: "/api/episodes/{slug}.json", desc: { es: "Episodio con personajes y reparto expandidos.", en: "Episode with expanded characters and cast." }, example: "/api/episodes/pilot.json" },
+  { method: "GET", path: "/api/characters.json", desc: { es: "Todos los personajes, con su imagen (url, formato, tamaño, fuente y crédito).", en: "Every character, with its image (url, format, size, source and credit)." }, example: "/api/characters.json" },
+  { method: "GET", path: "/api/characters/{slug}.json", desc: { es: "Personaje con imagen, episodios y actores de voz.", en: "Character with image, episodes and voice actors." }, example: "/api/characters/pomni.json" },
+  { method: "GET", path: "/api/cast.json", desc: { es: "Actores de voz y equipo creativo.", en: "Voice actors and creative team." }, example: "/api/cast.json" },
+  { method: "GET", path: "/api/cast/{slug}.json", desc: { es: "Persona con foto, personajes y episodios.", en: "Person with photo, characters and episodes." }, example: "/api/cast/lizzie-freeman.json" },
+  { method: "GET", path: "/api/sideshow.json", desc: { es: "Estado de SIDESHOW, fecha de estreno y sus 7 episodios.", en: "SIDESHOW status, premiere date and its 7 episodes." }, example: "/api/sideshow.json" },
 ];
 
 export const counts = { series: series.length, episodes: episodes.length, characters: characters.length, cast: cast.length };

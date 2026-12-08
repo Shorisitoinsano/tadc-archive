@@ -2,6 +2,7 @@
 import type { Character } from "../lib/data";
 import { mediaInfo } from "../lib/media";
 import { roleBackdrop } from "../lib/format";
+import { useI18n } from "../i18n";
 
 /**
  * Retrato de personaje. Recortes transparentes -> `contain` sobre fondo temático (sin recuadros blancos);
@@ -10,10 +11,11 @@ import { roleBackdrop } from "../lib/format";
 interface Props { character: Character; eager?: boolean; float?: boolean }
 const { character: c, eager = false, float = false } = Astro.props;
 const media = await mediaInfo(c.portrait_path);
+const { t } = useI18n(Astro.currentLocale);
 ---
 <div class:list={["relative aspect-square overflow-hidden bg-linear-to-br", roleBackdrop[c.role]]}>
   {media ? (
-    <img src={media.src} alt={`Retrato de ${c.name}`} width={media.width} height={media.height}
+    <img src={media.src} alt={t.card.portraitAlt(c.name)} width={media.width} height={media.height}
          loading={eager ? "eager" : "lazy"} fetchpriority={eager ? "high" : undefined} decoding="async"
          class:list={["size-full transition duration-500 group-hover:scale-105", media.transparent ? "object-contain object-bottom p-4 drop-shadow-xl" : "object-cover object-top", float && "animate-float motion-reduce:animate-none"]} />
   ) : (

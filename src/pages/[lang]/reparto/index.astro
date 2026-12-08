@@ -1,0 +1,22 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import PageHero from "../../../components/PageHero.astro";
+import Catalog from "../../../components/Catalog.astro";
+import CastList from "../../../components/CastList.astro";
+import { cast, characters } from "../../../lib/data";
+import { localePaths, useI18n } from "../../../i18n";
+
+export const getStaticPaths = localePaths;
+
+const { t } = useI18n(Astro.currentLocale);
+const withVoice = characters.filter((c) => c.voice_actor_ids.length).map((c) => ({ value: c.slug, label: c.name }));
+const functions = [{ value: "voz", label: t.cast.voiceActors }, { value: "equipo", label: t.cast.crew }];
+---
+<BaseLayout title={t.cast.title} description={t.cast.description}>
+  <PageHero kicker={t.cast.kicker} title={t.cast.title} description={t.cast.intro} />
+  <Catalog chipsName="funcion" chips={functions} chipsLabel={t.cast.filterBy} noun={t.cast.noun} searchPlaceholder={t.cast.search}
+           selects={[{ name: "personaje", label: t.cast.character, options: withVoice }]}
+           emptyTitle={t.cast.emptyTitle} emptyMessage={t.cast.emptyMessage}>
+    <CastList people={cast} />
+  </Catalog>
+</BaseLayout>

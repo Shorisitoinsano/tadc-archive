@@ -1,18 +1,19 @@
 ---
 import type { Episode } from "../lib/data";
 import { img } from "../lib/data";
-import { episodeTitle } from "../lib/format";
+import { useI18n } from "../i18n";
 
 /** Miniatura (640×360) o portada (1280×720) de un episodio; "Por revelar" si aún no hay imagen. El slot recibe overlays. */
 interface Props { episode: Episode; variant?: "thumb" | "cover"; eager?: boolean }
 const { episode: e, variant = "thumb", eager = false } = Astro.props;
+const { t, episodeTitle } = useI18n(Astro.currentLocale);
 const src = img(variant === "cover" ? e.cover_path : e.thumbnail_path);
 const [width, height] = variant === "cover" ? [1280, 720] : [640, 360];
 ---
 <div class="relative aspect-video overflow-hidden bg-ink-800">
   {src
-    ? <img src={src} alt={`Imagen de ${episodeTitle(e)}`} width={width} height={height} loading={eager ? "eager" : "lazy"}
+    ? <img src={src} alt={t.episode.imageAlt(episodeTitle(e))} width={width} height={height} loading={eager ? "eager" : "lazy"}
            fetchpriority={eager ? "high" : undefined} decoding="async" class="size-full object-cover transition duration-500 group-hover:scale-105" />
-    : <div class="checker grid size-full place-items-center opacity-60"><span class="bg-ink-950 px-4 py-2 font-display text-lg font-bold">Por revelar</span></div>}
+    : <div class="checker grid size-full place-items-center opacity-60"><span class="bg-ink-950 px-4 py-2 font-display text-lg font-bold">{t.common.toReveal}</span></div>}
   <slot />
 </div>

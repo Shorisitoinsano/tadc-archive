@@ -1,4 +1,5 @@
 ---
+import { useI18n } from "../i18n";
 import Panel from "./Panel.astro";
 /**
  * Barra de filtros declarativa. El script `filter.ts` lee data-* de las tarjetas
@@ -14,23 +15,24 @@ export interface Props {
   searchPlaceholder?: string;
   noun: string;
 }
-const { chipsName, chips, chipsLabel, selects = [], searchPlaceholder = "Buscarâ€¦", noun } = Astro.props;
+const { t } = useI18n(Astro.currentLocale);
+const { chipsName, chips, chipsLabel, selects = [], searchPlaceholder = t.filter.searchDefault, noun } = Astro.props;
 ---
-<Panel as="form" data-filter-bar data-noun={noun} role="search" class="space-y-4 p-4 sm:p-5">
+<Panel as="form" data-filter-bar data-noun={noun} data-of={t.filter.of} role="search" class="space-y-4 p-4 sm:p-5">
   <div class="flex flex-wrap items-center gap-2" role="group" aria-label={chipsLabel}>
-    <button type="button" class="chip" data-chip-name={chipsName} data-chip-value="" aria-pressed="true">Todos</button>
+    <button type="button" class="chip" data-chip-name={chipsName} data-chip-value="" aria-pressed="true">{t.filter.all}</button>
     {chips.map((c) => <button type="button" class="chip" data-chip-name={chipsName} data-chip-value={c.value} aria-pressed="false">{c.label}</button>)}
   </div>
   <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
     <label class="block lg:col-span-2">
-      <span class="sr-only">Buscar</span>
+      <span class="sr-only">{t.filter.search}</span>
       <input type="search" name="q" class="field" placeholder={searchPlaceholder} autocomplete="off" />
     </label>
     {selects.map((s) => (
       <label class="block">
         <span class="sr-only">{s.label}</span>
         <select name={s.name} class="field cursor-pointer">
-          <option value="">{s.label}: todos</option>
+          <option value="">{t.filter.allOf(s.label)}</option>
           {s.options.map((o) => <option value={o.value}>{o.label}</option>)}
         </select>
       </label>
@@ -38,6 +40,6 @@ const { chipsName, chips, chipsLabel, selects = [], searchPlaceholder = "Buscarâ
   </div>
   <div class="flex flex-wrap items-center justify-between gap-3">
     <p class="text-sm text-muted" data-filter-count aria-live="polite"></p>
-    <button type="button" class="font-pixel text-xs uppercase text-yellow underline-offset-4 hover:underline" data-filter-reset hidden>Limpiar filtros</button>
+    <button type="button" class="font-pixel text-xs uppercase text-yellow underline-offset-4 hover:underline" data-filter-reset hidden>{t.filter.reset}</button>
   </div>
 </Panel>

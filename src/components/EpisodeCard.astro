@@ -1,15 +1,16 @@
 ---
 import type { Episode } from "../lib/data";
 import { resolve, getCharacter } from "../lib/data";
-import { episodeTitle, episodeLabel, formatDate } from "../lib/format";
+import { useI18n } from "../i18n";
 import EpisodeImage from "./EpisodeImage.astro";
 
 interface Props { episode: Episode }
 const { episode: e } = Astro.props;
+const { t, href, episodeTitle, episodeLabel, formatDate } = useI18n(Astro.currentLocale);
 const chars = resolve(e.character_ids, getCharacter);
 const upcoming = e.status !== "released";
 ---
-<a href={`/episodios/${e.slug}/`} class="card group h-full"
+<a href={href(`/episodios/${e.slug}/`)} class="card group h-full"
    data-card data-tipo={e.series} data-personaje={chars.map((c) => c.slug).join(" ")}
    data-search={`${episodeTitle(e)} ${e.synopsis ?? ""}`.toLowerCase()}>
   <EpisodeImage episode={e}>
@@ -17,7 +18,7 @@ const upcoming = e.status !== "released";
   </EpisodeImage>
   <div class="flex flex-1 flex-col gap-2 p-5">
     <h3 class="text-xl font-bold leading-snug group-hover:text-yellow">{episodeTitle(e)}</h3>
-    <p class="text-sm text-muted">{formatDate(e.air_date)}{e.runtime_minutes ? ` · ${e.runtime_minutes} min` : ""}</p>
+    <p class="text-sm text-muted">{formatDate(e.air_date)}{e.runtime_minutes ? ` · ${e.runtime_minutes} ${t.date.minutes}` : ""}</p>
     {e.synopsis && <p class="line-clamp-3 text-sm text-paper/80">{e.synopsis}</p>}
   </div>
 </a>

@@ -1,20 +1,27 @@
 ---
 import { episodes, characters, cast } from "../lib/data";
-import { footerLinks } from "../lib/site";
+import { navItems } from "../lib/site";
+import { useI18n } from "../i18n";
 import ArcadeFloor from "./ArcadeFloor.astro";
+
+const { t, href } = useI18n(Astro.currentLocale);
+const links = [
+  ...navItems.map((l) => ({ href: href(l.path), label: t.nav[l.key] })),
+  { href: "/api/index.json", label: t.nav.jsonIndex },
+];
 ---
 <footer class="mt-8">
-  <ArcadeFloor label="Insert coin" />
+  <ArcadeFloor label={t.footer.insertCoin} />
   <div class="border-t-2 border-dashed border-blue bg-ink-900">
     <div class="mx-auto grid max-w-7xl gap-10 px-4 py-12 sm:px-6 md:grid-cols-3 lg:px-8">
       <div>
         <p class="font-pixel text-xl uppercase text-yellow">TADC<span class="text-red">_</span>Archive</p>
-        <p class="mt-3 max-w-xs text-sm text-muted">Archivo fan con {episodes.length} episodios, {characters.length} personajes y {cast.length} integrantes del reparto, servido también como API abierta.</p>
+        <p class="mt-3 max-w-xs text-sm text-muted">{t.footer.about(episodes.length, characters.length, cast.length)}</p>
       </div>
-      <nav aria-label="Pie de página" class="grid grid-cols-2 content-start gap-3 font-pixel text-xs uppercase">
-        {footerLinks.map((l) => <a class="text-sky hover:text-yellow" href={l.href}>{l.label}</a>)}
+      <nav aria-label={t.nav.footer} class="grid grid-cols-2 content-start gap-3 font-pixel text-xs uppercase">
+        {links.map((l) => <a class="text-sky hover:text-yellow" href={l.href}>{l.label}</a>)}
       </nav>
-      <p class="text-xs leading-relaxed text-muted">Proyecto fan no oficial, sin fines de lucro. No está afiliado ni respaldado por Glitch Productions ni Gooseworx. Personajes e imágenes © Glitch Productions / Gooseworx. Datos con licencias CC BY-SA vía TVMaze, Wikipedia y TADC Wiki.</p>
+      <p class="text-xs leading-relaxed text-muted">{t.footer.legal}</p>
     </div>
   </div>
 </footer>

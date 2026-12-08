@@ -1,0 +1,66 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import Breadcrumb from "../../../components/Breadcrumb.astro";
+import Frame from "../../../components/Frame.astro";
+import EpisodeImage from "../../../components/EpisodeImage.astro";
+import Fact from "../../../components/Fact.astro";
+import JsonLink from "../../../components/JsonLink.astro";
+import Panel from "../../../components/Panel.astro";
+import RelatedSection from "../../../components/RelatedSection.astro";
+import CharacterList from "../../../components/CharacterList.astro";
+import CastList from "../../../components/CastList.astro";
+import NeighborNav from "../../../components/NeighborNav.astro";
+import { episodes, resolve, getCharacter, getPerson, episodeNeighbors, img, type Episode } from "../../../lib/data";
+import { withLocales, useI18n } from "../../../i18n";
+
+export function getStaticPaths() {
+  return withLocales(episodes.map((episode) => ({ params: { slug: episode.slug }, props: { episode } })));
+}
+const { episode: e } = Astro.props as { episode: Episode };
+const { t, href, episodeTitle, episodeLabel, formatDate } = useI18n(Astro.currentLocale);
+const chars = resolve(e.character_ids, getCharacter);
+const people = resolve(e.cast_ids, getPerson);
+const { prev, next } = episodeNeighbors(e);
+const upcoming = e.status !== "released";
+const facts = [
+  [t.episodePage.facts.type, t.series[e.series]],
+  [t.episodePage.facts.premiere, formatDate(e.air_date)],
+  [t.episodePage.facts.duration, e.runtime_minutes ? `${e.runtime_minutes} ${t.date.minutes}` : t.date.toConfirm],
+  [t.episodePage.facts.director, e.director ?? "—"],
+  [t.episodePage.facts.writer, e.writer ?? "—"],
+];
+const neighbor = (n?: Episode) => (n ? { href: href(`/episodios/${n.slug}/`), title: episodeTitle(n) } : undefined);
+---
+<BaseLayout title={episodeTitle(e)} description={e.synopsis ?? t.episodePage.sheet(episodeTitle(e))} image={img(e.cover_path)}>
+  <Breadcrumb items={[{ label: t.nav.episodes, href: href("/episodios/") }, { label: episodeTitle(e) }]} />
+
+  <section class="grid gap-8 lg:grid-cols-5">
+    <Frame label={episodeLabel(e)} class="lg:col-span-3"><EpisodeImage episode={e} variant="cover" eager /></Frame>
+    <div class="flex flex-col justify-center lg:col-span-2">
+      <span class:list={["badge w-fit", upcoming ? "bg-sky text-ink-950" : "bg-yellow text-ink-950"]}>{episodeLabel(e)}</span>
+      <h1 class="mt-4 text-4xl font-extrabold leading-tight sm:text-5xl">{episodeTitle(e)}</h1>
+      <p class="mt-4 text-lg text-muted">{e.synopsis ?? t.episodePage.noSynopsis}</p>
+      <div class="mt-6 flex flex-wrap gap-3">
+        {e.youtube_url && <a href={e.youtube_url} target="_blank" rel="noopener noreferrer" class="btn btn-primary">{t.episodePage.youtube}</a>}
+        {e.netflix_url && <a href={e.netflix_url} target="_blank" rel="noopener noreferrer" class="btn btn-ghost">{t.episodePage.netflix}</a>}
+        <JsonLink href={`/api/episodes/${e.slug}.json`} />
+      </div>
+    </div>
+  </section>
+
+  <Panel as="dl" class="mt-10 grid grid-cols-2 gap-4 p-6 sm:grid-cols-3 lg:grid-cols-5">
+    {facts.map(([label, value]) => <Fact {label}>{value}</Fact>)}
+  </Panel>
+
+  <RelatedSection kicker={t.episodePage.relKicker} title={t.episodePage.relTitle} empty={!chars.length}
+                  emptyTitle={t.episodePage.relEmptyTitle} emptyMessage={t.episodePage.relEmptyMessage}>
+    <CharacterList characters={chars} compact />
+  </RelatedSection>
+
+  <RelatedSection kicker={t.episodePage.castKicker} title={t.episodePage.castTitle} empty={!people.length}
+                  emptyTitle={t.episodePage.castEmptyTitle} emptyMessage={t.episodePage.castEmptyMessage}>
+    <CastList people={people} />
+  </RelatedSection>
+
+  <NeighborNav label={t.episodePage.neighbors} prev={neighbor(prev)} next={neighbor(next)} />
+</BaseLayout>

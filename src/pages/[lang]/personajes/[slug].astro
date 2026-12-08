@@ -1,0 +1,74 @@
+---
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import Breadcrumb from "../../../components/Breadcrumb.astro";
+import Frame from "../../../components/Frame.astro";
+import Portrait from "../../../components/Portrait.astro";
+import RoleBadge from "../../../components/RoleBadge.astro";
+import Fact from "../../../components/Fact.astro";
+import JsonLink from "../../../components/JsonLink.astro";
+import RelatedSection from "../../../components/RelatedSection.astro";
+import EpisodeList from "../../../components/EpisodeList.astro";
+import CastList from "../../../components/CastList.astro";
+import NeighborNav from "../../../components/NeighborNav.astro";
+import { characters, resolve, getEpisode, getPerson, img, type Character } from "../../../lib/data";
+import { withLocales, useI18n } from "../../../i18n";
+
+export function getStaticPaths() {
+  return withLocales(characters.map((character, i) => ({
+    params: { slug: character.slug },
+    props: { character, prev: characters[i - 1], next: characters[i + 1] },
+  })));
+}
+const { character: c, prev, next } = Astro.props as { character: Character; prev?: Character; next?: Character };
+const { t, href, statusText, episodeTitle } = useI18n(Astro.currentLocale);
+const eps = resolve(c.episode_ids, getEpisode);
+const actors = resolve(c.voice_actor_ids, getPerson);
+const first = c.first_appearance_episode_id ? getEpisode(c.first_appearance_episode_id) : undefined;
+const neighbor = (n?: Character) => (n ? { href: href(`/personajes/${n.slug}/`), title: n.name } : undefined);
+---
+<BaseLayout title={c.name} description={c.description} image={img(c.portrait_path)}>
+  <Breadcrumb items={[{ label: t.nav.characters, href: href("/personajes/") }, { label: c.name }]} />
+
+  <section class="grid gap-10 md:grid-cols-3">
+    <Frame tone="red" label={`${c.name}.exe`} class="self-start"><Portrait character={c} eager /></Frame>
+    <div class="md:col-span-2">
+      <div class="flex flex-wrap gap-2">
+        <RoleBadge role={c.role} />
+        <span class="badge bg-ink-700 text-paper">{statusText(c.status)}</span>
+      </div>
+      <h1 class="mt-4 text-5xl font-extrabold sm:text-6xl">{c.name}</h1>
+      <p class="mt-2 text-lg font-semibold text-sky">{c.species_or_type}</p>
+      {c.aliases.length > 0 && <p class="mt-1 text-sm text-muted">{t.characterPage.also} {c.aliases.join(" · ")}</p>}
+      <p class="mt-6 max-w-2xl text-lg text-paper/90">{c.description}</p>
+
+      <dl class="mt-8 grid gap-4 sm:grid-cols-2">
+        <Fact label={t.characterPage.firstAppearance} tile>
+          {first ? <a class="text-yellow hover:underline" href={href(`/episodios/${first.slug}/`)}>{episodeTitle(first)}</a> : t.characterPage.noRecord}
+        </Fact>
+        <Fact label={t.characterPage.voice} tile>
+          {actors.length
+            ? actors.map((a, i) => <><a class="text-yellow hover:underline" href={href(`/reparto/${a.slug}/`)}>{a.name}</a>{i < actors.length - 1 ? ", " : ""}</>)
+            : t.characterPage.noCredit}
+        </Fact>
+      </dl>
+
+      {c.phrases.length > 0 && (
+        <figure class="mt-8 space-y-3">
+          {c.phrases.slice(0, 3).map((p) => <blockquote class="border-l-4 border-red pl-4 font-display text-xl font-semibold italic">“{p}”</blockquote>)}
+        </figure>
+      )}
+      <div class="mt-8"><JsonLink href={`/api/characters/${c.slug}.json`} /></div>
+    </div>
+  </section>
+
+  <RelatedSection kicker={t.characterPage.appKicker} title={t.characterPage.appTitle(c.name)} href={`${href("/episodios/")}?personaje=${c.slug}`} linkLabel={t.characterPage.filterCatalog}
+                  empty={!eps.length} emptyTitle={t.characterPage.appEmptyTitle} emptyMessage={t.characterPage.appEmptyMessage}>
+    <EpisodeList episodes={eps} />
+  </RelatedSection>
+
+  {actors.length > 0 && (
+    <RelatedSection kicker={t.characterPage.actorKicker} title={t.characterPage.actorTitle}><CastList people={actors} /></RelatedSection>
+  )}
+
+  <NeighborNav label={t.characterPage.neighbors} prev={neighbor(prev)} next={neighbor(next)} />
+</BaseLayout>

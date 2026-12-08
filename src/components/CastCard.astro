@@ -1,15 +1,16 @@
 ---
 import type { Person } from "../lib/data";
 import { resolve, getCharacter } from "../lib/data";
-import { crewRole } from "../lib/format";
+import { useI18n } from "../i18n";
 import Avatar from "./Avatar.astro";
 
 interface Props { person: Person }
 const { person: p } = Astro.props;
 const chars = resolve(p.character_ids, getCharacter);
+const { t, href, crewRole } = useI18n(Astro.currentLocale);
 const isActor = p.roles.includes("voice actor");
 ---
-<a href={`/reparto/${p.slug}/`} class="card group h-full p-5"
+<a href={href(`/reparto/${p.slug}/`)} class="card group h-full p-5"
    data-card data-funcion={isActor ? "voz" : "equipo"} data-personaje={chars.map((c) => c.slug).join(" ")}
    data-search={`${p.name} ${p.roles.join(" ")} ${chars.map((c) => c.name).join(" ")}`.toLowerCase()}>
   <div class="flex items-center gap-4">
@@ -20,6 +21,6 @@ const isActor = p.roles.includes("voice actor");
     </div>
   </div>
   <p class="mt-4 text-sm text-paper/80">
-    {chars.length ? <>Da voz a <strong class="text-yellow">{chars.slice(0, 3).map((c) => c.name).join(", ")}</strong>{chars.length > 3 ? ` y ${chars.length - 3} más` : ""}</> : "Equipo creativo de la serie"}
+    {chars.length ? <>{t.card.voicesIntro} <strong class="text-yellow">{chars.slice(0, 3).map((c) => c.name).join(", ")}</strong>{chars.length > 3 ? t.card.andMore(chars.length - 3) : ""}</> : t.card.crew}
   </p>
 </a>

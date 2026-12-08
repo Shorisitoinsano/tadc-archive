@@ -60,7 +60,7 @@ assert.equal(ss.episode_count, 7); ok("/api/sideshow.json");
 
 await get("/api/episodes/no-existe.json", 404); ok("404 en recurso inexistente");
 
-for (const p of ["/", "/episodios/", "/episodios/pilot/", "/personajes/", "/personajes/pomni/", "/reparto/", "/reparto/lizzie-freeman/", "/sideshow/", "/api/"]) {
+for (const p of ["/", ...["es", "en"].flatMap((l) => ["", "episodios/", "episodios/pilot/", "personajes/", "personajes/pomni/", "reparto/", "reparto/lizzie-freeman/", "sideshow/", "api/"].map((s) => `/${l}/${s}`))]) {
   const html = await (await get(p)).text();
   assert.ok(html.includes("<title>"), `${p} sin <title>`);
 }

@@ -1,43 +1,49 @@
 ---
-import { navLinks } from "../lib/site";
+import { navItems } from "../lib/site";
 import { episodes, characters, firstSideshowDate } from "../lib/data";
-import { formatDate } from "../lib/format";
+import { useI18n } from "../i18n";
 import NavLink from "./NavLink.astro";
 import Ticker from "./Ticker.astro";
+import LanguageSwitcher from "./LanguageSwitcher.astro";
 
 interface Props { currentPath: string }
 const { currentPath } = Astro.props;
-const links = navLinks.map((l) => ({ ...l, active: currentPath.startsWith(l.href) }));
+const { t, href, formatDate } = useI18n(Astro.currentLocale);
+const links = navItems.map((l) => ({ href: href(l.path), label: t.nav[l.key], active: currentPath.startsWith(href(l.path)) }));
 const news = [
-  `Estreno SIDESHOW · ${formatDate(firstSideshowDate())}`,
-  `${episodes.length} episodios archivados`,
-  `${characters.length} personajes registrados`,
-  "Error: salida no encontrada",
-  "Caine te está mirando",
+  t.ticker.premiere(formatDate(firstSideshowDate())),
+  t.ticker.episodes(episodes.length),
+  t.ticker.characters(characters.length),
+  t.ticker.error,
+  t.ticker.caine,
 ];
 ---
 <header class="sticky top-0 z-40 bg-ink-950/95 backdrop-blur">
   <Ticker items={news} />
   <div class="border-b-2 border-dashed border-blue">
     <div class="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
-      <a href="/" class="font-pixel text-xl uppercase text-yellow sm:text-2xl" aria-label="TADC Archive, inicio">TADC<span class="animate-blink text-red">_</span>Archive</a>
+      <a href={href("/")} class="font-pixel text-xl uppercase text-yellow sm:text-2xl" aria-label={t.nav.homeAria}>TADC<span class="animate-blink text-red">_</span>Archive</a>
 
-      <nav aria-label="Principal" class="hidden items-center gap-1 md:flex">
-        {links.map((l) => <NavLink {...l} variant="desktop" />)}
-      </nav>
-
-      <button id="menu-toggle" type="button" class="grid size-11 place-items-center border-2 border-blue text-yellow md:hidden"
-              aria-expanded="false" aria-controls="menu-movil" aria-label="Abrir menú">
-        <svg viewBox="0 0 24 24" class="size-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" aria-hidden="true">
-          <path d="M4 7h16M4 12h16M4 17h16" />
-        </svg>
-      </button>
+      <div class="flex items-center gap-3">
+        <nav aria-label={t.nav.primary} class="hidden items-center gap-1 md:flex">
+          {links.map((l) => <NavLink {...l} variant="desktop" />)}
+        </nav>
+        <LanguageSwitcher class="hidden md:flex" />
+        <button id="menu-toggle" type="button" class="grid size-11 place-items-center border-2 border-blue text-yellow md:hidden"
+                aria-expanded="false" aria-controls="menu-movil" aria-label={t.nav.menuOpen}
+                data-label-open={t.nav.menuOpen} data-label-close={t.nav.menuClose}>
+          <svg viewBox="0 0 24 24" class="size-6" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="square" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
     </div>
   </div>
 
-  <nav id="menu-movil" aria-label="Móvil" class="hidden border-b-2 border-blue bg-ink-900 md:hidden">
+  <nav id="menu-movil" aria-label={t.nav.mobile} class="hidden border-b-2 border-blue bg-ink-900 md:hidden">
     <ul class="mx-auto grid max-w-7xl gap-1 p-3">
       {links.map((l) => <li><NavLink {...l} variant="mobile" /></li>)}
+      <li class="pt-2"><LanguageSwitcher variant="mobile" /></li>
     </ul>
   </nav>
 </header>
@@ -48,7 +54,7 @@ const news = [
   const setOpen = (open: boolean) => {
     menu.classList.toggle("hidden", !open);
     btn.setAttribute("aria-expanded", String(open));
-    btn.setAttribute("aria-label", open ? "Cerrar menú" : "Abrir menú");
+    btn.setAttribute("aria-label", (open ? btn.dataset.labelClose : btn.dataset.labelOpen) ?? "");
   };
   btn.addEventListener("click", () => setOpen(btn.getAttribute("aria-expanded") !== "true"));
   document.addEventListener("keydown", (e) => e.key === "Escape" && setOpen(false));
