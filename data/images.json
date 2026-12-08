@@ -661,7 +661,7 @@
   },
   {
     "id": "cast-1",
-    "local_path": "/images/cast/1.jpg",
+    "local_path": "/images/cast/1.webp",
     "original_url": "",
     "source_site": "Provista por el autor del proyecto",
     "credit": "Cast photo",
@@ -671,7 +671,7 @@
   },
   {
     "id": "cast-2",
-    "local_path": "/images/cast/2.jpg",
+    "local_path": "/images/cast/2.webp",
     "original_url": "",
     "source_site": "Provista por el autor del proyecto",
     "credit": "Cast photo",
@@ -681,7 +681,7 @@
   },
   {
     "id": "cast-3",
-    "local_path": "/images/cast/3.jpg",
+    "local_path": "/images/cast/3.webp",
     "original_url": "",
     "source_site": "Provista por el autor del proyecto",
     "credit": "Cast photo",
@@ -691,17 +691,17 @@
   },
   {
     "id": "cast-4",
-    "local_path": "/images/cast/4.jpg",
+    "local_path": "/images/cast/4.webp",
     "original_url": "",
     "source_site": "Provista por el autor del proyecto",
     "credit": "Cast photo",
-    "width": 2380,
-    "height": 3256,
+    "width": 1497,
+    "height": 2048,
     "retrieved_at": "2026-12-08T01:19:42.276Z"
   },
   {
     "id": "cast-5",
-    "local_path": "/images/cast/5.jpg",
+    "local_path": "/images/cast/5.webp",
     "original_url": "",
     "source_site": "Provista por el autor del proyecto",
     "credit": "Cast photo",
@@ -711,7 +711,7 @@
   },
   {
     "id": "cast-6",
-    "local_path": "/images/cast/6.jpg",
+    "local_path": "/images/cast/6.webp",
     "original_url": "",
     "source_site": "Provista por el autor del proyecto",
     "credit": "Cast photo",
@@ -721,7 +721,7 @@
   },
   {
     "id": "cast-7",
-    "local_path": "/images/cast/7.jpg",
+    "local_path": "/images/cast/7.webp",
     "original_url": "",
     "source_site": "Provista por el autor del proyecto",
     "credit": "Cast photo",
@@ -731,7 +731,7 @@
   },
   {
     "id": "cast-8",
-    "local_path": "/images/cast/8.jpg",
+    "local_path": "/images/cast/8.webp",
     "original_url": "",
     "source_site": "Provista por el autor del proyecto",
     "credit": "Cast photo",
@@ -741,7 +741,7 @@
   },
   {
     "id": "cast-9",
-    "local_path": "/images/cast/9.jpg",
+    "local_path": "/images/cast/9.webp",
     "original_url": "",
     "source_site": "Provista por el autor del proyecto",
     "credit": "Cast photo",
@@ -751,7 +751,7 @@
   },
   {
     "id": "cast-10",
-    "local_path": "/images/cast/10.jpg",
+    "local_path": "/images/cast/10.webp",
     "original_url": "",
     "source_site": "Provista por el autor del proyecto",
     "credit": "Cast photo",
@@ -761,7 +761,7 @@
   },
   {
     "id": "cast-11",
-    "local_path": "/images/cast/11.jpg",
+    "local_path": "/images/cast/11.webp",
     "original_url": "",
     "source_site": "Provista por el autor del proyecto",
     "credit": "Cast photo",
@@ -771,7 +771,7 @@
   },
   {
     "id": "cast-12",
-    "local_path": "/images/cast/12.jpg",
+    "local_path": "/images/cast/12.webp",
     "original_url": "",
     "source_site": "Provista por el autor del proyecto",
     "credit": "Cast photo",
@@ -781,7 +781,7 @@
   },
   {
     "id": "cast-13",
-    "local_path": "/images/cast/13.jpg",
+    "local_path": "/images/cast/13.webp",
     "original_url": "",
     "source_site": "Provista por el autor del proyecto",
     "credit": "Cast photo",
@@ -791,17 +791,17 @@
   },
   {
     "id": "cast-14",
-    "local_path": "/images/cast/14.jpg",
+    "local_path": "/images/cast/14.webp",
     "original_url": "",
     "source_site": "Provista por el autor del proyecto",
     "credit": "Cast photo",
-    "width": 5464,
-    "height": 8192,
+    "width": 1366,
+    "height": 2048,
     "retrieved_at": "2026-12-08T01:19:42.357Z"
   },
   {
     "id": "cast-15",
-    "local_path": "/images/cast/15.jpg",
+    "local_path": "/images/cast/15.webp",
     "original_url": "",
     "source_site": "Provista por el autor del proyecto",
     "credit": "Cast photo",
@@ -811,7 +811,7 @@
   },
   {
     "id": "cast-16",
-    "local_path": "/images/cast/16.jpg",
+    "local_path": "/images/cast/16.webp",
     "original_url": "",
     "source_site": "Provista por el autor del proyecto",
     "credit": "Cast photo",
@@ -821,7 +821,7 @@
   },
   {
     "id": "cast-17",
-    "local_path": "/images/cast/17.jpg",
+    "local_path": "/images/cast/17.webp",
     "original_url": "",
     "source_site": "Provista por el autor del proyecto",
     "credit": "Cast photo",
@@ -831,7 +831,7 @@
   },
   {
     "id": "cast-18",
-    "local_path": "/images/cast/18.jpg",
+    "local_path": "/images/cast/18.webp",
     "original_url": "",
     "source_site": "Provista por el autor del proyecto",
     "credit": "Cast photo",
@@ -841,7 +841,7 @@
   },
   {
     "id": "cast-20",
-    "local_path": "/images/cast/20.jpg",
+    "local_path": "/images/cast/20.webp",
     "original_url": "",
     "source_site": "Provista por el autor del proyecto",
     "credit": "Cast photo",
@@ -851,7 +851,7 @@
   },
   {
     "id": "cast-21",
-    "local_path": "/images/cast/21.jpg",
+    "local_path": "/images/cast/21.webp",
     "original_url": "",
     "source_site": "Provista por el autor del proyecto",
     "credit": "Cast photo",
@@ -861,7 +861,7 @@
   },
   {
     "id": "cast-22",
-    "local_path": "/images/cast/22.jpg",
+    "local_path": "/images/cast/22.webp",
     "original_url": "",
     "source_site": "Provista por el autor del proyecto",
     "credit": "Cast photo",
@@ -871,7 +871,7 @@
   },
   {
     "id": "cast-23",
-    "local_path": "/images/cast/23.jpg",
+    "local_path": "/images/cast/23.webp",
     "original_url": "",
     "source_site": "Provista por el autor del proyecto",
     "credit": "Cast photo",
@@ -881,7 +881,7 @@
   },
   {
     "id": "cast-24",
-    "local_path": "/images/cast/24.jpg",
+    "local_path": "/images/cast/24.webp",
     "original_url": "",
     "source_site": "Provista por el autor del proyecto",
     "credit": "Cast photo",
@@ -891,7 +891,7 @@
   },
   {
     "id": "cast-25",
-    "local_path": "/images/cast/25.jpg",
+    "local_path": "/images/cast/25.webp",
     "original_url": "",
     "source_site": "Provista por el autor del proyecto",
     "credit": "Cast photo",
@@ -901,7 +901,7 @@
   },
   {
     "id": "cast-29",
-    "local_path": "/images/cast/29.jpg",
+    "local_path": "/images/cast/29.webp",
     "original_url": "",
     "source_site": "Provista por el autor del proyecto",
     "credit": "Cast photo",
@@ -911,7 +911,7 @@
   },
   {
     "id": "cast-30",
-    "local_path": "/images/cast/30.jpg",
+    "local_path": "/images/cast/30.webp",
     "original_url": "",
     "source_site": "Provista por el autor del proyecto",
     "credit": "Cast photo",

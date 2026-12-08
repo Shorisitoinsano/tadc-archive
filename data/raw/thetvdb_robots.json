@@ -1,7 +1,0 @@
-{
-  "url": "https://thetvdb.com/robots.txt",
-  "status": 200,
-  "contentType": "text/plain",
-  "retrieved_at": "2026-12-07T21:21:31.934Z",
-  "body": "Sitemap: https://artworks.thetvdb.com/sitemap/sitemap.xml\nUser-agent: *\nDisallow: /api/\nDisallow: /series/*/edit\nDisallow: /*/destroy\nDisallow: /signup/\nDisallow: /auth/"
-}

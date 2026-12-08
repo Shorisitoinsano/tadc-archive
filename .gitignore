@@ -13,3 +13,7 @@ Thumbs.db
 .vscode/
 .idea/
 *.log
+
+# caché del crawler (regenerable con npm run crawl) y copias locales de trabajo
+data/raw/
+public/images/transparent/

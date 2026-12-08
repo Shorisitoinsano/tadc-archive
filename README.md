@@ -8,7 +8,7 @@ Sitio web y **API abierta** sobre *The Amazing Digital Circus* y su spin-off *SI
 
 - **Astro 7** (salida estática, layouts y componentes reutilizables, rutas dinámicas `[slug]`)
 - **Tailwind CSS v4.3** vía `@tailwindcss/vite` — tokens en `@theme`, sin `tailwind.config.js`
-- Datos en JSON (`data/`), validados con **Zod**; imágenes locales con fondo transparente, usadas tal cual vienen de la wiki (sin recortes ni filtros)
+- Datos en JSON (`data/`), validados con **Zod**; imágenes locales en WebP, usadas tal cual vienen de la wiki (sin recortes ni filtros)
 - Diseño **Glitch arcade**: azul noche, rojo y amarillo de la serie, tipografías Bricolage Grotesque, Space Grotesk y Silkscreen (autoalojadas con Fontsource)
 
 ## Requisitos
@@ -69,7 +69,7 @@ console.log(pomni.name, pomni.voice_actors[0].name);
 
 ```
 ├── astro.config.mjs
-├── data/                  # series, episodios, personajes y reparto (JSON) + crudos en raw/
+├── data/                  # series, episodios, personajes y reparto (JSON); la caché del crawler (raw/) no se versiona
 ├── public/images/         # portadas, miniaturas y retratos WebP (con alfa)
 ├── scripts/               # crawl, images, validate, sync, test_api, check_links
 └── src/

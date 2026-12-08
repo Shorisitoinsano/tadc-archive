@@ -1,7 +1,0 @@
-{
-  "url": "https://api.tvmaze.com/robots.txt",
-  "status": 404,
-  "contentType": "application/json; charset=UTF-8",
-  "retrieved_at": "2026-12-07T21:21:30.715Z",
-  "body": "{\"name\":\"Not Found\",\"message\":\"Page not found.\",\"code\":0,\"status\":404,\"previous\":{\"name\":\"Invalid Route\",\"message\":\"Unable to resolve the request \\\"robots.txt\\\".\",\"code\":0}}"
-}
