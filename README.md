@@ -20,7 +20,7 @@ Sitio web y **API abierta** sobre *The Amazing Digital Circus* y su spin-off *SI
 ```bash
 npm install
 npm run dev        # http://localhost:4321
-npm run build      # genera /dist (92 páginas)
+npm run build      # genera /dist (184 páginas HTML)
 npm run preview    # sirve /dist
 npm run test:api   # con preview corriendo: prueba endpoints y rutas
 ```
@@ -74,7 +74,7 @@ console.log(pomni.name, pomni.voice_actors[0].name);
 ├── scripts/               # crawl, images, validate, sync, test_api, check_links
 └── src/
     ├── layouts/           # BaseLayout
-    ├── components/        # 32 componentes reutilizables (ver abajo)
+    ├── components/        # 34 componentes reutilizables (ver abajo)
     ├── i18n/              # es.ts, en.ts (diccionarios) e index.ts (useI18n, rutas por idioma)
     ├── lib/               # data.ts (carga + relaciones), format.ts, media.ts, api.ts, site.ts
     ├── pages/             # [lang]/ (sitio en es y en) + endpoints /api/*.json.ts
@@ -88,7 +88,7 @@ Componentes: **estructura** (`Header`, `Footer`, `PageHero`, `Breadcrumb`, `NavL
 
 | Criterio | Cómo se cumple |
 |---|---|
-| Astro y estructura | Layout único, 32 componentes reutilizables, rutas estáticas y dinámicas `[slug]`; 184 páginas (92 por idioma) sin errores de build y 0 enlaces rotos (`node scripts/check_links.mjs`) |
+| Astro y estructura | Layout único, 34 componentes reutilizables, rutas estáticas y dinámicas `[slug]`; 184 páginas HTML (91 por idioma + 404 + redirección raíz) sin errores de build y 0 enlaces rotos (`node scripts/check_links.mjs`) |
 | Dinamismo e interconexión | Episodios ↔ personajes ↔ reparto con listado, detalle y filtrado cruzado; estados vacíos, datos faltantes y errores de carga de la API cubiertos |
 | Tailwind v4.3 | `@import "tailwindcss"` + `@theme` para colores, fuentes, sombras y animaciones; sin clases arbitrarias, sin CSS inline y un solo archivo CSS |
 | Diseño visual y coherencia | Estética de arcade/CRT acorde a *The Amazing Digital Circus*; contraste de texto AA (≥ 4,5:1); animaciones con `prefers-reduced-motion` |
