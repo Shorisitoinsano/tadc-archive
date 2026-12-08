@@ -481,23 +481,23 @@
   },
   {
     "id": "character-17",
-    "local_path": "/images/characters/17.webp",
-    "original_url": "http://static.tvmaze.com/uploads/images/original_untouched/603/1508460.jpg",
-    "source_site": "TVMaze",
+    "local_path": "/images/characters/17.svg",
+    "original_url": "https://tadc.fandom.com/wiki/File:TADC_Sun.svg",
+    "source_site": "The Amazing Digital Circus Wiki (Fandom)",
     "credit": "© Glitch Productions / Gooseworx",
-    "width": 380,
-    "height": 473,
-    "retrieved_at": "2026-12-07T21:44:17.488Z"
+    "width": 638,
+    "height": 644,
+    "retrieved_at": "2026-12-08T00:54:31.871Z"
   },
   {
     "id": "character-18",
-    "local_path": "/images/characters/18.webp",
-    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/575/1438344.jpg",
-    "source_site": "TVMaze",
+    "local_path": "/images/characters/18.svg",
+    "original_url": "https://tadc.fandom.com/wiki/File:TADC_Moon.svg",
+    "source_site": "The Amazing Digital Circus Wiki (Fandom)",
     "credit": "© Glitch Productions / Gooseworx",
-    "width": 362,
-    "height": 391,
-    "retrieved_at": "2026-12-07T21:44:17.899Z"
+    "width": 880,
+    "height": 1000,
+    "retrieved_at": "2026-12-08T00:54:31.878Z"
   },
   {
     "id": "character-19",

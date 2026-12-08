@@ -795,7 +795,7 @@
     "voice_actor_ids": [
       15
     ],
-    "portrait_path": "/characters/17.webp",
+    "portrait_path": "/characters/17.svg",
     "phrases": [
       "Hi, Caine! I'm gonna kill you!",
       "Wow! What a good day! Wow!"
@@ -836,7 +836,7 @@
     "voice_actor_ids": [
       8
     ],
-    "portrait_path": "/characters/18.webp",
+    "portrait_path": "/characters/18.svg",
     "phrases": [
       "Hello, Caine. I love you.",
       "It may take time, but all good things do."
