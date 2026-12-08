@@ -26,7 +26,7 @@
       14,
       16
     ],
-    "photo_path": "/cast/1.webp",
+    "photo_path": "/cast/1.jpg",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/cast",
@@ -66,7 +66,7 @@
       14,
       16
     ],
-    "photo_path": "/cast/2.webp",
+    "photo_path": "/cast/2.jpg",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/cast",
@@ -106,7 +106,7 @@
       14,
       16
     ],
-    "photo_path": "/cast/3.webp",
+    "photo_path": "/cast/3.jpg",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/cast",
@@ -146,7 +146,7 @@
       14,
       16
     ],
-    "photo_path": "/cast/4.webp",
+    "photo_path": "/cast/4.jpg",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/cast",
@@ -186,7 +186,7 @@
       14,
       16
     ],
-    "photo_path": "/cast/5.webp",
+    "photo_path": "/cast/5.jpg",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/cast",
@@ -227,7 +227,7 @@
       15,
       16
     ],
-    "photo_path": "/cast/6.webp",
+    "photo_path": "/cast/6.jpg",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/cast",
@@ -268,7 +268,7 @@
       15,
       16
     ],
-    "photo_path": "/cast/7.webp",
+    "photo_path": "/cast/7.jpg",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/cast",
@@ -321,7 +321,7 @@
       22,
       23
     ],
-    "photo_path": "/cast/8.webp",
+    "photo_path": "/cast/8.jpg",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/crew",
@@ -357,7 +357,7 @@
       4,
       10
     ],
-    "photo_path": "/cast/9.webp",
+    "photo_path": "/cast/9.jpg",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/cast",
@@ -387,7 +387,7 @@
       7,
       9
     ],
-    "photo_path": "/cast/10.webp",
+    "photo_path": "/cast/10.jpg",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/cast",
@@ -416,7 +416,7 @@
       8,
       15
     ],
-    "photo_path": "/cast/11.webp",
+    "photo_path": "/cast/11.jpg",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/cast",
@@ -444,7 +444,7 @@
       7,
       9
     ],
-    "photo_path": null,
+    "photo_path": "/cast/12.jpg",
     "sources": [
       {
         "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
@@ -471,7 +471,7 @@
     "episode_ids": [
       7
     ],
-    "photo_path": null,
+    "photo_path": "/cast/13.jpg",
     "sources": [
       {
         "url": "https://en.wikipedia.org/wiki/The_Amazing_Digital_Circus",
@@ -500,7 +500,7 @@
       2,
       4
     ],
-    "photo_path": "/cast/14.webp",
+    "photo_path": "/cast/14.jpg",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/cast",
@@ -530,7 +530,7 @@
       3,
       7
     ],
-    "photo_path": null,
+    "photo_path": "/cast/15.jpg",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/cast",
@@ -558,7 +558,7 @@
       2,
       4
     ],
-    "photo_path": "/cast/16.webp",
+    "photo_path": "/cast/16.jpg",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/cast",
@@ -586,7 +586,7 @@
       2,
       10
     ],
-    "photo_path": "/cast/17.webp",
+    "photo_path": "/cast/17.jpg",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/cast",
@@ -614,7 +614,7 @@
       2,
       10
     ],
-    "photo_path": "/cast/18.webp",
+    "photo_path": "/cast/18.jpg",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/cast",
@@ -670,7 +670,7 @@
       3,
       10
     ],
-    "photo_path": "/cast/20.webp",
+    "photo_path": "/cast/20.jpg",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/cast",
@@ -701,7 +701,7 @@
       10,
       16
     ],
-    "photo_path": null,
+    "photo_path": "/cast/21.jpg",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/cast",
@@ -728,7 +728,7 @@
     "episode_ids": [
       6
     ],
-    "photo_path": null,
+    "photo_path": "/cast/22.jpg",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/cast",
@@ -755,7 +755,7 @@
     "episode_ids": [
       6
     ],
-    "photo_path": "/cast/23.webp",
+    "photo_path": "/cast/23.jpg",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/cast",
@@ -782,7 +782,7 @@
     "episode_ids": [
       7
     ],
-    "photo_path": null,
+    "photo_path": "/cast/24.jpg",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/cast",
@@ -809,7 +809,7 @@
     "episode_ids": [
       7
     ],
-    "photo_path": "/cast/25.webp",
+    "photo_path": "/cast/25.jpg",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/cast",
@@ -966,7 +966,7 @@
       22,
       23
     ],
-    "photo_path": null,
+    "photo_path": "/cast/29.jpg",
     "sources": [
       {
         "url": "https://api.tvmaze.com/shows/72128/crew",
@@ -989,7 +989,7 @@
       11,
       15
     ],
-    "photo_path": null,
+    "photo_path": "/cast/30.jpg",
     "sources": [
       {
         "url": "https://tadc.fandom.com/wiki/Caine's_Requiem",

@@ -640,186 +640,6 @@
     "retrieved_at": "2026-12-07T21:44:59.483Z"
   },
   {
-    "id": "cast-1",
-    "local_path": "/images/cast/1.webp",
-    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/562/1405194.jpg",
-    "source_site": "TVMaze",
-    "credit": "Cast portrait via TVMaze (background removed locally)",
-    "width": 401,
-    "height": 512,
-    "retrieved_at": "2026-12-07T23:53:41.273009Z"
-  },
-  {
-    "id": "cast-2",
-    "local_path": "/images/cast/2.webp",
-    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/566/1415892.jpg",
-    "source_site": "TVMaze",
-    "credit": "Cast portrait via TVMaze (background removed locally)",
-    "width": 341,
-    "height": 512,
-    "retrieved_at": "2026-12-07T23:53:41.273009Z"
-  },
-  {
-    "id": "cast-3",
-    "local_path": "/images/cast/3.webp",
-    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/562/1405192.jpg",
-    "source_site": "TVMaze",
-    "credit": "Cast portrait via TVMaze (background removed locally)",
-    "width": 392,
-    "height": 512,
-    "retrieved_at": "2026-12-07T23:53:41.273009Z"
-  },
-  {
-    "id": "cast-4",
-    "local_path": "/images/cast/4.webp",
-    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/557/1393022.jpg",
-    "source_site": "TVMaze",
-    "credit": "Cast portrait via TVMaze (background removed locally)",
-    "width": 383,
-    "height": 512,
-    "retrieved_at": "2026-12-07T23:53:41.273009Z"
-  },
-  {
-    "id": "cast-5",
-    "local_path": "/images/cast/5.webp",
-    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/557/1393021.jpg",
-    "source_site": "TVMaze",
-    "credit": "Cast portrait via TVMaze (background removed locally)",
-    "width": 376,
-    "height": 512,
-    "retrieved_at": "2026-12-07T23:53:41.273009Z"
-  },
-  {
-    "id": "cast-6",
-    "local_path": "/images/cast/6.webp",
-    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/566/1415887.jpg",
-    "source_site": "TVMaze",
-    "credit": "Cast portrait via TVMaze (background removed locally)",
-    "width": 359,
-    "height": 512,
-    "retrieved_at": "2026-12-07T23:53:41.273009Z"
-  },
-  {
-    "id": "cast-7",
-    "local_path": "/images/cast/7.webp",
-    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/562/1405193.jpg",
-    "source_site": "TVMaze",
-    "credit": "Cast portrait via TVMaze (background removed locally)",
-    "width": 410,
-    "height": 512,
-    "retrieved_at": "2026-12-07T23:53:41.273009Z"
-  },
-  {
-    "id": "cast-8",
-    "local_path": "/images/cast/8.webp",
-    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/566/1415897.jpg",
-    "source_site": "TVMaze",
-    "credit": "Cast portrait via TVMaze (background removed locally)",
-    "width": 512,
-    "height": 492,
-    "retrieved_at": "2026-12-07T23:53:41.273009Z"
-  },
-  {
-    "id": "cast-9",
-    "local_path": "/images/cast/9.webp",
-    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/566/1415925.jpg",
-    "source_site": "TVMaze",
-    "credit": "Cast portrait via TVMaze (background removed locally)",
-    "width": 512,
-    "height": 502,
-    "retrieved_at": "2026-12-07T23:53:41.273009Z"
-  },
-  {
-    "id": "cast-10",
-    "local_path": "/images/cast/10.webp",
-    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/418/1047015.jpg",
-    "source_site": "TVMaze",
-    "credit": "Cast portrait via TVMaze (background removed locally)",
-    "width": 460,
-    "height": 512,
-    "retrieved_at": "2026-12-07T23:53:41.273009Z"
-  },
-  {
-    "id": "cast-11",
-    "local_path": "/images/cast/11.webp",
-    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/618/1546665.jpg",
-    "source_site": "TVMaze",
-    "credit": "Cast portrait via TVMaze (background removed locally)",
-    "width": 210,
-    "height": 240,
-    "retrieved_at": "2026-12-07T23:53:41.273009Z"
-  },
-  {
-    "id": "cast-14",
-    "local_path": "/images/cast/14.webp",
-    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/566/1415923.jpg",
-    "source_site": "TVMaze",
-    "credit": "Cast portrait via TVMaze (background removed locally)",
-    "width": 348,
-    "height": 512,
-    "retrieved_at": "2026-12-07T23:53:41.273009Z"
-  },
-  {
-    "id": "cast-16",
-    "local_path": "/images/cast/16.webp",
-    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/537/1343420.jpg",
-    "source_site": "TVMaze",
-    "credit": "Cast portrait via TVMaze (background removed locally)",
-    "width": 393,
-    "height": 512,
-    "retrieved_at": "2026-12-07T23:53:41.273009Z"
-  },
-  {
-    "id": "cast-17",
-    "local_path": "/images/cast/17.webp",
-    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/566/1415940.jpg",
-    "source_site": "TVMaze",
-    "credit": "Cast portrait via TVMaze (background removed locally)",
-    "width": 320,
-    "height": 512,
-    "retrieved_at": "2026-12-07T23:53:41.273009Z"
-  },
-  {
-    "id": "cast-18",
-    "local_path": "/images/cast/18.webp",
-    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/537/1343423.jpg",
-    "source_site": "TVMaze",
-    "credit": "Cast portrait via TVMaze (background removed locally)",
-    "width": 379,
-    "height": 512,
-    "retrieved_at": "2026-12-07T23:53:41.273009Z"
-  },
-  {
-    "id": "cast-20",
-    "local_path": "/images/cast/20.webp",
-    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/566/1415936.jpg",
-    "source_site": "TVMaze",
-    "credit": "Cast portrait via TVMaze (background removed locally)",
-    "width": 95,
-    "height": 130,
-    "retrieved_at": "2026-12-07T23:53:41.273009Z"
-  },
-  {
-    "id": "cast-23",
-    "local_path": "/images/cast/23.webp",
-    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/585/1464284.jpg",
-    "source_site": "TVMaze",
-    "credit": "Cast portrait via TVMaze (background removed locally)",
-    "width": 345,
-    "height": 512,
-    "retrieved_at": "2026-12-07T23:53:41.273009Z"
-  },
-  {
-    "id": "cast-25",
-    "local_path": "/images/cast/25.webp",
-    "original_url": "https://static.tvmaze.com/uploads/images/original_untouched/595/1488010.jpg",
-    "source_site": "TVMaze",
-    "credit": "Cast portrait via TVMaze (background removed locally)",
-    "width": 325,
-    "height": 512,
-    "retrieved_at": "2026-12-07T23:53:41.273009Z"
-  },
-  {
     "id": "character-13",
     "local_path": "/images/characters/13.webp",
     "credit": "© Glitch Productions / Gooseworx",
@@ -838,5 +658,265 @@
     "width": 305,
     "height": 790,
     "retrieved_at": "2026-12-08T01:18:46.658Z"
+  },
+  {
+    "id": "cast-1",
+    "local_path": "/images/cast/1.jpg",
+    "original_url": "",
+    "source_site": "Provista por el autor del proyecto",
+    "credit": "Cast photo",
+    "width": 880,
+    "height": 1100,
+    "retrieved_at": "2026-12-08T01:19:42.251Z"
+  },
+  {
+    "id": "cast-2",
+    "local_path": "/images/cast/2.jpg",
+    "original_url": "",
+    "source_site": "Provista por el autor del proyecto",
+    "credit": "Cast photo",
+    "width": 600,
+    "height": 900,
+    "retrieved_at": "2026-12-08T01:19:42.260Z"
+  },
+  {
+    "id": "cast-3",
+    "local_path": "/images/cast/3.jpg",
+    "original_url": "",
+    "source_site": "Provista por el autor del proyecto",
+    "credit": "Cast photo",
+    "width": 1000,
+    "height": 1284,
+    "retrieved_at": "2026-12-08T01:19:42.268Z"
+  },
+  {
+    "id": "cast-4",
+    "local_path": "/images/cast/4.jpg",
+    "original_url": "",
+    "source_site": "Provista por el autor del proyecto",
+    "credit": "Cast photo",
+    "width": 2380,
+    "height": 3256,
+    "retrieved_at": "2026-12-08T01:19:42.276Z"
+  },
+  {
+    "id": "cast-5",
+    "local_path": "/images/cast/5.jpg",
+    "original_url": "",
+    "source_site": "Provista por el autor del proyecto",
+    "credit": "Cast photo",
+    "width": 528,
+    "height": 732,
+    "retrieved_at": "2026-12-08T01:19:42.284Z"
+  },
+  {
+    "id": "cast-6",
+    "local_path": "/images/cast/6.jpg",
+    "original_url": "",
+    "source_site": "Provista por el autor del proyecto",
+    "credit": "Cast photo",
+    "width": 578,
+    "height": 866,
+    "retrieved_at": "2026-12-08T01:19:42.292Z"
+  },
+  {
+    "id": "cast-7",
+    "local_path": "/images/cast/7.jpg",
+    "original_url": "",
+    "source_site": "Provista por el autor del proyecto",
+    "credit": "Cast photo",
+    "width": 800,
+    "height": 1000,
+    "retrieved_at": "2026-12-08T01:19:42.300Z"
+  },
+  {
+    "id": "cast-8",
+    "local_path": "/images/cast/8.jpg",
+    "original_url": "",
+    "source_site": "Provista por el autor del proyecto",
+    "credit": "Cast photo",
+    "width": 714,
+    "height": 679,
+    "retrieved_at": "2026-12-08T01:19:42.307Z"
+  },
+  {
+    "id": "cast-9",
+    "local_path": "/images/cast/9.jpg",
+    "original_url": "",
+    "source_site": "Provista por el autor del proyecto",
+    "credit": "Cast photo",
+    "width": 926,
+    "height": 894,
+    "retrieved_at": "2026-12-08T01:19:42.315Z"
+  },
+  {
+    "id": "cast-10",
+    "local_path": "/images/cast/10.jpg",
+    "original_url": "",
+    "source_site": "Provista por el autor del proyecto",
+    "credit": "Cast photo",
+    "width": 900,
+    "height": 1200,
+    "retrieved_at": "2026-12-08T01:19:42.323Z"
+  },
+  {
+    "id": "cast-11",
+    "local_path": "/images/cast/11.jpg",
+    "original_url": "",
+    "source_site": "Provista por el autor del proyecto",
+    "credit": "Cast photo",
+    "width": 210,
+    "height": 240,
+    "retrieved_at": "2026-12-08T01:19:42.331Z"
+  },
+  {
+    "id": "cast-12",
+    "local_path": "/images/cast/12.jpg",
+    "original_url": "",
+    "source_site": "Provista por el autor del proyecto",
+    "credit": "Cast photo",
+    "width": 1200,
+    "height": 630,
+    "retrieved_at": "2026-12-08T01:19:42.338Z"
+  },
+  {
+    "id": "cast-13",
+    "local_path": "/images/cast/13.jpg",
+    "original_url": "",
+    "source_site": "Provista por el autor del proyecto",
+    "credit": "Cast photo",
+    "width": 1366,
+    "height": 2048,
+    "retrieved_at": "2026-12-08T01:19:42.346Z"
+  },
+  {
+    "id": "cast-14",
+    "local_path": "/images/cast/14.jpg",
+    "original_url": "",
+    "source_site": "Provista por el autor del proyecto",
+    "credit": "Cast photo",
+    "width": 5464,
+    "height": 8192,
+    "retrieved_at": "2026-12-08T01:19:42.357Z"
+  },
+  {
+    "id": "cast-15",
+    "local_path": "/images/cast/15.jpg",
+    "original_url": "",
+    "source_site": "Provista por el autor del proyecto",
+    "credit": "Cast photo",
+    "width": 900,
+    "height": 900,
+    "retrieved_at": "2026-12-08T01:19:42.365Z"
+  },
+  {
+    "id": "cast-16",
+    "local_path": "/images/cast/16.jpg",
+    "original_url": "",
+    "source_site": "Provista por el autor del proyecto",
+    "credit": "Cast photo",
+    "width": 960,
+    "height": 1200,
+    "retrieved_at": "2026-12-08T01:19:42.373Z"
+  },
+  {
+    "id": "cast-17",
+    "local_path": "/images/cast/17.jpg",
+    "original_url": "",
+    "source_site": "Provista por el autor del proyecto",
+    "credit": "Cast photo",
+    "width": 1366,
+    "height": 2048,
+    "retrieved_at": "2026-12-08T01:19:42.380Z"
+  },
+  {
+    "id": "cast-18",
+    "local_path": "/images/cast/18.jpg",
+    "original_url": "",
+    "source_site": "Provista por el autor del proyecto",
+    "credit": "Cast photo",
+    "width": 1000,
+    "height": 1250,
+    "retrieved_at": "2026-12-08T01:19:42.388Z"
+  },
+  {
+    "id": "cast-20",
+    "local_path": "/images/cast/20.jpg",
+    "original_url": "",
+    "source_site": "Provista por el autor del proyecto",
+    "credit": "Cast photo",
+    "width": 160,
+    "height": 160,
+    "retrieved_at": "2026-12-08T01:19:42.396Z"
+  },
+  {
+    "id": "cast-21",
+    "local_path": "/images/cast/21.jpg",
+    "original_url": "",
+    "source_site": "Provista por el autor del proyecto",
+    "credit": "Cast photo",
+    "width": 900,
+    "height": 900,
+    "retrieved_at": "2026-12-08T01:19:42.403Z"
+  },
+  {
+    "id": "cast-22",
+    "local_path": "/images/cast/22.jpg",
+    "original_url": "",
+    "source_site": "Provista por el autor del proyecto",
+    "credit": "Cast photo",
+    "width": 900,
+    "height": 900,
+    "retrieved_at": "2026-12-08T01:19:42.411Z"
+  },
+  {
+    "id": "cast-23",
+    "local_path": "/images/cast/23.jpg",
+    "original_url": "",
+    "source_site": "Provista por el autor del proyecto",
+    "credit": "Cast photo",
+    "width": 455,
+    "height": 683,
+    "retrieved_at": "2026-12-08T01:19:42.418Z"
+  },
+  {
+    "id": "cast-24",
+    "local_path": "/images/cast/24.jpg",
+    "original_url": "",
+    "source_site": "Provista por el autor del proyecto",
+    "credit": "Cast photo",
+    "width": 771,
+    "height": 1028,
+    "retrieved_at": "2026-12-08T01:19:42.426Z"
+  },
+  {
+    "id": "cast-25",
+    "local_path": "/images/cast/25.jpg",
+    "original_url": "",
+    "source_site": "Provista por el autor del proyecto",
+    "credit": "Cast photo",
+    "width": 790,
+    "height": 1080,
+    "retrieved_at": "2026-12-08T01:19:42.434Z"
+  },
+  {
+    "id": "cast-29",
+    "local_path": "/images/cast/29.jpg",
+    "original_url": "",
+    "source_site": "Provista por el autor del proyecto",
+    "credit": "Cast photo",
+    "width": 900,
+    "height": 900,
+    "retrieved_at": "2026-12-08T01:19:42.441Z"
+  },
+  {
+    "id": "cast-30",
+    "local_path": "/images/cast/30.jpg",
+    "original_url": "",
+    "source_site": "Provista por el autor del proyecto",
+    "credit": "Cast photo",
+    "width": 900,
+    "height": 900,
+    "retrieved_at": "2026-12-08T01:19:42.448Z"
   }
 ]
